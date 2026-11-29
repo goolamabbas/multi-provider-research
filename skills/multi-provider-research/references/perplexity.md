@@ -5,7 +5,7 @@ Use for fast ranked web search (`perplexity_search`), clean known-URL reading wi
 ## Retrieval (`Search` and `Context`)
 
 - **`perplexity_search`:** Returns ranked results without an AI-written answer. When the live schema exposes `search_type`, prefer `"fast"` ($1/1k) for routine lookups and `"web"` ($5/1k) directly for difficult or ambiguous questions. Never invent `search_type` if omitted, and do not confuse Search's `"fast"` mode with `perplexity_ask`'s `fast` preset.
-- **`perplexity_context`:** Reads supplied or selected URLs as Markdown or query-focused highlights. Default permits cached copies up to two days old; set `max_age_seconds: 0` for a live fetch. Omit `criteria` under assistant-only synthesis (scoring adds model/token charges). A `not_modified` status carries no body—reuse the prior copy.
+- **`perplexity_context`:** Reads supplied or selected URLs as Markdown or query-focused highlights. Default permits cached copies up to two days old; set `max_age_seconds: 0` for a live fetch. Omit `criteria` under assistant-only synthesis (scoring adds model/token charges). A `not_modified` status carries no body—reuse the prior copy. On JS-rendered SPAs, `status: ok` can still return a skeletal title/nav shell—inspect returned body length and fall back to Parallel or Keenable Fetch when available.
 - **Historical snapshots:** Use `snapshot_as_of` on Context (and Search where exposed) to retrieve archived copies as of a past cutoff date. Snapshots never fetch live; report missing archived copies rather than substituting current pages.
 
 ## Provider-side synthesis (`Ask`, `Reason`, `Research`)

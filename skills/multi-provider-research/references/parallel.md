@@ -1,6 +1,6 @@
 # Parallel
 
-Use for objective-shaped primary web excerpts (especially financial, legal, and healthcare docs), clean PDF/JS page extraction, specialized vertical lookups, image search, or permitted research and batch enrichment.
+Use for objective-shaped primary web excerpts (technical/engineering specs, repos, audits, and financial, legal, or healthcare docs), clean PDF/JS page extraction, specialized vertical lookups, image search, or permitted research and batch enrichment.
 
 ## Connection surface
 

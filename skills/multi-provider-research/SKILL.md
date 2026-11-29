@@ -2,7 +2,7 @@
 name: multi-provider-research
 description: "Route research using Exa, Parallel, Keenable, Octen, Perplexity, or X-native tools. Use for research through a named provider, specialized datasets, batch enrichment, or external source retrieval. Skip native-only research and tasks that merely mention a provider."
 metadata:
-  version: "0.12.1"
+  version: "0.12.2"
 ---
 
 # Multi-provider research
@@ -18,8 +18,8 @@ Read only the provider references relevant to the task and active connections.
 | Evidence need | Best fit when connected | Reference |
 | --- | --- | --- |
 | Semantic discovery, primary engineering write-ups, technical forums/notes, company/people profiles, papers, conference/podcast transcripts, or Connect partner datasets | **Exa** | [references/exa.md](references/exa.md) |
-| Primary financial/legal/healthcare excerpts, PDF or JS-heavy page fetch, structured registries, or batch list enrichment | **Parallel** | [references/parallel.md](references/parallel.md) |
-| High-recall general web passages, date windows, point-in-time index search (`query_time`), or web monitors | **Keenable** | [references/keenable.md](references/keenable.md) |
+| Primary technical, financial, legal, or healthcare excerpts; PDF or JS-heavy page fetch; structured registries; or batch list enrichment | **Parallel** | [references/parallel.md](references/parallel.md) |
+| High-recall general web passages, clean PDF/JS page fetch, date windows, point-in-time index search (`query_time`), or web monitors | **Keenable** | [references/keenable.md](references/keenable.md) |
 | Fast official-URL lookup (`Pulse`), broad multi-angle topic/news discovery, current news, local places, business cards, or image search | **Octen** | [references/octen.md](references/octen.md) |
 | Fast ranked search, archived URL snapshots (`Context`), or permitted cited synthesis (`Ask` / `Reason` / `Research`) | **Perplexity** | [references/perplexity.md](references/perplexity.md) |
 | Original X posts, threads, X Articles, trends, counts, or saved bookmarks | **Authenticated X** | [references/x-routing.md](references/x-routing.md) |
@@ -38,7 +38,7 @@ Read only the provider references relevant to the task and active connections.
 
 ## Evidence and reporting
 
-- Prefer primary and official sources (filings, official docs, original transcripts, repositories). Reuse returned excerpts when they already contain the needed facts and caveats; fetch full pages when context is truncated, ambiguous, or conflicting.
+- Prefer primary and official sources (filings, official docs, original transcripts, repositories); do not cite third-party AI-answer or summary mirror pages as primary evidence. Reuse returned excerpts when they already contain the needed facts and caveats; fetch full pages when context is truncated, ambiguous, or conflicting.
 - For changing facts, check freshness/cache controls and keep publication, reporting-period, and retrieval dates distinct.
 - When a tool translates list criteria into filters, verify it did not add or drop a constraint.
 - Collect public professional fields when requested; do not seek private contact details or sensitive personal data.
