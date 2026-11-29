@@ -1,6 +1,6 @@
 # Exa
 
-Use for semantic web discovery, structured company/people/paper/podcast records in Exa Library, or permitted Exa Agent and Connect workflows.
+Use for semantic web discovery—especially primary engineering write-ups, technical forums/notes, audits, and conference/podcast transcripts—structured company/people/paper/podcast records in Exa Library, or permitted Exa Agent and Connect workflows.
 
 ## Search and Fetch
 

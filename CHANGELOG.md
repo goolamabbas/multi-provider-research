@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.12.1 — 29 November 2026
+
+- Clarify Exa routing for primary engineering write-ups, technical forums/notes, audits, and conference or podcast transcripts, and frame Octen Search/Broad Search around broad topic/news discovery.
+- Add a routing safeguard to pivot to another permitted provider when general web search returns mostly syndicated news rewrites or aggregators instead of primary sources.
+
 ## 0.12.0 — 28 November 2026
 
 - Move maintainer behavioral evaluation fixtures out of the shipped skill package (`skills/multi-provider-research/references/behavioral-evaluations.md` -> `evals/behavioral-evaluations.md`) so they are excluded from the installable release ZIP.

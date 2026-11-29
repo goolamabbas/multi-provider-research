@@ -2,7 +2,7 @@
 name: multi-provider-research
 description: "Route research using Exa, Parallel, Keenable, Octen, Perplexity, or X-native tools. Use for research through a named provider, specialized datasets, batch enrichment, or external source retrieval. Skip native-only research and tasks that merely mention a provider."
 metadata:
-  version: "0.12.0"
+  version: "0.12.1"
 ---
 
 # Multi-provider research
@@ -17,10 +17,10 @@ Read only the provider references relevant to the task and active connections.
 
 | Evidence need | Best fit when connected | Reference |
 | --- | --- | --- |
-| Semantic discovery, company/people profiles, papers, podcast transcripts, or Connect partner datasets | **Exa** | [references/exa.md](references/exa.md) |
+| Semantic discovery, primary engineering write-ups, technical forums/notes, company/people profiles, papers, conference/podcast transcripts, or Connect partner datasets | **Exa** | [references/exa.md](references/exa.md) |
 | Primary financial/legal/healthcare excerpts, PDF or JS-heavy page fetch, structured registries, or batch list enrichment | **Parallel** | [references/parallel.md](references/parallel.md) |
 | High-recall general web passages, date windows, point-in-time index search (`query_time`), or web monitors | **Keenable** | [references/keenable.md](references/keenable.md) |
-| Fast official-URL lookup (`Pulse`), broad multi-angle discovery, current news, local places, business cards, or image search | **Octen** | [references/octen.md](references/octen.md) |
+| Fast official-URL lookup (`Pulse`), broad multi-angle topic/news discovery, current news, local places, business cards, or image search | **Octen** | [references/octen.md](references/octen.md) |
 | Fast ranked search, archived URL snapshots (`Context`), or permitted cited synthesis (`Ask` / `Reason` / `Research`) | **Perplexity** | [references/perplexity.md](references/perplexity.md) |
 | Original X posts, threads, X Articles, trends, counts, or saved bookmarks | **Authenticated X** | [references/x-routing.md](references/x-routing.md) |
 
@@ -32,6 +32,7 @@ Read only the provider references relevant to the task and active connections.
 - **Strict assistant-only synthesis (when requested):** Exclude provider answer/agent endpoints and disable default generated output (Octen News storylines, Keenable generated cards and prompted Fetch, Perplexity `criteria` scoring). Never imply provider-generated prose came from the current assistant's model.
 - **Live schema governs:** Inspect callable tool schemas before first use; never invent parameters from direct-API docs. Do not run a separate probe call solely to test access when the first useful lookup establishes it.
 - **Avoid duplicate work and duplicate paid runs:** Do not repeat the same query or fetch the same URL across providers unless cross-coverage or conflict verification warrants it. For asynchronous runs (Exa Agent, Parallel Task/`FindAll`), retain and resume the same run ID instead of launching duplicates.
+- **Pivot on syndicated noise:** When a general web search returns mostly news rewrites or aggregators instead of primary docs, audits, specs, or practitioner write-ups, pivot to another permitted provider (such as Exa semantic search, Parallel, or Keenable) rather than running more queries on the same provider.
 - **Fallbacks:** If a required provider is unavailable, report the gap without silent substitution and finish independent permitted work. For unrestricted tasks, switch to another suitable permitted provider and note the substitution briefly.
 - **Read-only by default:** Never post, reply, create recurring monitors, purchase credits, or change client configuration without explicit authorization.
 
