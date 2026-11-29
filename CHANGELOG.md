@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.2 — 29 November 2026
+
+- Broaden Parallel primary-source routing (`SKILL.md`, `references/parallel.md`) to include technical/engineering specs, repositories, and audits alongside financial, legal, and healthcare documents.
+- Note Keenable's clean PDF and JS-SPA page fetch (`max_chars` sizing for long/batched reads) and warn in `references/exa.md` and `references/perplexity.md` to inspect returned body length on JS-rendered SPAs rather than trusting `status: ok` shells.
+- Note in `references/keenable.md` that `published_after` on fast-moving topics can skew toward syndicated news rewrites, and add a `SKILL.md` evidence hygiene rule not to cite third-party AI-answer mirror pages as primary evidence.
+
 ## 0.12.1 — 29 November 2026
 
 - Clarify Exa routing for primary engineering write-ups, technical forums/notes, audits, and conference or podcast transcripts, and frame Octen Search/Broad Search around broad topic/news discovery.

@@ -10,7 +10,7 @@ Use for semantic web discovery—especially primary engineering write-ups, techn
 - **Built-in structured indexes (Search, no Agent needed):** Use `category:company` or `category:people` (or supported `company` / `people` / `news` / `publication` / `financial report` categories) for structured records in ordinary Search. Library fields are not equivalent to a named Connect partner's data; check dates and provenance.
 - **Podcast transcripts:** Ordinary Search/Fetch can retrieve indexed Library transcripts (`includeDomains: ["exa.ai/library/podcast"]` where supported; do not invent a `podcast` category). Library coverage is strongest on recent episodes, so a miss is not proof an episode doesn't exist. Preserve speaker, date, and timestamps.
 - **Places quirk:** Request content during Search where supported—Exa documents that later Fetch on Places records is unreliable.
-- Reuse sufficient Search highlights; call Fetch only for known URLs or missing context.
+- Reuse sufficient Search highlights; call Fetch only for known URLs or missing context. On JS-rendered SPAs, Fetch can succeed with only a short navigation shell—inspect returned body length and fall back to Parallel or Keenable Fetch when available.
 
 ## Agent, Ultra, and Connect
 
