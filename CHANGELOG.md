@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.12.4 — 29 November 2026
+
+- Tighten `SKILL.md` opening routing rule to start with 1–2 primary providers matched to the core evidence need and add more only if a concrete gap remains, avoiding unnecessary turn-1 fan-out across 3+ web providers.
+- Extend `references/x-routing.md` to cover truncated long-form X `note_post` posts (follow up with `get_posts_by_ids` + `post.fields: ["note_post"]`) alongside X Articles.
+
 ## 0.12.3 — 29 November 2026
 
 - Update `references/exa.md` to reflect Exa's full built-in Data Index (financial filings/earnings calls, clinical trials/FDA, legal/OFAC/gov contracts, code/package registries, cybersecurity CVE/GHSA), add `macrobond` ($0 partner fee alongside `polymarket`) to Exa Connect, and document plan/beta gating for direct-API Exa Snapshot (`snapshotAsOf`) and Dynamic Highlights (`Exa-Beta`).
