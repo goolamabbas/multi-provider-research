@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.3 — 29 November 2026
+
+- Update `references/exa.md` to reflect Exa's full built-in Data Index (financial filings/earnings calls, clinical trials/FDA, legal/OFAC/gov contracts, code/package registries, cybersecurity CVE/GHSA), add `macrobond` ($0 partner fee alongside `polymarket`) to Exa Connect, and document plan/beta gating for direct-API Exa Snapshot (`snapshotAsOf`) and Dynamic Highlights (`Exa-Beta`).
+
 ## 0.12.2 — 29 November 2026
 
 - Broaden Parallel primary-source routing (`SKILL.md`, `references/parallel.md`) to include technical/engineering specs, repositories, and audits alongside financial, legal, and healthcare documents.
