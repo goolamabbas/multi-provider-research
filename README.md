@@ -2,7 +2,7 @@
 
 Version **0.12.0** · [Changelog](CHANGELOG.md) · [Maintainer evals](evals/behavioral-evaluations.md) · [Historical verification log](VERIFICATION.md)
 
-A portable research-routing skill for AI agents. It selects the smallest useful set of available research providers, respects provider and synthesis restrictions, verifies source evidence, and reports material gaps.
+A portable research-routing skill for any AI app or agent supporting the open [Agent Skills](https://agentskills.io/) standard or single-skill ZIP uploads. It selects the smallest useful set of available research providers, respects provider and synthesis restrictions, verifies source evidence, and reports material gaps.
 
 The skill covers Octen, Keenable Search/Fetch, Exa Search/Agent/Connect, Perplexity, Parallel, and authenticated X interfaces. It works with any available subset, including one provider. Provider access, authentication, billing, and available operations depend on your environment.
 
@@ -10,17 +10,25 @@ Start with a connected provider and a copyable prompt in the [research guide](ht
 
 ## Install
 
-### Ask your coding agent
+### Option 1: Point-and-click ZIP upload (GUI apps, no terminal needed)
 
-In a coding agent with local file access, paste:
+1. Download [multi-provider-research-v0.12.0.zip](https://github.com/goolamabbas/multi-provider-research/releases/download/v0.12.0/multi-provider-research-v0.12.0.zip) from the [release](https://github.com/goolamabbas/multi-provider-research/releases/tag/v0.12.0) (and optionally verify its SHA-256 against `SHA256SUMS`).
+2. Upload the ZIP directly in any GUI app that accepts single-skill ZIP uploads.
+   - **Claude (Web, Desktop, or Cowork — Free through Enterprise plans):** Enable **Create and edit files** under **Settings → Capabilities** (or **Organization settings → Plugins & skills** on Team/Enterprise), then open **Customize → Skills → `+` → `+ Create skill` → `Upload a skill`** and select the ZIP.
+3. Toggle the skill on, start a fresh chat, and connect at least one suitable research provider separately.
+
+### Option 2: Any app or agent with local file access
+
+In **OpenCode, Command Code, Claude Code, Codex, ChatGPT Desktop, Cursor, Droid, Windsurf**, or any other app supporting the open Agent Skills standard, paste:
 
 ```text
-Install the multi-provider-research skill by following https://raw.githubusercontent.com/goolamabbas/multi-provider-research/main/install.md
+Install the multi-provider-research skill for all my projects by following https://raw.githubusercontent.com/goolamabbas/multi-provider-research/main/install.md
 ```
 
-Inside a project, this defaults to installation for that project. Add “for all my projects” to request a personal installation for your application. The agent checks the supported location and may ask for permission to write there. Provider connections are separate.
+Omit `for all my projects` to install only in the current project folder. The agent checks its supported skills directory and may ask for permission to write there. Provider connections are separate.
 
-### Manual installation
+<a id="manual-installation"></a>
+### Option 3: Manual folder installation
 
 1. Download [multi-provider-research-v0.12.0.zip](https://github.com/goolamabbas/multi-provider-research/releases/download/v0.12.0/multi-provider-research-v0.12.0.zip) from the [release](https://github.com/goolamabbas/multi-provider-research/releases/tag/v0.12.0). Download `SHA256SUMS` from the same release and verify the ZIP’s SHA-256 against its entry before extracting.
 2. Extract the ZIP. Its single top-level folder is `multi-provider-research/`, containing `SKILL.md`, `references/`, and `agents/`.
