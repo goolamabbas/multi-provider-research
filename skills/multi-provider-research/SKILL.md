@@ -2,14 +2,14 @@
 name: multi-provider-research
 description: "Route research using Exa, Parallel, Keenable, Octen, Perplexity, or X-native tools. Use for research through a named provider, specialized datasets, batch enrichment, or external source retrieval. Skip native-only research and tasks that merely mention a provider."
 metadata:
-  version: "0.12.3"
+  version: "0.12.4"
 ---
 
 # Multi-provider research
 
 Maintained routing for Exa, Parallel, Keenable, Octen, Perplexity, and authenticated X interfaces. Works with any available subset, including a single provider. For providers outside this set, follow their own instructions when explicitly requested rather than substituting a maintained provider.
 
-Use the smallest sufficient set of available providers. Give each a distinct role; one provider is often enough.
+Start with 1–2 primary providers matched to the core evidence need and give each a distinct role; one provider is often enough. Add another provider only if a concrete gap remains after the first pass, rather than fanning out across 3+ web providers upfront.
 
 ## Choose by evidence need
 
