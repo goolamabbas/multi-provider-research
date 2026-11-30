@@ -4,7 +4,7 @@ Use for objective-shaped primary web excerpts (technical/engineering specs, repo
 
 ## Connection surface
 
-- **ChatGPT app vs. direct hosted MCP (`https://mcp.parallel.ai/mcp`):** Tool lists differ by connection. The ChatGPT app may expose dedicated flight/product tools without dataset tools; the direct hosted MCP typically exposes `web_search`, `web_fetch`, `web_decisions`, `image_search`, `find_verticals`, and `search_vertical` keyless, plus `web_research` when authenticated. Always inspect the live tool list.
+- **Directory connector vs. direct hosted MCP vs. ChatGPT app:** Tool lists differ by connection. The 1-click directory connector (`https://search.parallel.ai/mcp`) exposes only `web_search` and `web_fetch`. Direct hosted MCP (`https://mcp.parallel.ai/mcp`) exposes `web_search`, `web_fetch`, `web_decisions`, `image_search`, `find_verticals`, and `search_vertical` keyless (including free public registries), plus `web_research` when authenticated. The ChatGPT app may expose dedicated flight/product tools without dataset tools. Always inspect the live tool list.
 
 ## Search, Fetch, and Images
 
@@ -15,7 +15,8 @@ Use for objective-shaped primary web excerpts (technical/engineering specs, repo
 
 ## Specialized verticals
 
-- When exact registry or dataset records matter (for example, ClinicalTrials.gov by NCT ID), call `find_verticals`, inspect the returned operation ID, input schema, output type, and price, then call `search_vertical`. If a candidate omits its input schema, refine discovery before calling. Classify any analytical vertical under synthesis restrictions.
+- When exact registry or dataset records matter (for example, ClinicalTrials.gov by NCT ID, PubMed, bioRxiv, ChEMBL, CMS Medicare, or NPI Registry at `$0`), call `find_verticals`, inspect the returned operation ID, input schema, output type, and price, then call `search_vertical`. If a candidate omits its input schema, refine discovery before calling. Classify any analytical vertical under synthesis restrictions.
+- **`places.search` vertical:** Returns structured venue name, hours, rating, and distance (not customer reviews—use Octen Place Search or web search when review excerpts matter, and verify day-of-week hours on the venue's official site for time-critical plans).
 
 ## Research, Task, FindAll, and Decisions
 

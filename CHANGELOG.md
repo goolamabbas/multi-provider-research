@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.12.5 — 30 November 2026
+
+- Clarify Parallel's three MCP connection surfaces in `references/parallel.md` (`search.parallel.ai/mcp` directory connector exposes Search + Fetch only, while `mcp.parallel.ai/mcp` exposes keyless vertical registries, `web_decisions`, and `image_search`) and document `places.search` (name, hours, rating, distance; no review text).
+- Clarify in `references/exa.md` that keyless Exa MCP exposes `query`, `numResults`, and `objective`, while explicit `category`, domain, and date filters require signing in.
+
 ## 0.12.4 — 29 November 2026
 
 - Tighten `SKILL.md` opening routing rule to start with 1–2 primary providers matched to the core evidence need and add more only if a concrete gap remains, avoiding unnecessary turn-1 fan-out across 3+ web providers.
