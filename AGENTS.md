@@ -13,11 +13,12 @@ Standing maintenance and release rules for anyone (human or AI agent) updating t
 
 ## Release & Verification Workflow
 1. Bump `metadata.version` in `skills/multi-provider-research/SKILL.md`, prepend an entry in `CHANGELOG.md`, and update version/download links in `README.md`.
-2. Test packaging locally:
+2. Run a pre-tag parity check before packaging or tagging: confirm `SKILL.md`, `CHANGELOG.md`, and `README.md` (header plus both ZIP download URLs) all reference the exact same `vX.Y.Z` version, and sync the live version tag on `separate-intelligence-and-search` in the same release pass.
+3. Test packaging locally:
    ```bash
    python3 scripts/package-release.py --output /tmp/mpr-release-test
    unzip -l /tmp/mpr-release-test/multi-provider-research-v*.zip
    (cd /tmp/mpr-release-test && shasum -a 256 -c SHA256SUMS)
    ```
    Confirm `evals/behavioral-evaluations.md` and `AGENTS.md` are excluded from the ZIP.
-3. Because `install.md` installs from the latest **published GitHub release** (not `main`), merging a version bump requires tagging `vX.Y.Z` on `main` and publishing the GitHub release with both the verified ZIP and `SHA256SUMS`.
+4. Because `install.md` installs from the latest **published GitHub release** (not `main`), merging a version bump requires tagging `vX.Y.Z` on `main` and publishing the GitHub release with both the verified ZIP and `SHA256SUMS`.
