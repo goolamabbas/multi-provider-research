@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.6 — 30 November 2026
+
+- Remove the deprecated `search.parallel.ai/mcp` URL from `references/parallel.md`, keeping only the practical distinction between 1-click directory connectors and direct hosted MCP (`https://mcp.parallel.ai/mcp`).
+
 ## 0.12.5 — 30 November 2026
 
 - Clarify Parallel's three MCP connection surfaces in `references/parallel.md` (`search.parallel.ai/mcp` directory connector exposes Search + Fetch only, while `mcp.parallel.ai/mcp` exposes keyless vertical registries, `web_decisions`, and `image_search`) and document `places.search` (name, hours, rating, distance; no review text).
