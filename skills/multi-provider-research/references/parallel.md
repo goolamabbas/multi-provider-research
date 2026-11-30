@@ -4,7 +4,7 @@ Use for objective-shaped primary web excerpts (technical/engineering specs, repo
 
 ## Connection surface
 
-- **Directory connector vs. direct hosted MCP vs. ChatGPT app:** Tool lists differ by connection. The 1-click directory connector (`https://search.parallel.ai/mcp`) exposes only `web_search` and `web_fetch`. Direct hosted MCP (`https://mcp.parallel.ai/mcp`) exposes `web_search`, `web_fetch`, `web_decisions`, `image_search`, `find_verticals`, and `search_vertical` keyless (including free public registries), plus `web_research` when authenticated. The ChatGPT app may expose dedicated flight/product tools without dataset tools. Always inspect the live tool list.
+- **Directory connector vs. direct hosted MCP vs. ChatGPT app:** Tool lists differ by connection. The 1-click directory connector currently exposes only `web_search` and `web_fetch`. Direct hosted MCP (`https://mcp.parallel.ai/mcp`) exposes `web_search`, `web_fetch`, `web_decisions`, `image_search`, `find_verticals`, and `search_vertical` keyless (including free public registries), plus `web_research` when authenticated. The ChatGPT app may expose dedicated flight/product tools without dataset tools. Always inspect the live tool list.
 
 ## Search, Fetch, and Images
 
