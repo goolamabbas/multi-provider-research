@@ -8,6 +8,8 @@ The skill covers Octen, Keenable Search/Fetch, Exa Search/Agent/Connect, Perplex
 
 Start with a connected provider and a copyable prompt in the [research guide](https://goolamabbas.github.io/separate-intelligence-and-search/). Install this optional skill when your assistant supports skills and you want reusable guidance for selecting and using the research tools it can reach.
 
+**Privacy & what’s in the package:** This release contains plain-text files only (`SKILL.md`, `references/*.md`, `agents/openai.yaml`, and `LICENSE`)—zero executable code, zero scripts, zero telemetry, and no server or proxy run by the author. Your prompts and search queries stay strictly between your AI app and the search providers you connect, under their own plans and privacy policies. You can unzip the release (and verify its `SHA256SUMS`) to read every line before loading it.
+
 ## Install
 
 ### Option 1: Point-and-click ZIP upload (GUI apps, no terminal needed)
