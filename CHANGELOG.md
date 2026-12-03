@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.7 — 3 December 2026
+
+- Add built-in **Exa Flights** routing (`SKILL.md`, `references/exa.md`) for schedules, airport boards, nonstop/connecting routes, and live flight status via ordinary Search and Fetch (`exa.ai/library/flights/...`, including keyless `web_search_exa`), noting the bare flight-number ranking quirk and clarifying paid Connect `jinko` for real-time bookable airfare offers, hotel rooms/rates, and trip shopping.
+
 ## 0.12.6 — 30 November 2026
 
 - Remove the deprecated `search.parallel.ai/mcp` URL from `references/parallel.md`, keeping only the practical distinction between 1-click directory connectors and direct hosted MCP (`https://mcp.parallel.ai/mcp`).
