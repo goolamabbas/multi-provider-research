@@ -2,7 +2,7 @@
 name: multi-provider-research
 description: "Route research using Exa, Parallel, Keenable, Octen, Perplexity, or X-native tools. Use for research through a named provider, specialized datasets, batch enrichment, or external source retrieval. Skip native-only research and tasks that merely mention a provider."
 metadata:
-  version: "0.12.6"
+  version: "0.12.7"
 ---
 
 # Multi-provider research
@@ -17,7 +17,7 @@ Read only the provider references relevant to the task and active connections.
 
 | Evidence need | Best fit when connected | Reference |
 | --- | --- | --- |
-| Semantic discovery, primary engineering write-ups, technical forums/notes, company/people profiles, papers, conference/podcast transcripts, or Connect partner datasets | **Exa** | [references/exa.md](references/exa.md) |
+| Semantic discovery, primary engineering write-ups, technical forums/notes, company/people profiles, papers, conference/podcast transcripts, live flight schedules/status, or Connect partner datasets | **Exa** | [references/exa.md](references/exa.md) |
 | Primary technical, financial, legal, or healthcare excerpts; PDF or JS-heavy page fetch; structured registries; or batch list enrichment | **Parallel** | [references/parallel.md](references/parallel.md) |
 | High-recall general web passages, clean PDF/JS page fetch, date windows, point-in-time index search (`query_time`), or web monitors | **Keenable** | [references/keenable.md](references/keenable.md) |
 | Fast official-URL lookup (`Pulse`), broad multi-angle topic/news discovery, current news, local places, business cards, or image search | **Octen** | [references/octen.md](references/octen.md) |
