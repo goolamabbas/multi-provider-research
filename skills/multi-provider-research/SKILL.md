@@ -2,7 +2,7 @@
 name: multi-provider-research
 description: "Route research using Exa, Parallel, Keenable, Octen, Perplexity, or X-native tools. Use for research through a named provider, specialized datasets, batch enrichment, or external source retrieval. Skip native-only research and tasks that merely mention a provider."
 metadata:
-  version: "0.12.7"
+  version: "0.12.8"
 ---
 
 # Multi-provider research
@@ -20,7 +20,7 @@ Read only the provider references relevant to the task and active connections.
 | Semantic discovery, primary engineering write-ups, technical forums/notes, company/people profiles, papers, conference/podcast transcripts, live flight schedules/status, or Connect partner datasets | **Exa** | [references/exa.md](references/exa.md) |
 | Primary technical, financial, legal, or healthcare excerpts; PDF or JS-heavy page fetch; structured registries; or batch list enrichment | **Parallel** | [references/parallel.md](references/parallel.md) |
 | High-recall general web passages, clean PDF/JS page fetch, date windows, point-in-time index search (`query_time`), or web monitors | **Keenable** | [references/keenable.md](references/keenable.md) |
-| Fast official-URL lookup (`Pulse`), broad multi-angle topic/news discovery, current news, local places, business cards, or image search | **Octen** | [references/octen.md](references/octen.md) |
+| Fast official-URL lookup (`Pulse`), broad discovery, deeper web search (`Premier`), news, business cards, local places, UI/slide design (`Design`), or image search | **Octen** | [references/octen.md](references/octen.md) |
 | Fast ranked search, archived URL snapshots (`Context`), or permitted cited synthesis (`Ask` / `Reason` / `Research`) | **Perplexity** | [references/perplexity.md](references/perplexity.md) |
 | Original X posts, threads, X Articles, trends, counts, or saved bookmarks | **Authenticated X** | [references/x-routing.md](references/x-routing.md) |
 

@@ -1,16 +1,17 @@
 # Octen
 
-Use for fast official-URL discovery (`Pulse`), focused or broad multi-angle web search, current news, company/person cards, local places, visual/reference-image search, or page extraction. Inspect the live MCP schema—exposed operations vary by plan and version (including newer Premier and Design search tools).
+Interactive search and extraction across Octen's search/extract MCP tools. Skip all `monitor_*` tools during ordinary research (monitors create recurring billable runs).
 
 ## Operation selection
 
-- **Pulse:** Fast lookup for likely official homepages or docs URLs (candidates only, not page-content evidence). Use Search or News for actual evidence and freshness.
-- **Search / Premier Search:** Focused general-web lookup. Explicitly request full content (`full_content: {enable: true}` when exposed) if you need page bodies, to avoid separate Extract calls. On niche technical or protocol queries, watch for syndicated news rewrites; if primary specs, repos, or practitioner notes are missing, pivot to another permitted provider (such as Exa, Parallel, or Keenable).
-- **Broad Search:** Broad multi-angle topic or news discovery. Pass one self-contained question (resolve pronouns from prior context) and let Octen expand sub-queries. Bound sub-queries/results—each sub-query can be billable—and deduplicate repeated URLs.
-- **News Search:** Current reporting. Set `subjects.enable: false` under assistant-only synthesis (storylines are provider summaries on by default, and domain filters apply to articles, not storylines).
-- **Business Search:** Company/person entity cards plus ranked sources. Cards do not inherit domain/date/language filters, and default `entities.count` is 2 (set explicitly for 3+ entities). Corroborate key card figures in underlying sources; set `entities.enable: false` if strict source-only provenance is required.
-- **Place Search:** Local venues, reported hours, ratings, and optional reviews. Requires a named area or paired coordinates (radius requires coordinates). Verify live hours on the venue's official page when timing matters.
-- **Image / Video Search:** Image Search accepts text `query` **or** one reference image (`image_url` / `image_data`), never both. Preserve source-page links for attribution/rights. Video Search requires early-access entitlement; skip if known unavailable.
-- **Extract:** For supplied URLs or missing/incomplete Search text. Leave `query` unset for the full page body (setting `query` returns highlights). Inspect `page_structure` (e.g. `No Main Content`) to spot login walls or empty shells; retry with `advanced` mode only on failed or skeletal pages.
+- **`pulse_search`:** Fast lookup for known official sites/docs (no domain, date, or language filters). Default `mode: "lite"` returns schemeless URLs and titles only; `mode: "standard"` adds highlights and optional `full_content` (1st result free). Use `search` or `news_search` for fresh or filtered lookups.
+- **`search` vs. `premier_search`:** Use `search` for fast routine lookups and `premier_search` (deeper retrieval/reranking, pricier) for hard-to-find facts or niche pages. Both—and `broad_search`—support `result_type: "dynamic"` and `full_content: {enable: true}` (first 10 results free on pay-as-you-go; every result billed on Search Plans).
+- **`broad_search`:** Multi-angle discovery. Pass one self-contained question (resolve pronouns), bound `max_queries` (default 5; each sub-query can bill separately), and deduplicate URLs.
+- **`news_search`:** Current reporting. Set `subjects.enable: false` under assistant-only synthesis (storylines are provider summaries on by default and ignore domain filters).
+- **`business_search`:** Company/person entity cards plus ranked sources (SEC filing `records` live on direct API unless exposed in live MCP schema). Cards ignore domain/date/language filters and default to `entities.count: 2` (raise for 3+); corroborate card figures in underlying sources (cards can lag recent releases), or set `entities.enable: false` for source-only provenance.
+- **`place_search`:** Local venues, hours, ratings, and optional reviews. Requires `user_location` or paired coordinates (`radius` needs coordinates). `places.max_reviews` defaults to `0` (set `1–5` only when review text matters); verify live hours on the venue's official site.
+- **`design_search`:** Real web pages, sections, mobile app screens, and slides with `design_facts` and section HTML (`snippet`). Pass `images.group_id` for a full page/deck; set `web_search.enable: false` for design references only.
+- **`image_search` / `video_search`:** `image_search` accepts one of `query`, `image_url`, or `image_data`; keep source links. `video_search` is invite-only beta—skip if unavailable.
+- **`extract`:** Clean content for 1–20 URLs. Leave `query` unset for full text (setting `query` returns highlights). Watch for empty/skeletal output (or `No Main Content` in `page_structure`) on JS/login-walled pages; retry with `mode: "advanced"` or `"auto"`.
 
 Docs: [Octen MCP](https://docs.octen.ai/integrations/octen-mcp-server) · [Pricing](https://docs.octen.ai/overview/pricing)
