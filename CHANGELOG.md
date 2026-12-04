@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.8 — 4 December 2026
+
+- Update Octen routing (`SKILL.md`, `references/octen.md`) from live MCP schema and doc audit: add a negative filter to skip `monitor_*` tools during ordinary research, distinguish `pulse_search` `lite` vs. `standard` and `search` vs. `premier_search`, add `design_search` routing, note `places.max_reviews` default `0` and REST-only Business Search SEC `records`, and trim duplicated global rules for a net word-count reduction.
+
 ## 0.12.7 — 3 December 2026
 
 - Add built-in **Exa Flights** routing (`SKILL.md`, `references/exa.md`) for schedules, airport boards, nonstop/connecting routes, and live flight status via ordinary Search and Fetch (`exa.ai/library/flights/...`, including keyless `web_search_exa`), noting the bare flight-number ranking quirk and clarifying paid Connect `jinko` for real-time bookable airfare offers, hotel rooms/rates, and trip shopping.
