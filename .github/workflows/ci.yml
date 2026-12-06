@@ -46,6 +46,6 @@ jobs:
           print('Packaged files:', len(names))
           assert 'multi-provider-research/SKILL.md' in names
           assert 'multi-provider-research/LICENSE' in names
-          assert not any('evals' in n or 'AGENTS.md' in n or 'VERIFICATION.md' in n for n in names), f'Excluded file leaked: {names}'
+          assert not any('evals' in n or 'AGENTS.md' in n or 'CLAUDE.md' in n or 'VERIFICATION.md' in n for n in names), f'Excluded file leaked: {names}'
           print('ZIP inventory OK')
           PY
