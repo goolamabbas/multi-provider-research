@@ -1,0 +1,51 @@
+name: Skill Packaging CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  package-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify version parity across SKILL.md, CHANGELOG.md, and README.md
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, sys
+          skill = pathlib.Path('skills/multi-provider-research/SKILL.md').read_text()
+          cl = pathlib.Path('CHANGELOG.md').read_text()
+          rm = pathlib.Path('README.md').read_text()
+          m = re.search(r'^  version: "([0-9]+\.[0-9]+\.[0-9]+)"$', skill, re.M)
+          assert m, 'Missing metadata.version in SKILL.md'
+          v = m.group(1)
+          assert cl.startswith(f'# Changelog\n\n## {v}'), f'CHANGELOG.md top entry does not match {v}'
+          assert f'Version **{v}**' in rm, f'README.md header does not match {v}'
+          assert rm.count(f'multi-provider-research-v{v}.zip') == 4, f'README.md ZIP links do not all match {v}'
+          assert rm.count(f'releases/tag/v{v}') == 2, f'README.md release tag links do not all match {v}'
+          print(f'Version parity OK: v{v}')
+          PY
+      - name: Package release ZIP and verify SHA-256 and exclusions
+        run: |
+          python3 scripts/package-release.py --output /tmp/mpr-ci
+          cd /tmp/mpr-ci
+          sha256sum -c SHA256SUMS
+          python3 - <<'PY'
+          import glob, zipfile
+          zpath = glob.glob('/tmp/mpr-ci/multi-provider-research-v*.zip')[0]
+          with zipfile.ZipFile(zpath) as z:
+              names = z.namelist()
+          print('Packaged files:', len(names))
+          assert 'multi-provider-research/SKILL.md' in names
+          assert 'multi-provider-research/LICENSE' in names
+          assert not any('evals' in n or 'AGENTS.md' in n or 'VERIFICATION.md' in n for n in names), f'Excluded file leaked: {names}'
+          print('ZIP inventory OK')
+          PY

@@ -16,7 +16,7 @@ Start with a connected provider and a copyable prompt in the [research guide](ht
 
 1. Download [multi-provider-research-v0.12.8.zip](https://github.com/goolamabbas/multi-provider-research/releases/download/v0.12.8/multi-provider-research-v0.12.8.zip) from the [release](https://github.com/goolamabbas/multi-provider-research/releases/tag/v0.12.8) (and optionally verify its SHA-256 against `SHA256SUMS`).
 2. Upload the ZIP directly in any GUI app that accepts single-skill ZIP uploads.
-   - **Claude (Web, Desktop, or Cowork — Free through Enterprise plans):** Enable **Create and edit files** under **Settings → Capabilities** (or **Organization settings → Plugins & skills** on Team/Enterprise), then open **Customize → Skills → `+` → `+ Create skill` → `Upload a skill`** and select the ZIP.
+   - **Claude (Web, Desktop, or Cowork — on plans that support skill uploads):** Enable **Create and edit files** under **Settings → Capabilities** (or **Organization settings → Plugins & skills** on Team/Enterprise), then open **Customize → Skills → `+` → `+ Create skill` → `Upload a skill`** and select the ZIP.
 3. Toggle the skill on, start a fresh chat, and connect at least one suitable research provider separately.
 
 ### Option 2: Any app or agent with local file access
