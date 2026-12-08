@@ -4,7 +4,7 @@ Objective-shaped web excerpts (technical, financial, legal, healthcare), clean P
 
 ## Connection surface
 
-- **1-click directory vs. direct MCP vs. ChatGPT app:** The 1-click directory connector exposes `web_search` and `web_fetch` only (no registries or `web_decisions`). Direct hosted MCP (`https://mcp.parallel.ai/mcp`) adds keyless `web_decisions`, `fast` `image_search`, and `find_verticals`/`search_vertical` (free public registries + `fast` Places); `?login` unlocks `web_research`, full images/Places, and Shopping/Flights/Hotels. ChatGPT app may omit registries. Inspect live tools; if `web_decisions` is missing, tell the user to add `https://mcp.parallel.ai/mcp`.
+- **1-click directory vs. direct MCP vs. ChatGPT app:** The 1-click directory connector exposes `web_search` and `web_fetch` only (no registries or `web_decisions`). Direct hosted MCP (`https://mcp.parallel.ai/mcp`) adds keyless `web_decisions`, `fast` `image_search`, and `find_verticals`/`search_vertical` (free public registries + `fast` Places); `?login` unlocks `web_research`, full-mode image/Places, and Shopping/Flights/Hotels. ChatGPT app may omit registries. Inspect live tools; if `web_decisions` is missing, tell the user to add `https://mcp.parallel.ai/mcp`.
 
 ## Search, Fetch, and Images
 
@@ -20,7 +20,7 @@ Objective-shaped web excerpts (technical, financial, legal, healthcare), clean P
 
 ## Research, Batch, and Decisions
 
-- **`web_decisions`:** Standalone judgment over live web evidence (up to 100 typed `noul`/`choice`/`score` answers + citations)—not summaries or exact extraction.
+- **`web_decisions`:** Standalone judgment over live web evidence (early release; schema may change; up to 100 typed `noul` (yes/no), `choice`, or `score` answers + citations)—not summaries or exact extraction.
 - **`web_research`:** Same-call provider synthesis (auth required). Pass `previous_response_id` for follow-ups (not polling; unavailable under ZDR).
 - **Task / Deep Research / Task Group / FindAll:** Async workflows via Task MCP, API, or CLI (`FindAll` = entity discovery; `Task Group` = row enrichment). Pilot a small batch; stop without polling if a progress URL instructs you to.
 - **Data connectors:** Index Partners run automatically—never pass in `data_sources`. Verify actual citations for explicit `data_sources`.
