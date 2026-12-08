@@ -1,6 +1,6 @@
 # Keenable
 
-Use for high-recall general web discovery, relevant passages from long documents (Dynamic Snippets), date/point-in-time index queries, and clean Markdown page reads. Skip all monitor tools (`*_monitor*`, `get_deliveries`) during ordinary research (monitors create recurring billable runs).
+High-recall web discovery, long-document passages (Dynamic Snippets), date/point-in-time index queries, and clean Markdown page reads. Skip `*_monitor*` and `get_deliveries` unless authorized.
 
 ## Privacy note
 
@@ -10,7 +10,7 @@ Keenable uses standard-tier queries, returned snippets, and fetched URLs to impr
 
 - Describe the page and evidence sought rather than stuffing keywords.
 - **Modes:** Prefer `pro` for research depth when exposed; use `realtime` only when latency matters most (`realtime` does not guarantee fresher content). Public keyless endpoints (`/mcp-public`) may omit `mode`.
-- **Assistant-only synthesis:** Set `disable_cards: true` so Keenable returns web sources instead of provider-written cards (whose URLs expire after one day).
+- **Assistant-only synthesis:** Set `disable_cards: true` (card URLs expire after one day) and omit Fetch `prompt` (which runs a page LLM).
 - **Dates & point-in-time search:**
   - `published_after` / `published_before` filter publication date (pages without a known date may drop; pair with `site`/`exclude_domains` on breaking technical topics to curb syndicated rewrites).
   - `acquired_after` / `acquired_before` filter when Keenable indexed the page.
@@ -21,7 +21,6 @@ Keenable uses standard-tier queries, returned snippets, and fetched URLs to impr
 
 - Returns clean Markdown (including PDFs and JS-rendered pages) for up to **10 URLs keyless** or **20 URLs with an API key**. Defaults to Keenable's indexed copy and falls back to live fetch for unindexed URLs.
 - Use `max_age_hours: 0` for a guaranteed live read, or `-1` for index-only reads. Raise `max_chars` above the 20,000-character batch default for long PDFs or multi-URL batches, and check for truncation.
-- Omit `prompt` for source-only reading; setting `prompt` runs an LLM over each page and returns an answer instead of source text.
-- Authenticated connections may also expose `get_billing` (read-only) for pricing/balance checks.
+- Authenticated connections also expose read-only `get_billing` for balance checks.
 
 Docs: [Keenable MCP](https://docs.keenable.ai/mcp-server) · [Pricing](https://keenable.ai/pricing) · [Search Trajectories](https://keenable.ai/blog/trajectories-in-improvements-out)
