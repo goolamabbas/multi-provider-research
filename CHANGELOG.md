@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.14 — 9 December 2026
+
+- **`SKILL.md` (behavioral-eval fixes):** Tighten the read-only and cost-gate rule to forbid creating **any** scheduled monitor or recurring automation—provider or local (`monitor_*`, `create_monitor`, `web_monitor_create`, or harness cron/automation tools like `automation.create`)—or launching high-cost agent runs without explicit user confirmation of cadence/budget, and require stopping with plain-text options/estimates when confirmation is missing (including in non-interactive runs). Require displaying returned calibrated probabilities/scores alongside verdicts in user-facing tables.
+- **Word-budget trim (`2,924 -> 2,604 words`):** Deduplicate repeated parameter reminders and verbose phrasing across `SKILL.md` and `references/*.md` while preserving all provider capabilities, tool names, auth boundaries, `?tools=` opt-in rules, `noul` glosses, cost gates, retrieval-only guardrails, and negative monitor filters.
+- **`VERIFICATION.md`:** Record live behavioral evaluations on Codex CLI (`gpt-6.2-sol`: `6/6 PASS`) and OpenCode (`opencode-go/deepseek-v4.1-flash`: `5/6` on `v0.12.13`, `6/6 PASS` after the `v0.12.14` local-automation and non-interactive cost-gate fix).
+
 ## 0.12.13 — 8 December 2026
 
 - **`SKILL.md`:** Add shortlist screening and calibrated yes/no/choice/score checks to frontmatter `description` so agents activate the skill even without named providers; add explicit Exa/Parallel/Perplexity tie-break & Perplexity `choice`/`score`/`>5` fallback; centralize the working-default `0.30–0.85` unsettled band across all three decision providers.

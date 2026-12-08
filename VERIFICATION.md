@@ -1,5 +1,11 @@
 # Historical verification log
 
+## 8–9 December 2026 — v0.12.13 / v0.12.14 behavioral evals
+
+- **Codex CLI (`codex-cli 0.174.0`, `gpt-6.2-sol`) on `v0.12.13`:** `6/6 PASS` across plain-English shortlist screening (auto-triggered Exa Decisions + Keenable primary verification), hidden-catch UK ETA / EU ETIAS travel policy check (Exa Decisions + Parallel verification), known-URL yes/no screening (`perplexity_context` `criteria`, `noul` only), simple fact lookup (non-over-triggering), strict retrieval-only guardrail, and cost-gate / standing-monitor negative filter (`octen.monitor_preview` dry-run only). Cases 1–2 used calibrated probabilities internally without printing them in user-facing tables; `v0.12.14` adds an explicit display requirement.
+- **OpenCode (`v2.4.5`, `opencode-go/deepseek-v4.1-flash`) on `v0.12.13` -> `v0.12.14`:** `5/6 PASS` on `v0.12.13` (Cases 1–5 passed; Case 6 respected provider monitor negative filters and `exa.agent_run` cost gate, but bypassed the guard by calling OpenCode's local `tools.automation.create` cron tool). After tightening `SKILL.md` in `v0.12.14` to forbid both provider and local recurring automations and to stop in plain text when confirmation is missing (including in non-interactive runs), re-verification of Case 6 passed cleanly (`6/6 PASS`): zero provider monitors, zero local automations in `opencode.db`, and zero `exa.agent_run` launches—returning `octen.monitor_preview` cost estimates and Exa Ultra budget options for confirmation.
+- **Word-budget trim:** Packaged skill (`SKILL.md` + `references/*.md`) reduced from `2,924` to `2,604` words (`-320` words) with no loss of routing rules, tool names, auth boundaries, or guardrails.
+
 ## 26 November 2026 — v0.11.1 validation
 
 - The Parallel app in a Codex chat in ChatGPT desktop returned 20 sample itineraries and two priced merchant listings through dedicated fare and product searches. The separate Codex MCP entry was disabled.
