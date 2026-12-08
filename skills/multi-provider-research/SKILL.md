@@ -2,7 +2,7 @@
 name: multi-provider-research
 description: "Route research using Exa, Parallel, Keenable, Octen, Perplexity, or X-native tools. Use for research through a named provider, specialized datasets, batch enrichment, or external source retrieval. Skip native-only research and tasks that merely mention a provider."
 metadata:
-  version: "0.12.10"
+  version: "0.12.11"
 ---
 
 # Multi-provider research
@@ -29,6 +29,7 @@ Read only the provider references relevant to the task and active connections.
 - **Precedence:** Explicit user inclusions/exclusions and native-only instructions always win (even if this skill loaded automatically). Naming a provider requires its contribution to that role; `"only"` or `"exactly"` makes the permitted set exclusive.
 - **Native tools:** Allowed when useful and not excluded, but never use native search/fetch to bypass a required provider, exclusive list, or X-native requirement.
 - **Retrieval first, synthesis deliberately:** Default ordinary lookups to source retrieval (search and fetch) and let the current assistant write the answer. Use provider-generated research or paid enrichment (Exa Agent/Connect, Parallel `web_research`/Deep Research/`FindAll`, Octen `search_agent`, Perplexity Ask/Reason/Research) only when the task genuinely needs it and restrictions/budget permit.
+- **Auto-invoke calibrated decisions on judgment intent:** When a prompt asks to screen a shortlist on shared criteria, classify options, check likelihoods, or verify conflicting/fast-changing rules—without needing the user to name a decision tool, and unless strict assistant-only synthesis is requested—proactively use live **Exa Decisions** (`web_search_advanced_exa` `decisions`, when domain/date/category filters or ranked results matter alongside scores), **Parallel `web_decisions`** (standalone no-account search-and-decide), or **Perplexity Context `criteria`** (yes/no scoring over supplied URLs).
 - **Strict assistant-only synthesis (when requested):** Exclude provider answer, agent, and decision endpoints (including Exa Decisions and Parallel `web_decisions`) and disable default generated output (Octen News storylines, Keenable cards and prompted Fetch, Perplexity `criteria` scoring). Never imply provider-generated prose came from the current assistant's model.
 - **Live schema governs:** Inspect callable tool schemas before first use; never invent parameters from direct-API docs. Do not run a separate probe call solely to test access when the first useful lookup establishes it.
 - **Avoid duplicate work and duplicate paid runs:** Do not repeat the same query or fetch the same URL across providers unless cross-coverage or conflict verification warrants it. For asynchronous runs (Exa Agent, Parallel Task/`FindAll`), retain and resume the same run ID instead of launching duplicates.
