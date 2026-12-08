@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.12.9 — 8 December 2026
+
+- **Exa (`references/exa.md`, `SKILL.md`):** Document newly live **Exa Decisions** on `web_search_advanced_exa` (1–100 typed `noul`/`choice`/`score` questions at $0 extra Search fee, `highlightsMaxCharacters` compact context tip, mid-band `0.30–0.85` and `refusal` handling, and strict assistant-only synthesis exclusion), correct `web_search_advanced_exa` access (`?tools=...,web_search_advanced_exa` without auth as well as sign-in/API key), and note `web_fetch_exa`'s 20,000-char default, 40,000-byte batch split, and `offset` continuation billing.
+- **Keenable (`references/keenable.md`, `SKILL.md`):** Update keyless `fetch_page_content` batch limit to 10 URLs (20 with an API key), replace the removed `get_monitor_results` list with a 1-line negative filter for all `*_monitor*` / `get_deliveries` tools, and remove web monitors from the `SKILL.md` routing row.
+- **Parallel (`references/parallel.md`, `SKILL.md`):** Clarify Free (`fast`-only `image_search` and Places, plus free public registries) vs. Authenticated (`web_research`, Shopping, Flights, Hotels) MCP surfaces, warn that `web_fetch` `full_content: true` has no size limit, add a 1-line `web_monitor_*` negative filter, and exclude `web_decisions` under strict assistant-only synthesis.
+- **Octen (`references/octen.md`, `SKILL.md`):** Update `business_search` for live hosted-MCP SEC EDGAR `records`, update `place_search` for removed `places.max_reviews` (hours, status, rating/review count; `web_search` for commentary), and add provider-side `search_agent` / `search_agent_result` synthesis and cost-gate guidance.
+- **Perplexity (`references/perplexity.md`):** Add `perplexity_context` `timeout_ms` (`crawl_timeout`), `criteria` `status: ok` billing, price-neutral `max_tokens_per_page`, and direct Agent API `high`+ Code Mode `snapshot_as_of` constraint.
+
 ## 0.12.8 — 4 December 2026
 
 - Update Octen routing (`SKILL.md`, `references/octen.md`) from live MCP schema and doc audit: add a negative filter to skip `monitor_*` tools during ordinary research, distinguish `pulse_search` `lite` vs. `standard` and `search` vs. `premier_search`, add `design_search` routing, note `places.max_reviews` default `0` and REST-only Business Search SEC `records`, and trim duplicated global rules for a net word-count reduction.
