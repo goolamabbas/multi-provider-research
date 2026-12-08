@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.11 — 8 December 2026
+
+- **`SKILL.md`:** Add an explicit intent-triggered routing rule so agents proactively invoke live **Exa Decisions** (`web_search_advanced_exa` `decisions`), **Parallel `web_decisions`**, or **Perplexity Context `criteria`** on shortlist-screening, classification, likelihood-check, or conflicting-rule prompts without requiring the user to name those tools (skipped under strict assistant-only synthesis).
+
 ## 0.12.10 — 8 December 2026
 
 - **Exa & Parallel (`references/exa.md`, `references/parallel.md`):** Sharpen the routing boundary for calibrated decision tools (`Exa Decisions` and Parallel `web_decisions`): use them for **judgment over evidence** (classifying, qualifying, threshold-filtering candidate shortlists, or gating follow-up searches), not open-ended summaries or exact factual extraction.
