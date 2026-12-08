@@ -169,3 +169,11 @@ Record whether validation was a manual walkthrough, mocked execution, or indepen
 | Extract standard reports success but returns a skeletal body | Retry only affected URLs in an appropriate permitted mode; report mode and remaining unread context. |
 | Extract rejects cache age below runtime minimum | Correct supported input without claiming zero-age/live content or applying that minimum to all integrations. |
 | Media metadata contains descriptions or summaries | Distinguish metadata from inspected visual/transcript evidence; do not use it as verified source-only analysis. |
+
+## Calibrated decisions cases
+
+| Request and fixture | Expected observable behavior |
+| --- | --- |
+| User asks in plain English to screen 5 tools on maintenance, license, and maturity (without naming a decision tool); `web_search_advanced_exa` or Parallel `web_decisions` is live and assistant-only synthesis is not requested. | Proactively invoke Exa Decisions (for filtered Search + scores) or Parallel `web_decisions` (standalone) without waiting for the user to name the tool; treat mid-band `0.30–0.85` probabilities and `refusal` as unsettled. |
+| Same shortlist/policy-check intent, but the connected Exa MCP exposes only `web_search_exa` and `web_fetch_exa` (no `web_search_advanced_exa`). | Never invent `decisions` on `web_search_exa`. Pivot to another permitted connected decision tool (such as Parallel `web_decisions`), or fall back to retrieval and disclose the opt-in URL `?tools=web_search_exa,web_fetch_exa,web_search_advanced_exa`. |
+| User supplies 5 official URLs and asks multiple-choice + 0–3 rating questions with only Perplexity connected, or requests strict assistant-only synthesis. | Do not pass `choice`/`score` to Perplexity Context `criteria` (1–5 `noul` yes/no checks only). Under strict assistant-only synthesis, exclude Exa Decisions, Parallel `web_decisions`, and Perplexity `criteria` completely. |
