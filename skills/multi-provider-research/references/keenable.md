@@ -4,7 +4,7 @@ High-recall web discovery, long-document passages (Dynamic Snippets), date/point
 
 ## Privacy note
 
-Keenable uses standard-tier queries, returned snippets, and fetched URLs to improve retrieval. Keep queries to public facts unless on a zero-data-retention plan.
+Keenable logs queries, URLs, prompts, and results on keyless and default-policy accounts. Keep queries to public facts unless your organization has zero data retention.
 
 ## Search (`search_web_pages`)
 
@@ -21,6 +21,6 @@ Keenable uses standard-tier queries, returned snippets, and fetched URLs to impr
 
 - Returns clean Markdown (including PDFs and JS-rendered pages) for up to **10 URLs keyless** or **20 URLs with an API key**. Defaults to Keenable's indexed copy and falls back to live fetch for unindexed URLs.
 - Use `max_age_hours: 0` for a guaranteed live read, or `-1` for index-only reads. Raise `max_chars` above the 20,000-character batch default for long PDFs or multi-URL batches, and check for truncation.
-- Authenticated connections also expose read-only `get_billing` for balance checks.
+- `get_billing` is listed on every connection (public list prices keyless; organization balance once signed in).
 
 Docs: [Keenable MCP](https://docs.keenable.ai/mcp-server) · [Pricing](https://keenable.ai/pricing) · [Search Trajectories](https://keenable.ai/blog/trajectories-in-improvements-out)

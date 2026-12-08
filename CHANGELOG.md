@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.13 — 8 December 2026
+
+- **`SKILL.md`:** Add shortlist screening and calibrated yes/no/choice/score checks to frontmatter `description` so agents activate the skill even without named providers; add explicit Exa/Parallel/Perplexity tie-break & Perplexity `choice`/`score`/`>5` fallback; centralize the working-default `0.30–0.85` unsettled band across all three decision providers.
+- **`references/exa.md`, `parallel.md`, `keenable.md`:** Clarify signed-in Exa enables billable Agent tools by default (only `web_search_advanced_exa` requires `?tools=` opt-in), disclose Parallel `web_decisions` early-release status, clarify Keenable `get_billing` is listed on every connection (list prices keyless, balance signed in), tighten Keenable default-policy privacy wording, and gloss `noul (yes/no)`.
+- **`VERIFICATION.md`:** Fix broken `#connect-provider-map` anchor.
+
 ## 0.12.12 — 8 December 2026
 
 - **Calibrated-decision fallbacks & Exa opt-in fix (`SKILL.md`, `references/exa.md`, `references/parallel.md`):** Correct the `web_search_advanced_exa` opt-in rule (requires `?tools=web_search_exa,web_fetch_exa,web_search_advanced_exa`, even when signed in) and add an explicit missing-tool fallback chain so agents never invent `decisions` on `web_search_exa`/`web_search` and either pivot to another permitted decision tool or disclose the opt-in URL.
