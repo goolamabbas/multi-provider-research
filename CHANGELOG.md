@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.12 — 8 December 2026
+
+- **Calibrated-decision fallbacks & Exa opt-in fix (`SKILL.md`, `references/exa.md`, `references/parallel.md`):** Correct the `web_search_advanced_exa` opt-in rule (requires `?tools=web_search_exa,web_fetch_exa,web_search_advanced_exa`, even when signed in) and add an explicit missing-tool fallback chain so agents never invent `decisions` on `web_search_exa`/`web_search` and either pivot to another permitted decision tool or disclose the opt-in URL.
+- **Symmetric routing & Perplexity scope (`SKILL.md`, `references/perplexity.md`):** List Parallel standalone `web_decisions` and Perplexity Context 1–5 yes/no `criteria` scoring symmetrically alongside Exa's Search-integrated Decisions.
+- **Word-budget trim (`3,226 -> ~2,860 words`):** Centralize recurring-monitor and SPA nav-shell rules in `SKILL.md` (keeping terse per-provider monitor guards), remove prose `verticals` jargon from `references/parallel.md`, and cut cross-file duplication.
+
 ## 0.12.11 — 8 December 2026
 
 - **`SKILL.md`:** Add an explicit intent-triggered routing rule so agents proactively invoke live **Exa Decisions** (`web_search_advanced_exa` `decisions`), **Parallel `web_decisions`**, or **Perplexity Context `criteria`** on shortlist-screening, classification, likelihood-check, or conflicting-rule prompts without requiring the user to name those tools (skipped under strict assistant-only synthesis).
