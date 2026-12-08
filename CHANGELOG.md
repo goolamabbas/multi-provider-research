@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.10 — 8 December 2026
+
+- **Exa & Parallel (`references/exa.md`, `references/parallel.md`):** Sharpen the routing boundary for calibrated decision tools (`Exa Decisions` and Parallel `web_decisions`): use them for **judgment over evidence** (classifying, qualifying, threshold-filtering candidate shortlists, or gating follow-up searches), not open-ended summaries or exact factual extraction.
+
 ## 0.12.9 — 8 December 2026
 
 - **Exa (`references/exa.md`, `SKILL.md`):** Document newly live **Exa Decisions** on `web_search_advanced_exa` (1–100 typed `noul`/`choice`/`score` questions at $0 extra Search fee, `highlightsMaxCharacters` compact context tip, mid-band `0.30–0.85` and `refusal` handling, and strict assistant-only synthesis exclusion), correct `web_search_advanced_exa` access (`?tools=...,web_search_advanced_exa` without auth as well as sign-in/API key), and note `web_fetch_exa`'s 20,000-char default, 40,000-byte batch split, and `offset` continuation billing.

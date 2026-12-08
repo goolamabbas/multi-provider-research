@@ -1,6 +1,6 @@
 # Multi-provider research
 
-Version **0.12.9** · [Changelog](CHANGELOG.md) · [Maintainer evals](evals/behavioral-evaluations.md) · [Historical verification log](VERIFICATION.md)
+Version **0.12.10** · [Changelog](CHANGELOG.md) · [Maintainer evals](evals/behavioral-evaluations.md) · [Historical verification log](VERIFICATION.md)
 
 A portable research-routing skill for any AI app or agent supporting the open [Agent Skills](https://agentskills.io/) standard or single-skill ZIP uploads. It selects the smallest useful set of available research providers, respects provider and synthesis restrictions, verifies source evidence, and reports material gaps.
 
@@ -14,7 +14,7 @@ Start with a connected provider and a copyable prompt in the [research guide](ht
 
 ### Option 1: Point-and-click ZIP upload (GUI apps, no terminal needed)
 
-1. Download [multi-provider-research-v0.12.9.zip](https://github.com/goolamabbas/multi-provider-research/releases/download/v0.12.9/multi-provider-research-v0.12.9.zip) from the [release](https://github.com/goolamabbas/multi-provider-research/releases/tag/v0.12.9) (and optionally verify its SHA-256 against `SHA256SUMS`).
+1. Download [multi-provider-research-v0.12.10.zip](https://github.com/goolamabbas/multi-provider-research/releases/download/v0.12.10/multi-provider-research-v0.12.10.zip) from the [release](https://github.com/goolamabbas/multi-provider-research/releases/tag/v0.12.10) (and optionally verify its SHA-256 against `SHA256SUMS`).
 2. Upload the ZIP directly in any GUI app that accepts single-skill ZIP uploads.
    - **Claude (Web, Desktop, or Cowork — on plans that support skill uploads):** Enable **Create and edit files** under **Settings → Capabilities** (or **Organization settings → Plugins & skills** on Team/Enterprise), then open **Customize → Skills → `+` → `+ Create skill` → `Upload a skill`** and select the ZIP.
 3. Toggle the skill on, start a fresh chat, and connect at least one suitable research provider separately.
@@ -32,7 +32,7 @@ Omit `for all my projects` to install only in the current project folder. The ag
 <a id="manual-installation"></a>
 ### Option 3: Manual folder installation
 
-1. Download [multi-provider-research-v0.12.9.zip](https://github.com/goolamabbas/multi-provider-research/releases/download/v0.12.9/multi-provider-research-v0.12.9.zip) from the [release](https://github.com/goolamabbas/multi-provider-research/releases/tag/v0.12.9). Download `SHA256SUMS` from the same release and verify the ZIP’s SHA-256 against its entry before extracting.
+1. Download [multi-provider-research-v0.12.10.zip](https://github.com/goolamabbas/multi-provider-research/releases/download/v0.12.10/multi-provider-research-v0.12.10.zip) from the [release](https://github.com/goolamabbas/multi-provider-research/releases/tag/v0.12.10). Download `SHA256SUMS` from the same release and verify the ZIP’s SHA-256 against its entry before extracting.
 2. Extract the ZIP. Its single top-level folder is `multi-provider-research/`, containing `SKILL.md`, `references/`, and `agents/`.
 3. Copy the entire folder into your application’s project skills directory for use in this project, or its personal skills directory for use across projects. Consult your application's current instructions for its skills directory and discovery behavior.
 4. Start a fresh task or reload skills as your application requires.

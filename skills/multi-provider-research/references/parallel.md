@@ -23,6 +23,6 @@ Use for objective-shaped primary web excerpts (technical, financial, legal, heal
 - **`web_research`:** Same-call provider-side synthesis (requires authentication). Retain the response ID; pass `previous_response_id` for follow-ups (not polling; unavailable under ZDR).
 - **Task / Deep Research / Task Group / FindAll:** Asynchronous batch/deep workflows via Task MCP, API, or CLI (`FindAll` for criteria-based entity discovery; `Task Group` for structured row enrichment). Test a small batch first; if a tool returns a progress URL and says to stop, report pending status without polling.
 - **Data connectors:** Index Partners run automatically—never pass them in `data_sources`. Free/paid connectors use `data_sources` on supporting interfaces; verify actual citations.
-- **`web_decisions`:** Typed probability/choice/score judgments; exclude under strict assistant-only synthesis.
+- **`web_decisions`:** Use for **judgment over evidence** (classify, score, or threshold-filter candidates with typed probabilities)—not open-ended summaries or exact factual extraction. Exclude under strict assistant-only synthesis.
 
 Docs: [Parallel MCP](https://docs.parallel.ai/integrations/mcp/quickstart) · [Data Connectors](https://docs.parallel.ai/resources/data-connectors) · [FindAll](https://docs.parallel.ai/findall-api/findall-quickstart) · [Pricing](https://docs.parallel.ai/getting-started/pricing)
