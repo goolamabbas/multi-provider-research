@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.15 — 9 December 2026
+
+- **`SKILL.md` (company YoY routing fix):** Clarify in the provider-selection table that company/people market maps needing tracked headcount and YoY growth route to Exa (`category:company`), and reserve Parallel `find_verticals`/`search_vertical` for public registries (ClinicalTrials/PubMed) rather than `companies.search` when YoY growth is required. Verified on the controlled OpenCode `DeepSeek-V4.1-Flash` clean-energy brief: Arm D dropped from `17` turns / `31` calls / `116 s` / `$0.0342` / `3/10` YoY growth (`v0.12.14`) to **`6` turns / `10` calls / `41 s` / `$0.0100` / `10/10` YoY growth** with `0` fetch errors.
+
 ## 0.12.14 — 9 December 2026
 
 - **`SKILL.md` (behavioral-eval fixes):** Tighten the read-only and cost-gate rule to forbid creating **any** scheduled monitor or recurring automation—provider or local (`monitor_*`, `create_monitor`, `web_monitor_create`, or harness cron/automation tools like `automation.create`)—or launching high-cost agent runs without explicit user confirmation of cadence/budget, and require stopping with plain-text options/estimates when confirmation is missing (including in non-interactive runs). Require displaying returned calibrated probabilities/scores alongside verdicts in user-facing tables.
