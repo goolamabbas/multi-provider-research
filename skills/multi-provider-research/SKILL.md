@@ -2,7 +2,7 @@
 name: multi-provider-research
 description: "Route research using Exa, Parallel, Keenable, Octen, Perplexity, or X-native tools. Use for research through a named provider, specialized datasets, batch enrichment, external source retrieval, shortlist screening, or calibrated yes/no/choice/score checks. Skip native-only research and tasks that merely mention a provider."
 metadata:
-  version: "0.12.14"
+  version: "0.12.15"
 ---
 
 # Multi-provider research
@@ -17,8 +17,8 @@ Read only references relevant to the task and active connections.
 
 | Evidence need | Best fit when connected | Reference |
 | --- | --- | --- |
-| Semantic discovery, engineering write-ups, technical forums/notes, company/people profiles, papers, transcripts, live flight schedules/status, Search-integrated Decisions, or Connect datasets | **Exa** | [references/exa.md](references/exa.md) |
-| Technical/financial/legal/healthcare excerpts, PDF/JS fetch, standalone `web_decisions`, public registries, or batch enrichment | **Parallel** | [references/parallel.md](references/parallel.md) |
+| Semantic discovery, engineering write-ups, technical forums/notes, company/people market maps (tracked headcount & YoY growth via `category:company`), papers, transcripts, live flight schedules/status, Search-integrated Decisions, or Connect datasets | **Exa** | [references/exa.md](references/exa.md) |
+| Technical/financial/legal/healthcare excerpts, PDF/JS fetch, standalone `web_decisions`, public registries (ClinicalTrials/PubMed; prefer Exa `category:company` over `companies.search` when YoY growth is needed), or batch enrichment | **Parallel** | [references/parallel.md](references/parallel.md) |
 | High-recall long-page passages, clean PDF/JS fetch, date windows, or point-in-time index search (`query_time`) | **Keenable** | [references/keenable.md](references/keenable.md) |
 | Fast URL lookup (`Pulse`), broad/deeper search (`Premier`), news, business/SEC filings, local places, UI/slide design, images, or `search_agent` | **Octen** | [references/octen.md](references/octen.md) |
 | Fast ranked search, archived URL snapshots & yes/no `criteria` scoring (`Context`), or permitted synthesis (`Ask`/`Reason`/`Research`) | **Perplexity** | [references/perplexity.md](references/perplexity.md) |

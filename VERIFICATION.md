@@ -1,5 +1,13 @@
 # Historical verification log
 
+## 9 December 2026 — v0.12.14 -> v0.12.15 OpenCode A/B/C/D rerun & company YoY routing fix
+
+- **Controlled 4-arm rerun (`OpenCode v2.4.5`, `isoquant/deepseek-v4.1-flash-1017-fast`, exact clean-energy/EV brief):**
+  - **Arm B (native Parallel + `webfetch`):** `106 s`, `15` turns, `40` calls, `$0.0325`, `2/8` fetch failures (`404` + silent `0`-char shell), `3/10` YoY startup growth, 1 podcast (*Volts*).
+  - **Arm C (native Exa + `webfetch`):** `104 s`, `19` turns, `32` calls, `$0.0240`, `3/8` fetch failures (`403` on `pmsuryaghar.gov.in`, `Unsupported application/pdf` on MNRE PDF, silent `0`-char shell), `9/10` YoY startup growth, 1 podcast (*Volts*).
+  - **Arm D on `v0.12.14` (pre-fix):** `116 s`, `17` turns, `31` calls, `$0.0342`, `0/6` fetch errors (live Oct 2026 MNRE PDF), 3 distinct podcasts, but only `3/10` YoY growth because DeepSeek routed Part 3 to Parallel `companies.search` instead of Exa `category:company`.
+  - **Arm D on `v0.12.15` (18-word `SKILL.md` routing fix):** **`41 s`**, **`6` turns**, **`10` calls**, **`$0.0100`**, **`0/4` fetch errors** (OneMotoring, LTA release, MNRE PDF, and `pmsuryaghar.gov.in` in 1 batched `parallel_web_fetch`), 3 verbatim quotes across distinct podcasts, and **`10/10` YoY startup growth** (`270k` cache-read tokens vs. `1.60M–1.83M` on native arms).
+
 ## 8–9 December 2026 — v0.12.13 / v0.12.14 behavioral evals
 
 - **Codex CLI (`codex-cli 0.174.0`, `gpt-6.2-sol`) on `v0.12.13`:** `6/6 PASS` across plain-English shortlist screening (auto-triggered Exa Decisions + Keenable primary verification), hidden-catch UK ETA / EU ETIAS travel policy check (Exa Decisions + Parallel verification), known-URL yes/no screening (`perplexity_context` `criteria`, `noul` only), simple fact lookup (non-over-triggering), strict retrieval-only guardrail, and cost-gate / standing-monitor negative filter (`octen.monitor_preview` dry-run only). Cases 1–2 used calibrated probabilities internally without printing them in user-facing tables; `v0.12.14` adds an explicit display requirement.
