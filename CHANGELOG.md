@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.16 — 9 December 2026
+
+- **`SKILL.md` (readability & self-checking loop):** Break the dense 165-word calibrated-decisions bullet into three scannable sub-bullets (*Tie-break*, *Thresholds & self-check*, *Missing-tool fallback*) for cleaner adherence on open-weight models, and add the self-checking evidence-sufficiency loop (re-search or widen domains when evidence sufficiency is low).
+
 ## 0.12.15 — 9 December 2026
 
 - **`SKILL.md` (company YoY routing fix):** Clarify in the provider-selection table that company/people market maps needing tracked headcount and YoY growth route to Exa (`category:company`), and reserve Parallel `find_verticals`/`search_vertical` for public registries (ClinicalTrials/PubMed) rather than `companies.search` when YoY growth is required. Verified on the controlled OpenCode `DeepSeek-V4.1-Flash` clean-energy brief: Arm D dropped from `17` turns / `31` calls / `116 s` / `$0.0342` / `3/10` YoY growth (`v0.12.14`) to **`6` turns / `10` calls / `41 s` / `$0.0100` / `10/10` YoY growth** with `0` fetch errors.
