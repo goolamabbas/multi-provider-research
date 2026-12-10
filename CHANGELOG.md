@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.12.17 — 10 December 2026
+
+- **`references/exa.md`:** Document `&login` (OAuth + `$10/mo` credits without billable `agent_tools`) separately from `,agent_tools&login` so agents do not accidentally re-enable `agent_run`.
+- **`SKILL.md` & `references/parallel.md`:** Add Octen `Business cards` to strict assistant-only synthesis exclusions, broaden the cost gate to any paid multi-step agent/batch run, and echo the `companies.search` YoY caveat in `references/parallel.md`.
+- **CI, packaging & docs:** Harden `scripts/package-release.py` and `.github/workflows/ci.yml` (frontmatter, bidirectional reference parity, stale ZIP link check), add `v0.12.14–v0.12.16` regression rows to `evals/behavioral-evaluations.md`, fix `2 shows` in `VERIFICATION.md`, and update the companion guide title in `README.md`.
+
 ## 0.12.16 — 9 December 2026
 
 - **`SKILL.md` (readability & self-checking loop):** Break the dense 165-word calibrated-decisions bullet into three scannable sub-bullets (*Tie-break*, *Thresholds & self-check*, *Missing-tool fallback*) for cleaner adherence on open-weight models, and add the self-checking evidence-sufficiency loop (re-search or widen domains when evidence sufficiency is low).

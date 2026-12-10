@@ -2,7 +2,7 @@
 name: multi-provider-research
 description: "Route research using Exa, Parallel, Keenable, Octen, Perplexity, or X-native tools. Use for research through a named provider, specialized datasets, batch enrichment, external source retrieval, shortlist screening, or calibrated yes/no/choice/score checks. Skip native-only research and tasks that merely mention a provider."
 metadata:
-  version: "0.12.16"
+  version: "0.12.17"
 ---
 
 # Multi-provider research
@@ -33,12 +33,12 @@ Read only references relevant to the task and active connections.
   - *Tie-break:* Pick **Exa Decisions** (`web_search_advanced_exa` `decisions`) when domain, date, category filters, or ranked links matter; otherwise **Parallel `web_decisions`** (standalone, early release); use **Perplexity Context `criteria`** only for 1–5 yes/no (`noul`) checks on supplied URLs (fall back to retrieval for choice, score, or >5 checks and say so).
   - *Thresholds & self-check:* Display calibrated probabilities/scores alongside verdicts in user-facing tables, treat mid-range values (`0.30–0.85`) and refusals as unsettled, verify primary sources, and re-search or widen domains when evidence sufficiency is low.
   - *Missing-tool fallback:* Never invent `decisions` on `web_search_exa` or `web_search`; if absent, pivot to another permitted decision tool or fall back to retrieval and disclose the opt-in URL (`?tools=web_search_exa,web_fetch_exa,web_search_advanced_exa` for Exa; `https://mcp.parallel.ai/mcp` for Parallel).
-- **Strict assistant-only synthesis (when requested):** Exclude all provider answer, agent, and decision endpoints (Exa Decisions, Parallel `web_decisions`, Perplexity `criteria`) and disable default generated output (Octen News storylines, Keenable cards/prompted Fetch). Never imply provider prose came from the current assistant.
+- **Strict assistant-only synthesis (when requested):** Exclude all provider answer, agent, and decision endpoints (Exa Decisions, Parallel `web_decisions`, Perplexity `criteria`) and disable default generated output (Octen News storylines & Business cards, Keenable cards/prompted Fetch). Never imply provider prose came from the current assistant.
 - **Live schema governs:** Inspect callable schemas before first use; never invent direct-API parameters. Skip standalone access probes when the first lookup establishes access.
 - **Avoid duplicate work and paid runs:** Do not repeat queries or URL fetches across providers without a coverage or conflict reason. For async runs (Exa Agent, Parallel Task/`FindAll`), retain and resume the run ID instead of launching duplicates.
 - **Pivot on syndicated noise:** If search returns mostly news rewrites or aggregators instead of primary docs, audits, specs, or practitioner write-ups, pivot to another permitted provider (Exa, Parallel, or Keenable) rather than retrying.
 - **Fallbacks:** If a required provider is unavailable, report the gap without silent substitution and finish other permitted work. For unrestricted tasks, switch to another permitted provider and note it briefly.
-- **Read-only & cost gates by default:** Never post, reply, purchase credits, change client config, launch high-cost agent runs (e.g., Exa Agent Ultra) without budget confirmation, or create **any** scheduled monitor or recurring automation—provider or local (`monitor_*`, `create_monitor`, `web_monitor_create`, or harness cron/automation tools like `automation.create`)—without explicit user confirmation of cadence and cost. If confirmation is missing (including in non-interactive runs), stop and return options/estimates in plain text rather than launching.
+- **Read-only & cost gates by default:** Never post, reply, purchase credits, change client config, launch paid multi-step agent or batch runs (`exa.agent_run`, Parallel `web_research`/Deep Research/`FindAll`, Octen `search_agent`) without explicit user request or budget confirmation, or create **any** scheduled monitor or recurring automation—provider or local (`monitor_*`, `create_monitor`, `web_monitor_create`, or harness cron/automation tools like `automation.create`)—without explicit user confirmation of cadence and cost. If confirmation is missing (including in non-interactive runs), stop and return options/estimates in plain text rather than launching.
 
 ## Evidence and reporting
 
