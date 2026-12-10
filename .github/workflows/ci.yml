@@ -17,21 +17,40 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Verify version parity across SKILL.md, CHANGELOG.md, and README.md
+      - name: Verify version parity, frontmatter, and SKILL.md reference links
         run: |
           python3 - <<'PY'
-          import pathlib, re, sys
-          skill = pathlib.Path('skills/multi-provider-research/SKILL.md').read_text()
+          import pathlib, re
+          skill_dir = pathlib.Path('skills/multi-provider-research')
+          skill = (skill_dir / 'SKILL.md').read_text()
           cl = pathlib.Path('CHANGELOG.md').read_text()
           rm = pathlib.Path('README.md').read_text()
-          m = re.search(r'^  version: "([0-9]+\.[0-9]+\.[0-9]+)"$', skill, re.M)
+          openai_yaml = (skill_dir / 'agents/openai.yaml').read_text()
+
+          # Frontmatter & metadata structure checks
+          fm = re.match(r'^---\n([\s\S]*?)\n---\n', skill)
+          assert fm, 'Missing YAML frontmatter in SKILL.md'
+          fm_body = fm.group(1)
+          assert re.search(r'^name:\s+multi-provider-research$', fm_body, re.M), 'Invalid frontmatter name'
+          assert re.search(r'^description:\s+".+"$', fm_body, re.M), 'Missing frontmatter description'
+          m = re.search(r'^  version: "([0-9]+\.[0-9]+\.[0-9]+)"$', fm_body, re.M)
           assert m, 'Missing metadata.version in SKILL.md'
           v = m.group(1)
+          assert 'interface:' in openai_yaml and 'display_name:' in openai_yaml, 'Invalid agents/openai.yaml'
+
+          # Version parity & no stale ZIP links
           assert cl.startswith(f'# Changelog\n\n## {v}'), f'CHANGELOG.md top entry does not match {v}'
           assert f'Version **{v}**' in rm, f'README.md header does not match {v}'
           assert rm.count(f'multi-provider-research-v{v}.zip') == 4, f'README.md ZIP links do not all match {v}'
           assert rm.count(f'releases/tag/v{v}') == 2, f'README.md release tag links do not all match {v}'
-          print(f'Version parity OK: v{v}')
+          all_zips = set(re.findall(r'multi-provider-research-v[0-9]+\.[0-9]+\.[0-9]+\.zip', rm))
+          assert all_zips == {f'multi-provider-research-v{v}.zip'}, f'Stale ZIP link in README.md: {all_zips}'
+
+          # Bidirectional SKILL.md <-> references/*.md parity
+          linked_refs = set(re.findall(r'\(references/([^)]+\.md)\)', skill))
+          disk_refs = {p.name for p in (skill_dir / 'references').glob('*.md')}
+          assert linked_refs == disk_refs, f'SKILL.md refs {linked_refs} != disk refs {disk_refs}'
+          print(f'Parity, frontmatter & refs OK: v{v} ({len(disk_refs)} references)')
           PY
       - name: Package release ZIP and verify SHA-256 and exclusions
         run: |
@@ -39,13 +58,15 @@ jobs:
           cd /tmp/mpr-ci
           sha256sum -c SHA256SUMS
           python3 - <<'PY'
-          import glob, zipfile
+          import glob, pathlib, zipfile
           zpath = glob.glob('/tmp/mpr-ci/multi-provider-research-v*.zip')[0]
           with zipfile.ZipFile(zpath) as z:
               names = z.namelist()
           print('Packaged files:', len(names))
           assert 'multi-provider-research/SKILL.md' in names
           assert 'multi-provider-research/LICENSE' in names
+          disk_refs = {f'multi-provider-research/references/{p.name}' for p in pathlib.Path('skills/multi-provider-research/references').glob('*.md')}
+          assert disk_refs.issubset(set(names)), f'Missing packaged refs: {disk_refs - set(names)}'
           assert not any('evals' in n or 'AGENTS.md' in n or 'CLAUDE.md' in n or 'VERIFICATION.md' in n for n in names), f'Excluded file leaked: {names}'
           print('ZIP inventory OK')
           PY

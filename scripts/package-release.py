@@ -12,8 +12,11 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--output', type=Path, required=True)
 args = parser.parse_args()
 skill = root / 'skills/multi-provider-research'
-version = re.search(r'^  version: "([0-9]+\.[0-9]+\.[0-9]+)"$',
-                    (skill / 'SKILL.md').read_text(), re.M).group(1)
+match = re.search(r'^  version: "([0-9]+\.[0-9]+\.[0-9]+)"$',
+                  (skill / 'SKILL.md').read_text(), re.M)
+if not match:
+    raise ValueError('Missing metadata.version in SKILL.md')
+version = match.group(1)
 tracked = subprocess.check_output(['git', 'ls-files', '-z', 'skills/multi-provider-research'], cwd=root).decode().split('\0')
 files = [(root / p, 'multi-provider-research/' + Path(p).relative_to('skills/multi-provider-research').as_posix()) for p in tracked if p]
 files.append((root / 'LICENSE', 'multi-provider-research/LICENSE'))

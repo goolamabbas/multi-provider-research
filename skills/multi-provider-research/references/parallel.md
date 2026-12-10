@@ -15,7 +15,7 @@ Objective-shaped excerpts (technical, financial, legal, healthcare), PDF/JS fetc
 
 ## Public registries & consumer datasets (`find_verticals` -> `search_vertical`)
 
-- For ClinicalTrials.gov, PubMed, bioRxiv, ChEMBL, CMS Medicare, NPI Registry, `fast` **Places**, or authenticated **Shopping/Flights/Hotels**, call `find_verticals`, check ID, input schema, output type, and price, then call `search_vertical`. Refine if input schema is omitted; treat analytical datasets as synthesis.
+- For ClinicalTrials.gov, PubMed, bioRxiv, ChEMBL, CMS Medicare, NPI Registry, `fast` **Places**, or authenticated **Shopping/Flights/Hotels**, call `find_verticals`, check ID, input schema, output type, and price, then call `search_vertical` (skip `companies.search` when tracked YoY headcount growth is needed and Exa `category:company` is connected). Refine if input schema is omitted; treat analytical datasets as synthesis.
 - **`places.search`:** Name, hours, rating, and distance (no review text—verify critical hours on the venue's site).
 
 ## Research, Batch, and Decisions

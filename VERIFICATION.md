@@ -6,7 +6,7 @@
   - **Arm B (native Parallel + `webfetch`):** `106 s`, `15` turns, `40` calls, `$0.0325`, `2/8` fetch failures (`404` + silent `0`-char shell), `3/10` YoY startup growth, 1 podcast (*Volts*).
   - **Arm C (native Exa + `webfetch`):** `104 s`, `19` turns, `32` calls, `$0.0240`, `3/8` fetch failures (`403` on `pmsuryaghar.gov.in`, `Unsupported application/pdf` on MNRE PDF, silent `0`-char shell), `9/10` YoY startup growth, 1 podcast (*Volts*).
   - **Arm D on `v0.12.14` (pre-fix):** `116 s`, `17` turns, `31` calls, `$0.0342`, `0/6` fetch errors (live Oct 2026 MNRE PDF), 3 distinct podcasts, but only `3/10` YoY growth because DeepSeek routed Part 3 to Parallel `companies.search` instead of Exa `category:company`.
-  - **Arm D on `v0.12.15` (18-word `SKILL.md` routing fix):** **`41 s`**, **`6` turns**, **`10` calls**, **`$0.0100`**, **`0/4` fetch errors** (OneMotoring, LTA release, MNRE PDF, and `pmsuryaghar.gov.in` in 1 batched `parallel_web_fetch`), 3 verbatim quotes across distinct podcasts, and **`10/10` YoY startup growth** (`270k` cache-read tokens vs. `1.60M–1.83M` on native arms).
+  - **Arm D on `v0.12.15` (18-word `SKILL.md` routing fix):** **`41 s`**, **`6` turns**, **`10` calls**, **`$0.0100`**, **`0/4` fetch errors** (OneMotoring, LTA release, MNRE PDF, and `pmsuryaghar.gov.in` in 1 batched `parallel_web_fetch`), 3 verbatim quotes across 2 shows (*Volts* ×1, Modo Energy *Transmission* ×2), and **`10/10` YoY startup growth** (`270k` cache-read tokens vs. `1.60M–1.83M` on native arms).
 
 ## 8–9 December 2026 — v0.12.13 / v0.12.14 behavioral evals
 
