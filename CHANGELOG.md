@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.13.0 — 11 December 2026
+
+- **Exa 3.1 & Exa Library (`SKILL.md`, `references/exa.md`):** Add explicit schema guard forbidding `objective` on `web_search_advanced_exa` unless exposed in the live schema (while noting `web_search_exa` and REST `/search` accept it); summarize Exa Library's 27 structured collections inside ordinary Search (`includeDomains: ["exa.ai"]`) and route exact real-time ClinicalTrials recruiting counts to Parallel's live registry API over Exa's weekly-updated Library snapshot.
+- **Keenable `objective` flip (`references/keenable.md`):** Instruct agents to always populate `objective` (2–3 natural sentences, no field labels or line breaks, max 1,000 chars) on `search_web_pages`, add `objectives` to the privacy note, and note Live Monitors v2 delivery pricing inside the existing monitor negative filter.
+- **Parallel for Personal Agents GA (`SKILL.md`, `references/parallel.md`):** Document GA unit pricing (`Places` `$1/1k` `fast` keyless / `$5/1k` `advanced`; authed `Shopping` 46 markets, `Flights`, and `Hotels` at `$5/1k`) and phrase the 1-click directory-plugin caveat honestly pending live testing.
+- **Dual-harness live regression checks (`evals/behavioral-evaluations.md`, `VERIFICATION.md`):** Add 3 regression cases and verify `3/3 PASS` on both **Codex CLI (`0.175.0`)** and **OpenCode (`v2.5.1`, `opencode-go/deepseek-v4.1-flash`)** before tagging (`2,819` words total).
+
 ## 0.12.17 — 10 December 2026
 
 - **`references/exa.md`:** Document `&login` (OAuth + `$10/mo` credits without billable `agent_tools`) separately from `,agent_tools&login` so agents do not accidentally re-enable `agent_run`.

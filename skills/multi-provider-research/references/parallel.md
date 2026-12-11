@@ -1,10 +1,10 @@
 # Parallel
 
-Objective-shaped excerpts (technical, financial, legal, healthcare), PDF/JS fetch, public registries, standalone `web_decisions`, images, and permitted research/batch jobs. Skip `web_monitor_*` unless authorized.
+Objective-shaped excerpts (technical, financial, legal, healthcare), PDF/JS fetch, live public registries, consumer datasets (Places/Shopping/Flights/Hotels), standalone `web_decisions`, images, and permitted research/batch jobs. Skip `web_monitor_*` unless authorized.
 
 ## Connection surface
 
-- **1-click vs. direct MCP vs. ChatGPT app:** The 1-click connector exposes `web_search` and `web_fetch` only. Direct MCP (`https://mcp.parallel.ai/mcp`) adds keyless `web_decisions`, `fast` `image_search`, and `find_verticals`/`search_vertical` (free registries + `fast` Places); `?login` unlocks `web_research`, full image/Places, and Shopping/Flights/Hotels. ChatGPT app may omit registries. If `web_decisions` is missing, disclose `https://mcp.parallel.ai/mcp`.
+- **1-click vs. direct MCP vs. ChatGPT app:** Direct MCP (`https://mcp.parallel.ai/mcp`) exposes keyless `web_search`, `web_fetch`, `web_decisions`, `fast` `image_search`, and `find_verticals`/`search_vertical` (free live registries + `fast` Places); `?login` unlocks `web_research`, `advanced` image/Places, and Shopping/Flights/Hotels. Directory plugins have historically exposed `web_search` and `web_fetch` only—inspect live tools and disclose `https://mcp.parallel.ai/mcp` if registries or `web_decisions` are missing.
 
 ## Search, Fetch, and Images
 
@@ -15,8 +15,8 @@ Objective-shaped excerpts (technical, financial, legal, healthcare), PDF/JS fetc
 
 ## Public registries & consumer datasets (`find_verticals` -> `search_vertical`)
 
-- For ClinicalTrials.gov, PubMed, bioRxiv, ChEMBL, CMS Medicare, NPI Registry, `fast` **Places**, or authenticated **Shopping/Flights/Hotels**, call `find_verticals`, check ID, input schema, output type, and price, then call `search_vertical` (skip `companies.search` when tracked YoY headcount growth is needed and Exa `category:company` is connected). Refine if input schema is omitted; treat analytical datasets as synthesis.
-- **`places.search`:** Name, hours, rating, and distance (no review text—verify critical hours on the venue's site).
+- For live public registries (ClinicalTrials.gov, PubMed, bioRxiv, ChEMBL, CMS Medicare, NPI Registry at `$0`) or GA consumer datasets (**Places** `$1/1k` `fast` keyless / `$5/1k` `advanced`; authed **Shopping** 46 markets, **Flights** itineraries + booking links, and **Hotels** at `$5/1k`), call `find_verticals`, check ID, input schema, output type, and price, then call `search_vertical` (prefer Exa `category:company` over `companies.search` for tracked YoY headcount growth). Refine if input schema is omitted; treat analytical datasets as synthesis.
+- **`places.search`:** Weekly hours, `open_now`, rating tier, and distance (no review text—verify critical hours on the venue's site).
 
 ## Research, Batch, and Decisions
 
