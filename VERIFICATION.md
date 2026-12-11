@@ -1,5 +1,9 @@
 # Historical verification log
 
+## 11 December 2026 — v0.13.1 Exa Search Best Practices dual-harness check
+
+- **Codex CLI (`codex-cli 0.175.0`) & OpenCode (`v2.5.1`, `opencode-go/deepseek-v4.1-flash`):** `2/2 PASS` on an EU MiCA official regulatory reporting query (Exa only): both harnesses prefixed regulatory queries with `Prefer a specific primary or official answer page.`, kept vague recency out of `startPublishedDate`, avoided stacking `textMaxCharacters` + `enableHighlights` or setting `enableSummary: true`, avoided inventing `objective` on `web_search_advanced_exa`, and cited primary EUR-Lex / ESMA / EBA pages cleanly.
+
 ## 11 December 2026 — v0.13.0 dual-harness provider-sweep regression checks
 
 - **Codex CLI (`codex-cli 0.175.0`) & OpenCode (`v2.5.1`, `opencode-go/deepseek-v4.1-flash`):** `3/3 PASS` on each harness (`6/6 PASS` total) across the three new `v0.13.0` regression cases before tagging:

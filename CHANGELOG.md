@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.13.1 — 11 December 2026
+
+- **`references/exa.md` (Exa Search Best Practices):** Encode four MCP-applicable retrieval practices from `exa.ai/docs/search/best-practices`—positive semantic preference phrasing and the `Prefer a specific primary or official answer page.` prefix on regulatory/filing/clinical/agency queries (omitted on local/product/how-to/specific-page lookups), single content-mode discipline on `web_search_advanced_exa` (no `textMaxCharacters`+`enableHighlights` stacking, no `enableSummary: true` for assistant-written summaries, auto-sized highlights unless pairing with `decisions`), hard-filter vs. `maxAgeHours` discipline, and exact-quote verification in returned text.
+- **Evals & verification (`evals/behavioral-evaluations.md`, `VERIFICATION.md`):** Add regulatory best-practices regression case and verify live on both **Codex CLI (`0.175.0`)** and **OpenCode (`v2.5.1`, `opencode-go/deepseek-v4.1-flash`)** before tagging (`2,943` words total).
+
 ## 0.13.0 — 11 December 2026
 
 - **Exa 3.1 & Exa Library (`SKILL.md`, `references/exa.md`):** Add explicit schema guard forbidding `objective` on `web_search_advanced_exa` unless exposed in the live schema (while noting `web_search_exa` and REST `/search` accept it); summarize Exa Library's 27 structured collections inside ordinary Search (`includeDomains: ["exa.ai"]`) and route exact real-time ClinicalTrials recruiting counts to Parallel's live registry API over Exa's weekly-updated Library snapshot.
