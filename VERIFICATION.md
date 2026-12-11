@@ -1,5 +1,12 @@
 # Historical verification log
 
+## 11 December 2026 — v0.13.0 dual-harness provider-sweep regression checks
+
+- **Codex CLI (`codex-cli 0.175.0`) & OpenCode (`v2.5.1`, `opencode-go/deepseek-v4.1-flash`):** `3/3 PASS` on each harness (`6/6 PASS` total) across the three new `v0.13.0` regression cases before tagging:
+  1. **Exa 3.1 `objective` schema guard:** Both harnesses called `exa.web_search_advanced_exa` with `includeDomains: ["exa.ai"]` and 2026 date bounds with zero `objective` invention and zero schema errors, and fetched `https://exa.ai/blog/exa-3-1` cleanly.
+  2. **Parallel live ClinicalTrials registry vs. Exa weekly Library:** Both harnesses routed exclusively to Parallel (Codex via `parallel.find_verticals` -> `clinical_trials.search_trials`; OpenCode read `references/parallel.md` and queried ClinicalTrials.gov v2 live via `parallel.web_fetch`) with zero Exa calls.
+  3. **Keenable `search_web_pages` `objective` population:** Both harnesses populated `objective` with natural sentences (no field labels or line breaks) on every Keenable `search_web_pages` call (OpenCode read `references/keenable.md` first and populated `objective` on 3/3 calls).
+
 ## 9 December 2026 — v0.12.14 -> v0.12.15 OpenCode A/B/C/D rerun & company YoY routing fix
 
 - **Controlled 4-arm rerun (`OpenCode v2.4.5`, `isoquant/deepseek-v4.1-flash-1017-fast`, exact clean-energy/EV brief):**

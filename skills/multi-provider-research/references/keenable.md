@@ -1,14 +1,14 @@
 # Keenable
 
-High-recall discovery, long-document passages (Dynamic Snippets), date/point-in-time index queries, and clean Markdown fetch. Skip `*_monitor*` and `get_deliveries` unless authorized.
+High-recall discovery, long-document passages (Dynamic Snippets), date/point-in-time index queries, and clean Markdown fetch. Skip `*_monitor*` and `get_deliveries` unless authorized (Live Monitors v2 bill `$2/1k` non-empty deliveries + `$1/1k` extra results past 10th).
 
 ## Privacy note
 
-Keenable logs queries, URLs, prompts, and results on keyless and default-policy accounts. Limit queries to public facts unless your org has zero data retention.
+Keenable logs queries, objectives, URLs, prompts, and results on keyless and default-policy accounts. Limit queries to public facts unless your org has zero data retention.
 
 ## Search (`search_web_pages`)
 
-- Describe the page and evidence sought rather than stuffing keywords.
+- Describe the ideal page in `query`, and **always populate `objective`** with 2–3 natural sentences (no field labels or line breaks, max 1,000 chars) covering known facts/dates, task context, source rules, and unknowns—ranking uses `query` + `objective` at no extra cost.
 - **Modes:** Prefer `pro` for depth when exposed; use `realtime` only for latency (does not guarantee fresher content). Keyless `/mcp-public` may omit `mode`.
 - **Assistant-only synthesis:** Set `disable_cards: true` (card URLs expire in 1 day) and omit Fetch `prompt` (runs a page LLM).
 - **Dates & point-in-time:**
