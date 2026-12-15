@@ -2,7 +2,7 @@
 
 Version **0.13.1** · [Changelog](CHANGELOG.md) · [Maintainer evals](evals/behavioral-evaluations.md) · [Historical verification log](VERIFICATION.md)
 
-A portable research-routing skill for any AI app or agent supporting the open [Agent Skills](https://agentskills.io/) standard or single-skill ZIP uploads. It selects the smallest useful set of available research providers, automatically triggers calibrated decisions when prompts ask for shortlist screening or probability checks, respects provider and synthesis restrictions, verifies source evidence, and reports material gaps.
+A portable research-routing skill for any AI app or agent supporting the open [Agent Skills](https://agentskills.io/) standard or single-skill ZIP uploads. It selects the smallest useful set of available research providers, uses structured judgments when they help compare options or prioritize review, respects provider and synthesis restrictions, verifies source evidence, and reports material gaps.
 
 The skill covers Octen, Keenable Search/Fetch, Exa Search/Agent/Connect, Perplexity, Parallel, and authenticated X interfaces. It works with any available subset, including one provider. Provider access, authentication, billing, and available operations depend on your environment.
 

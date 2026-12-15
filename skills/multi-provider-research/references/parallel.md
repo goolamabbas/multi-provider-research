@@ -20,7 +20,7 @@ Objective-shaped excerpts (technical, financial, legal, healthcare), PDF/JS fetc
 
 ## Research, Batch, and Decisions
 
-- **`web_decisions`:** Standalone judgment over live web evidence (early release; schema may change; up to 100 `noul` (yes/no), `choice`, or `score` answers + citations)—not summaries or exact extraction.
+- **`web_decisions`:** Early release. Follow its invocation restrictions. Use ordinary retrieval for factual yes/no checks and exact fields. Verify call-level citations per answer.
 - **`web_research`:** Same-call provider synthesis (auth required). Pass `previous_response_id` for follow-ups (not polling; unavailable under ZDR).
 - **Task / Deep Research / Task Group / FindAll:** Async via Task MCP, API, or CLI (`FindAll` = entity discovery; `Task Group` = row enrichment). Pilot small; stop without polling if a progress URL says so.
 - **Data connectors:** Index Partners run automatically—never pass in `data_sources`. Verify citations for explicit `data_sources`.
