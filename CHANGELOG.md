@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.0 — 15 December 2026
+
+- Read exact facts directly. Use structured judgments when they help compare options, and check each answer against the source passage before acting.
+- Keep verified evidence across searches and focus follow-ups on missing information. Distinguish missing answers, refusals and numerical uncertainty.
+- Read the selected provider’s guidance and validate an unfamiliar request with one real lookup before repeating it. The Exa workflow works without a separate specialist skill.
+
 ## 0.13.1 — 11 December 2026
 
 - **`references/exa.md` (Exa Search Best Practices):** Encode four MCP-applicable retrieval practices from `exa.ai/docs/search/best-practices`—positive semantic preference phrasing and the `Prefer a specific primary or official answer page.` prefix on regulatory/filing/clinical/agency queries (omitted on local/product/how-to/specific-page lookups), single content-mode discipline on `web_search_advanced_exa` (no `textMaxCharacters`+`enableHighlights` stacking, no `enableSummary: true` for assistant-written summaries, auto-sized highlights unless pairing with `decisions`), hard-filter vs. `maxAgeHours` discipline, and exact-quote verification in returned text.
