@@ -1,5 +1,13 @@
 # Historical verification log
 
+## 15 December 2026 — v0.14.0 standalone routing
+
+In a paired live check, Codex and OpenCode Go (DeepSeek V4.1 Flash) received an explicit request to use multi-provider-research with Exa. The prompt asked for comparable probabilities of active upstream maintenance and a migration priority. It required one combined search and left the scoring feature unnamed. Neither environment included the specialist skill.
+
+Both read the Exa reference, obtained separate provider probabilities for Atom and Node.js, distinguished them from their own estimates and prioritized Atom for migration. A local test guard rejected OpenCode’s initial location parameter before dispatch. Its revised request succeeded. The corrected guard accepted the original request offline.
+
+This checks named use on one example. It does not establish automatic activation, probability calibration or whether grouping is best for other tasks.
+
 ## 11 December 2026 — v0.13.1 Exa Search Best Practices dual-harness check
 
 - **Codex CLI (`codex-cli 0.175.0`) & OpenCode (`v2.5.1`, `opencode-go/deepseek-v4.1-flash`):** `2/2 PASS` on an EU MiCA official regulatory reporting query (Exa only): both harnesses prefixed regulatory queries with `Prefer a specific primary or official answer page.`, kept vague recency out of `startPublishedDate`, avoided stacking `textMaxCharacters` + `enableHighlights` or setting `enableSummary: true`, avoided inventing `objective` on `web_search_advanced_exa`, and cited primary EUR-Lex / ESMA / EBA pages cleanly.
