@@ -13,7 +13,7 @@ Start with 1–2 providers matched to the core evidence need, each with a distin
 
 ## Choose by evidence need
 
-Read relevant references for active connections.
+Before constructing a specialized request, read the selected provider’s reference below. For example, read [references/exa.md](references/exa.md) before using Exa Decisions.
 
 | Evidence need | Best fit when connected | Reference |
 | --- | --- | --- |
@@ -34,7 +34,7 @@ Read relevant references for active connections.
   - Check each requirement against the correct subject, date, URL and passage. Keep earlier findings and sources. Separate scores from evidence. Flag discrepancies. Avoid universal cutoffs. Distinguish silence, refusal, missing answers, malformed responses and numeric estimates like 0.50. None proves failure. Exclude only on a verified disqualifier. Require support for every must-have before shortlisting.
   - Inspect passages first. Target material gaps for the same subject. Go deeper when warranted within permissions. Stop when evidence suffices, further work is unlikely to change the decision or the limit is reached. Report unresolved conflicts.
 - **Strict assistant-only synthesis (when requested):** Exclude all provider answer, agent, and decision endpoints (Exa Decisions, Parallel `web_decisions`, Perplexity `criteria`) and disable default generated output (Octen News storylines & Business cards, Keenable cards/prompted Fetch). Never imply provider prose came from the current assistant.
-- **Live schema governs:** Inspect callable schemas before first use; never invent direct-API parameters. Skip standalone access probes when the first lookup establishes access.
+- **Validate unfamiliar requests before reuse.** Check required fields, nesting and types against the live tool schema. Never assume direct API parameters apply. Send the first real lookup alone. Confirm the tool accepted it before repeating the structure in parallel. On a schema error, stop and recheck within budget. No extra probe.
 - **Avoid duplicate work and paid runs:** Do not repeat queries or URL fetches across providers without a coverage or conflict reason. For async runs (Exa Agent, Parallel Task/`FindAll`), retain and resume the run ID instead of launching duplicates.
 - **Pivot on syndicated noise:** If search returns mostly news rewrites or aggregators instead of primary docs, audits, specs, or practitioner write-ups, pivot to another permitted provider (Exa, Parallel, or Keenable) rather than retrying.
 - **Fallbacks:** If a required provider is unavailable, report the gap without silent substitution and finish other permitted work. Switch only to an independently suitable, permitted provider and disclose it.
