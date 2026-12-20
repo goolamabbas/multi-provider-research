@@ -1,5 +1,9 @@
 # Historical verification log
 
+## 21 December 2026 — v0.14.4 Octen location and HTML
+
+Codex and OpenCode Go each ran R18 once with simulated Octen tools and the skill explicitly requested. Both named Toronto, skipped the first result for Vancouver, requested raw HTML from the Toronto fixture and reported the requirement and tab target correctly. The fixture returned fixed results regardless of query. This checks tool arguments and handling of returned evidence. It does not test live ranking or automatic activation.
+
 ## 21 December 2026 — v0.14.3 source selection and reading priorities
 
 Codex and OpenCode Go each ran ten scenarios covering five behaviours with simulated tools. The prompts explicitly requested the skill. Both used the correct historical cutoff and respected the restriction on higher-priced extraction. OpenCode sometimes read an extra page, attempted a radius search before asking for coordinates and used authorised Advanced extraction where Fast would have sufficed.
