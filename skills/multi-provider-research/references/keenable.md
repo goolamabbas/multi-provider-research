@@ -2,9 +2,11 @@
 
 Use for historical discovery, Dynamic Snippets and clean page text. Skip monitor and delivery tools unless authorised.
 
-## Privacy note
+## Privacy and session continuity
 
 Keenable logs queries, objectives, URLs, prompts, and results on keyless and default-policy accounts. Limit queries to public facts unless your org has zero data retention.
+
+Omit `session_id` on the first call. When supported, reuse the returned ID for later Keenable searches and fetches in the same conversation only.
 
 ## Search (`search_web_pages`)
 
