@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.14.4 — 21 December 2026
+
+- Name required locations in Octen queries and check that results cover the right area. Use location settings as hints.
+- Request Octen’s raw HTML only when the page structure matters.
+- Treat Jinko fares as cached estimates and verify price and availability with the seller.
+- Reuse a Keenable session ID only for later calls in the same conversation when the tool supports it.
+
 ## 0.14.3 — 21 December 2026
 
 - When reads are limited, choose pages that answer the most important remaining questions.
