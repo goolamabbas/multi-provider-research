@@ -2,7 +2,7 @@
 name: multi-provider-research
 description: "Route research using Exa, Parallel, Keenable, Octen, Perplexity, or X-native tools. Use for research through a named provider, specialized datasets, batch enrichment, external source retrieval, shortlist screening, or structured yes/no/choice/score checks. Skip native-only research and tasks that merely mention a provider."
 metadata:
-  version: "0.14.2"
+  version: "0.14.3"
 ---
 
 # Multi-provider research
@@ -24,7 +24,9 @@ Identify the missing fact. Inspect connected tools and read the relevant referen
 | What a known page said then, ranked search or synthesis | [Perplexity](references/perplexity.md) saved copies |
 | Posts, threads, Articles, trends, counts or bookmarks | [Authenticated X](references/x-routing.md) |
 
-Keep queries focused. Where supported, give the objective separately with relevant context from earlier turns. Strip private details from all outbound fields. Group questions sharing likely sources. Inspect returned passages before another call. Target only unresolved gaps.
+Group questions that share likely sources. Keep queries focused. Where supported, give the objective separately with relevant context from earlier turns. Strip private details from outbound fields.
+
+Read existing passages first. With limited reads, choose pages that cover the most important unanswered questions. One page may cover several. Check for gaps before spending another read on the same point.
 
 ## Permissions
 
@@ -48,7 +50,7 @@ Keep queries focused. Where supported, give the objective separately with releva
 
 ## Evidence and reporting
 
-- Prefer original sources. Count syndication once. Reject AI mirrors as primary evidence. Follow links and redirects to the specific item. Cite the final page. Check terms and exceptions before relying on a snippet. Direct passage selection separately where useful. For empty JS pages try permitted Parallel/Keenable Fetch or Octen advanced extraction.
+- Prefer original sources. Count syndication once. Reject AI mirrors as primary evidence. Follow links to the specific item. Apply source restrictions to the final URL after redirects. Exclude a destination outside the allowed host or path even if the original link qualified. Cite the final page or report that none qualified. Check terms and exceptions before relying on a snippet. Direct passage selection separately where useful. For empty JS pages try permitted Parallel/Keenable Fetch or Octen advanced extraction.
 - Check freshness, coverage and comparable periods. Distinguish publication, indexing, capture and retrieval. An as-of request sets a cutoff. Report unknown capture times and missing copies explicitly.
 - Check translated filters for added or lost criteria. Mark estimates. Use requested public professional fields only. Avoid private contacts and sensitive personal data.
 - Stop when further retrieval is unlikely to change the answer. Credit completed contributions only. Explain material gaps, conflicts and unusual sources. Tie each charge to the operation asked about. If its cost is missing, say it is unknown even when your own check was free. For audits or async work use the [reporting checklist](references/reporting-checklist.md).
