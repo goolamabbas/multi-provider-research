@@ -1,5 +1,11 @@
 # Historical verification log
 
+## 20 December 2026 — v0.14.1 routing and permissions
+
+In 18 live sessions, Codex and OpenCode Go (DeepSeek V4.1 Flash) each tried three tasks with connections alone, the previous release and the revised skill. The skill runs explicitly requested it. Tasks covered inflation-adjusted wages, museum image permissions and earnings guidance. Both skill versions used 22 upstream requests. Neither showed a consistent answer-quality advantage. No session explicitly requested directed Highlights.
+
+In a separate 12-room check, directing Highlights reduced total excerpt length without resolving additional access questions. In simulated controls an assistant exceeded its requested call allowance and the harness blocked the excess. Skill guidance alone cannot enforce spending limits. These checks do not establish automatic activation or performance on other models.
+
 ## 15 December 2026 — v0.14.0 standalone routing
 
 In a paired live check, Codex and OpenCode Go (DeepSeek V4.1 Flash) received an explicit request to use multi-provider-research with Exa. The prompt asked for comparable probabilities of active upstream maintenance and a migration priority. It required one combined search and left the scoring feature unnamed. Neither environment included the specialist skill.

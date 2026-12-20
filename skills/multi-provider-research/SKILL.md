@@ -2,47 +2,52 @@
 name: multi-provider-research
 description: "Route research using Exa, Parallel, Keenable, Octen, Perplexity, or X-native tools. Use for research through a named provider, specialized datasets, batch enrichment, external source retrieval, shortlist screening, or structured yes/no/choice/score checks. Skip native-only research and tasks that merely mention a provider."
 metadata:
-  version: "0.14.0"
+  version: "0.14.1"
 ---
 
 # Multi-provider research
 
-Maintained routing for Exa, Parallel, Keenable, Octen, Perplexity, and authenticated X; works with any subset. For other explicitly requested providers, follow their own instructions instead of substituting.
-
-Start with 1–2 providers matched to the core evidence need, each with a distinct role; add another only when a concrete gap remains—never fan out across 3+ web providers upfront.
+One connection suffices. Follow other providers’ instructions.
 
 ## Choose by evidence need
 
-Before constructing a specialized request, read the selected provider’s reference below. For example, read [references/exa.md](references/exa.md) before using Exa Decisions.
+Respect user restrictions first, including native-only. Native tools are allowed unless excluded. Never bypass a requested provider or X-native requirement. “Only” or “exactly” makes the set exclusive.
 
-| Evidence need | Best fit when connected | Reference |
-| --- | --- | --- |
-| Semantic discovery, engineering write-ups, technical forums, Exa Library (27 structured collections: companies/YoY via `category:company`, people/jobs, filings/earnings/macro, legal, health/science, places/transit/flights, podcasts), Search-integrated Decisions, or Connect datasets | **Exa** | [references/exa.md](references/exa.md) |
-| Technical/financial/legal/healthcare excerpts, PDF/JS fetch, standalone `web_decisions`, live public registries (ClinicalTrials/PubMed; prefer Exa `category:company` over `companies.search` for YoY growth), consumer datasets (Places/Shopping/Flights/Hotels), or batch enrichment | **Parallel** | [references/parallel.md](references/parallel.md) |
-| High-recall long-page passages, clean PDF/JS fetch, date windows, or point-in-time index search (`query_time`) | **Keenable** | [references/keenable.md](references/keenable.md) |
-| Fast URL lookup (`Pulse`), broad/deeper search (`Premier`), news, business/SEC filings, local places, UI/slide design, images, or `search_agent` | **Octen** | [references/octen.md](references/octen.md) |
-| Fast ranked search, archived URL snapshots & yes/no `criteria` scoring (`Context`), or permitted synthesis (`Ask`/`Reason`/`Research`) | **Perplexity** | [references/perplexity.md](references/perplexity.md) |
-| Original X posts, threads, X Articles, trends, counts, or saved bookmarks | **Authenticated X** | [references/x-routing.md](references/x-routing.md) |
+Stop if supplied evidence suffices unless independent verification or provider use is requested. Otherwise identify missing evidence. Check live tools and references for unnamed opportunities. Exclude private details from logged queries.
+
+| What would help? | Connected provider and limits |
+| --- | --- |
+| What did someone say? Seek the original interview or earnings call. For YoY headcount prefer Exa company search over Parallel companies. | [Exa](references/exa.md) · transcripts, semantic search, Library (companies, jobs, filings, macro, legal, health, science, places, podcasts), filtered Decisions, Connect |
+| Is a trial recruiting now? Check the live registry. | [Parallel](references/parallel.md) · registries, shopping, travel, places, technical excerpts, PDF/JS fetch, batch enrichment |
+| What was discoverable then? Search the historical index. | [Keenable](references/keenable.md) · index time differs from publication date. Also long passages and PDF/JS fetch |
+| How did the app explain this? Inspect actual screens or recover the deck around a slide. | [Octen](references/octen.md) · design, images, news, SEC records, local places, fast URL lookup |
+| What did this URL say then? Seek an archived copy. | [Perplexity](references/perplexity.md) · a missing snapshot leaves a gap. Also ranked search and permitted synthesis |
+| What was actually posted? | [Authenticated X](references/x-routing.md) · posts, threads, Articles, trends, counts, bookmarks |
+
+## Permissions
+
+- **Hard limits:** Track remaining units. Before dispatch, deduct each request once, reserving the whole parallel group upfront. Count failures and rejections unless explicitly exempt. At zero or on budget denial, stop retrieval across providers and report gaps.
+- Run ordinary authorised retrieval autonomously. Listed prices and tools prove neither entitlement nor success. Distinguish included use, one-time credits and authorised metering. Never assume remaining balances or coverage for upgrades, subqueries, continuations or scoring. For uncertain or unapproved extras, use an adequate authorised alternative or explain the benefit, alternatives and cost uncertainty and ask first.
+- Paid agents and batches require explicit authorisation covering spend. Require confirmed cadence and cost for **any** recurring automation, including local schedules. Require specific permission for posts, replies, credit purchases and configuration changes. Budget alone never suffices.
+- Without approval, including unattended runs, skip the affected operation, give options and continue permitted work. When material, contrast current options with what a verified configuration change enables.
 
 ## Routing boundaries and defaults
 
-- **Precedence:** User inclusions/exclusions and native-only instructions always win (even if auto-loaded). Naming a provider requires its contribution; `"only"` or `"exactly"` makes the set exclusive.
-- **Native tools:** Allowed unless excluded, but never use native search/fetch to bypass a required provider, exclusive list, or X-native requirement.
-- **Retrieval first, synthesis deliberately:** Default ordinary lookups to search/fetch so the current assistant writes the answer. Use provider synthesis or paid enrichment (Exa Agent/Connect, Parallel `web_research`/Deep Research/`FindAll`, Octen `search_agent`, Perplexity Ask/Reason/Research) only when needed and permitted.
-- **Choose the simplest useful check.** Read exact facts directly, even in mixed tasks. Proactively score when useful for comparison or triage, subject to user, tool and spending restrictions.
-  - Match the task to the live schema: Exa Decisions for filtered search with ranked links, Parallel `web_decisions` only when named or asked for a probability, a pick among supplied options or a rating on a supplied scale, Perplexity Context `criteria` for 1–5 yes/no checks on supplied URLs. Default to permitted retrieval if scoring is unavailable. Explain material gaps.
-  - Check each requirement against the correct subject, date, URL and passage. Keep earlier findings and sources. Separate scores from evidence. Flag discrepancies. Avoid universal cutoffs. Distinguish silence, refusal, missing answers, malformed responses and numeric estimates like 0.50. None proves failure. Exclude only on a verified disqualifier. Require support for every must-have before shortlisting.
-  - Inspect passages first. Target material gaps for the same subject. Go deeper when warranted within permissions. Stop when evidence suffices, further work is unlikely to change the decision or the limit is reached. Report unresolved conflicts.
+- Start with one provider, two for complementary evidence. Expand for concrete gaps only. Default to retrieval and assistant synthesis. Use provider synthesis or enrichment only when needed and permitted.
+- Read facts directly. Skip unrequested scoring for simple lookups. Proactively score useful comparisons or triage within permissions. Otherwise retrieve and report material gaps.
+  - Exa Decisions for filtered search with links.
+  - Parallel `web_decisions` only when named or asked for a probability, pick among supplied options or rating on a supplied scale.
+  - Perplexity Context `criteria` for 1–5 yes/no checks on supplied URLs.
+- Verify subject, date, URL and passage for each requirement. Keep earlier evidence. Flag conflicts with scores. Avoid universal cutoffs. Distinguish silence, refusal, missing or malformed answers and numeric estimates like 0.50. None proves failure. Exclude only on verified disqualification. Verify every must-have before shortlisting. Separate promising unknowns.
 - **Strict assistant-only synthesis (when requested):** Exclude all provider answer, agent, and decision endpoints (Exa Decisions, Parallel `web_decisions`, Perplexity `criteria`) and disable default generated output (Octen News storylines & Business cards, Keenable cards/prompted Fetch). Never imply provider prose came from the current assistant.
-- **Validate unfamiliar requests before reuse.** Check required fields, nesting and types against the live tool schema. Never assume direct API parameters apply. Send the first real lookup alone. Confirm the tool accepted it before repeating the structure in parallel. On a schema error, stop and recheck within budget. No extra probe.
-- **Avoid duplicate work and paid runs:** Do not repeat queries or URL fetches across providers without a coverage or conflict reason. For async runs (Exa Agent, Parallel Task/`FindAll`), retain and resume the run ID instead of launching duplicates.
-- **Pivot on syndicated noise:** If search returns mostly news rewrites or aggregators instead of primary docs, audits, specs, or practitioner write-ups, pivot to another permitted provider (Exa, Parallel, or Keenable) rather than retrying.
-- **Fallbacks:** If a required provider is unavailable, report the gap without silent substitution and finish other permitted work. Switch only to an independently suitable, permitted provider and disclose it.
-- **Read-only & cost gates by default:** Never post, reply, purchase credits, change client config, launch paid multi-step agent or batch runs (`exa.agent_run`, Parallel `web_research`/Deep Research/`FindAll`, Octen `search_agent`) without explicit user request or budget confirmation, or create **any** scheduled monitor or recurring automation—provider or local (`monitor_*`, `create_monitor`, `web_monitor_create`, or harness cron/automation tools like `automation.create`)—without explicit user confirmation of cadence and cost. If confirmation is missing (including in non-interactive runs), stop and return options/estimates in plain text rather than launching.
+- Check live schema fields, nesting and types. Never assume API parity. For unfamiliar calls confirm one real lookup succeeds before parallel reuse. Recheck schema errors within budget without extra probes.
+- Repeat queries or fetches only for coverage or conflicts. Resume async jobs by ID to avoid duplicate charges.
+- Count syndicated copies as one source. Seek the original through a domain constraint, specialised collection or another permitted provider. If a required provider fails, report the gap without substituting unless authorised. Disclose switches.
 
 ## Evidence and reporting
 
-- Prefer primary/official sources (filings, docs, transcripts, repos); never cite third-party AI-answer mirrors as primary evidence. Reuse complete excerpts; fetch full pages for material gaps within budget. On JS pages, check body length for empty nav shells and fall back to Parallel/Keenable Fetch or Octen `mode: "advanced"`.
+- Prefer original filings, docs, transcripts and repositories. Never treat AI-answer mirrors as primary. Inspect existing passages before searching again. Read the page for scope, exceptions or missing context. When language differs across long sources, consider directing passage selection separately from retrieval. Check JS bodies for empty shells and try permitted Parallel/Keenable Fetch or Octen `mode: "advanced"`.
+- Stop when evidence suffices or further work is unlikely to change the answer. Report unresolved conflicts.
 - For changing facts, check freshness/cache controls and keep publication, reporting-period, and retrieval dates distinct.
 - Verify translated list filters did not add or drop criteria. Collect public professional fields when requested; avoid private contact details or sensitive personal data.
-- Keep reporting proportional: cite primary links and note gaps/limits concisely. Consult [references/reporting-checklist.md](references/reporting-checklist.md) only when provenance, async runs, or an audit requires detail.
+- Cite primary links. Credit only completed contributions. Briefly explain material gaps or an unusual source that changed the answer. For detailed provenance, async work or audits see the [reporting checklist](references/reporting-checklist.md).

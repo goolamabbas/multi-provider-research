@@ -5,7 +5,7 @@ Interactive search, extraction, and optional `search_agent` synthesis across Oct
 ## Operation selection
 
 - **`pulse_search`:** Fast lookup for known sites/docs (no domain/date/language filters). Default `mode: "lite"` returns schemeless URLs/titles; `"standard"` adds highlights and optional `full_content` (1st result free). Use `search` or `news_search` for fresh/filtered lookups.
-- **`search` vs. `premier_search`:** `search` for routine lookups; `premier_search` (deeper retrieval/reranking, pricier) for niche pages. Both—and `broad_search`—support `result_type: "dynamic"` and `full_content: {enable: true}` (first 10 free PAYG; all billed on Search Plans).
+- **`search` vs. `premier_search`:** `search` for routine lookups; `premier_search` (deeper retrieval/reranking, pricier) for niche pages only if exposed and its higher price is authorised. Both—and `broad_search`—support `result_type: "dynamic"` and `full_content: {enable: true}` (first 10 free PAYG; all billed on Search Plans).
 - **`broad_search`:** Multi-angle discovery. Pass one self-contained question, bound `max_queries` (default 5; sub-queries can bill separately), and deduplicate URLs.
 - **`news_search`:** Current reporting. Set `subjects.enable: false` under assistant-only synthesis (storylines are default-on summaries ignoring domain filters).
 - **`business_search`:** Company/person cards, SEC EDGAR `records` (default on; filtered by filing date only, not deduplicated against links), and ranked sources. Cards ignore domain/date/language filters and default to `entities.count: 2` (raise for 3+); verify card figures in sources (cards can lag), or set `entities.enable: false` for source-only provenance.
