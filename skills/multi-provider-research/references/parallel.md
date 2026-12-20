@@ -1,19 +1,20 @@
 # Parallel
 
-Objective-shaped excerpts (technical, financial, legal, healthcare), PDF/JS fetch, live public registries, consumer datasets (Places/Shopping/Flights/Hotels), standalone `web_decisions`, images, and permitted research/batch jobs. Skip `web_monitor_*` unless authorized.
+Skip `web_monitor_*` unless authorised.
 
 ## Connection surface
 
-- **1-click vs. direct MCP vs. ChatGPT app:** Direct MCP (`https://mcp.parallel.ai/mcp`) exposes keyless `web_search`, `web_fetch`, `web_decisions`, `fast` `image_search`, and `find_verticals`/`search_vertical` (free live registries + `fast` Places); `?login` unlocks `web_research`, `advanced` image/Places, and Shopping/Flights/Hotels. Directory plugins have historically exposed `web_search` and `web_fetch` only—inspect live tools and disclose `https://mcp.parallel.ai/mcp` if registries or `web_decisions` are missing.
+Inspect the live tools. Direct MCP (`https://mcp.parallel.ai/mcp`) can expose registries and Decisions missing from plugins. Keyless access includes search, fetch and fast image search. Sign-in (`?login`) enables research and additional paid options.
 
 ## Search, Fetch, and Images
 
 - **`web_search`:** One `objective` + 1–3 keyword `search_queries` (3–6 words; do not repeat the question in both). `site:` on bare domains only, no quotes.
-- **`web_fetch`:** Up to 20 URLs/call (clean on PDFs/JS). Keep `full_content` off by default—`full_content: true` is unbounded and can overflow limits. Follow an item link directly before escalating extraction. Check the resolved URL and item-specific rights.
+- **`web_fetch`:** Start with `fast` for pages and PDFs (up to 20 URLs). Leave unbounded `full_content` off. Follow a direct item link if available. Check warnings, `final_url` when present and item-specific terms.
+- If Fast misses public content behind a control, consider `mode: "advanced"` only when exposed and the higher charge is authorised. It never uses free daily calls. Describe the target in `objective`, e.g. “Annual Pro price behind the monthly/annual toggle.” Respect access restrictions. Reading permission does not cover transactions.
 - **Hard filters:** Put preferences in `objective`; hard domain/date rules need `x-parallel-mcp-config`, not `site:`. Avoid date filters that drop still-valid legal authority.
 - **`image_search`:** Short queries + visual `objective`; keep direct image URL and source page (keyless = `fast` only).
 
-## Public registries & consumer datasets (`find_verticals` -> `search_vertical`)
+## Specialised datasets
 
 - Inspect `find_verticals` for live registries, Places, Shopping, Flights or Hotels. Check access, price, ID, input schema and output fields before `search_vertical`. Refine if schema is missing. Treat analytical responses as synthesis. Current company size alone cannot establish growth.
 - **`places.search`:** Weekly hours, `open_now`, rating tier, and distance (no review text—verify critical hours on the venue's site).
@@ -25,4 +26,4 @@ Objective-shaped excerpts (technical, financial, legal, healthcare), PDF/JS fetc
 - **Task / Deep Research / Task Group / FindAll:** Async via Task MCP, API, or CLI (`FindAll` = entity discovery; `Task Group` = row enrichment). Pilot small; stop without polling if a progress URL says so.
 - **Data connectors:** Index Partners run automatically—never pass in `data_sources`. Verify citations for explicit `data_sources`.
 
-Docs: [Parallel MCP](https://docs.parallel.ai/integrations/mcp/quickstart) · [Data Connectors](https://docs.parallel.ai/resources/data-connectors) · [FindAll](https://docs.parallel.ai/findall-api/findall-quickstart) · [Pricing](https://docs.parallel.ai/getting-started/pricing)
+Docs: [Parallel MCP](https://docs.parallel.ai/integrations/mcp/quickstart) · [Extract modes](https://docs.parallel.ai/extract/modes) · [Data Connectors](https://docs.parallel.ai/resources/data-connectors) · [FindAll](https://docs.parallel.ai/findall-api/findall-quickstart) · [Pricing](https://docs.parallel.ai/getting-started/pricing)

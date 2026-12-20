@@ -24,7 +24,9 @@ Identify the missing fact. Inspect connected tools and read the relevant referen
 | What a known page said then, ranked search or synthesis | [Perplexity](references/perplexity.md) saved copies |
 | Posts, threads, Articles, trends, counts or bookmarks | [Authenticated X](references/x-routing.md) |
 
-Keep queries focused. Where supported, give the objective separately with relevant context from earlier turns. Strip private details from all outbound fields. Group questions sharing likely sources. Inspect returned passages before another call. Target only unresolved gaps.
+Group questions that share likely sources. Keep queries focused. Where supported, give the objective separately with relevant context from earlier turns. Strip private details from outbound fields.
+
+Read existing passages first. With limited reads, choose pages that cover the most important unanswered questions. One page may cover several. Check for gaps before spending another read on the same point.
 
 ## Permissions
 
