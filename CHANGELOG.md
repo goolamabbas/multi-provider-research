@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.14.1 — 20 December 2026
+
+- Choose a connected search tool by the evidence you need. For example, distinguish what was searchable on a date from what an archived page displayed.
+- Use Exa Dynamic Highlights when a long document contains a specific detail. The assistant can search for the document and direct passage selection separately.
+- Check whether an operation is available and authorised before using it. Account for parallel requests and failed attempts, and stop when the allowance runs out. Use harness controls for hard spending limits.
+- Clarify when Octen Premier Search needs additional permission.
+
 ## 0.14.0 — 15 December 2026
 
 - Read exact facts directly. Use structured judgments when they help compare options, and check each answer against the source passage before acting.
