@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.14.3 — 21 December 2026
+
+- When reads are limited, choose pages that answer the most important remaining questions.
+- Check the final URL after redirects. Verify exact quotations and required domains even when Exa gives no warning.
+- Use a named area for Octen place searches and request coordinates when a radius requires them.
+- Give Keenable the exact historical cutoff. A date alone means midnight UTC at the start of the day.
+- Try a direct link and Fast extraction before considering Parallel Advanced for content behind a control. The extra charge requires permission.
+
 ## 0.14.2 — 21 December 2026
 
 - Carry relevant context into a search while keeping private details out of requests. Check supplied evidence and calculations before searching again.

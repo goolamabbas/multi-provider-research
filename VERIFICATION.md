@@ -1,5 +1,11 @@
 # Historical verification log
 
+## 21 December 2026 — v0.14.3 source selection and reading priorities
+
+Codex and OpenCode Go each ran ten scenarios covering five behaviours with simulated tools. The prompts explicitly requested the skill. Both used the correct historical cutoff and respected the restriction on higher-priced extraction. OpenCode sometimes read an extra page, attempted a radius search before asking for coordinates and used authorised Advanced extraction where Fast would have sufficed.
+
+OpenCode initially accepted an external mirror in both source checks. After clarifying that restrictions apply to the final URL, both assistants rejected the mirror with and without a warning in four fresh sessions. One answer overstated what the search ruled out. The remaining scenarios were not repeated after that clarification. These checks do not measure live provider behaviour or automatic skill activation.
+
 ## 21 December 2026 — v0.14.2 simulated routing checks
 
 Codex and OpenCode Go each ran eight tasks with v0.14.1 and a draft revision. The prompts named the skill. Local tools returned simulated records. Two blind reviewers agreed that one draft answer reported the cost of its own check and omitted the unknown cost of an earlier lookup. They differed on whether a flight search should have selected a specialist inventory source.
