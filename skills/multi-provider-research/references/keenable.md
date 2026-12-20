@@ -14,7 +14,7 @@ Keenable logs queries, objectives, URLs, prompts, and results on keyless and def
 - **Dates & point-in-time:**
   - `published_after`/`published_before` filter publication date (undated pages may drop; pair with `site`/`exclude_domains` on breaking topics to curb syndicated rewrites).
   - `acquired_after`/`acquired_before` filter index acquisition date.
-  - `query_time` searches the index *as it stood* at a past instant (`"7d"` = as of 7 days ago, not the last 7 days); pair with explicit dates since relative deltas count back from now.
+  - `query_time` searches the index *as it stood* at a past instant (`"7d"` = as of 7 days ago, not the last 7 days); pair with explicit dates since relative deltas count back from now. A matching index entry does not prove the page text at that time.
 - **Domains:** `site` targets one domain; `exclude_domains` excludes hosts/subdomains. Check validation on public suffixes like `.gov`.
 
 ## Fetch (`fetch_page_content`)
