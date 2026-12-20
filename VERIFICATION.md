@@ -1,5 +1,11 @@
 # Historical verification log
 
+## 21 December 2026 — v0.14.2 simulated routing checks
+
+Codex and OpenCode Go each ran eight tasks with v0.14.1 and a draft revision. The prompts named the skill. Local tools returned simulated records. Two blind reviewers agreed that one draft answer reported the cost of its own check and omitted the unknown cost of an earlier lookup. They differed on whether a flight search should have selected a specialist inventory source.
+
+After two clarifications, both assistants reran those two tasks. All four answers distinguished unknown charges or unverified availability correctly. Both flight runs selected the simulated inventory source. The other six tasks were not repeated on the final wording. These checks do not measure automatic activation, live provider coverage or production costs.
+
 ## 20 December 2026 — v0.14.1 routing and permissions
 
 In 18 live sessions, Codex and OpenCode Go (DeepSeek V4.1 Flash) each tried three tasks with connections alone, the previous release and the revised skill. The skill runs explicitly requested it. Tasks covered inflation-adjusted wages, museum image permissions and earnings guidance. Both skill versions used 22 upstream requests. Neither showed a consistent answer-quality advantage. No session explicitly requested directed Highlights.

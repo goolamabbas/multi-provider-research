@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.14.2 — 21 December 2026
+
+- Carry relevant context into a search while keeping private details out of requests. Check supplied evidence and calculations before searching again.
+- Distinguish what a historical search could find from what a saved page showed. Follow links to the specific item and check for exceptions.
+- Select the specialist source a task requires and check which sources actually contributed. A cached fare alone cannot confirm a booking.
+- Report the cost of the operation the user asked about. A free check tells you nothing about the price of an earlier lookup.
+
 ## 0.14.1 — 20 December 2026
 
 - Choose a connected search tool by the evidence you need. For example, distinguish what was searchable on a date from what an archived page displayed.
