@@ -2,7 +2,7 @@
 name: multi-provider-research
 description: "Route research using Exa, Parallel, Keenable, Octen, Perplexity, or X-native tools. Use for research through a named provider, specialized datasets, batch enrichment, external source retrieval, shortlist screening, or structured yes/no/choice/score checks. Skip native-only research and tasks that merely mention a provider."
 metadata:
-  version: "0.14.7"
+  version: "0.14.8"
 ---
 
 # Multi-provider research
@@ -23,7 +23,8 @@ Identify the missing fact. Inspect connected tools and read the relevant referen
 | What a search could find then, long passages or PDF/JS | [Keenable](references/keenable.md) historical index |
 | Quick lookups | [Octen](references/octen.md) Web Search or [Perplexity](references/perplexity.md) Fast Search |
 | Screens, slides, media, news, SEC or places | [Octen](references/octen.md) |
-| What a known page said then, ranked search or synthesis | [Perplexity](references/perplexity.md) saved copies |
+| What a known page said on a past date | [Perplexity](references/perplexity.md) saved copies or [Exa](references/exa.md) Snapshot via an authorised API request or an MCP tool that exposes `snapshotAsOf` |
+| Ranked search or synthesis | [Perplexity](references/perplexity.md) |
 | Posts, threads, Articles, trends, counts or bookmarks | [Authenticated X](references/x-routing.md) |
 
 Group questions that share likely sources. Keep queries focused. Where supported, give the objective separately with relevant context from earlier turns. Strip private details from outbound fields.
@@ -55,6 +56,6 @@ Check passages across the results already returned. If a promising page could se
 ## Evidence and reporting
 
 - Prefer originals. Count syndication once. Reject AI mirrors as primary evidence. Follow item links. Enforce host and path restrictions after redirects. Cite the final page or report no match. Check terms and exceptions. Verify the requested service at the intended time (e.g. last orders versus closing). Direct passage selection separately where useful. For empty JS pages try permitted Parallel/Keenable Fetch or Octen advanced extraction.
-- Check freshness, coverage and comparable periods. Distinguish publication, indexing, capture and retrieval. An as-of request sets a cutoff. Report unknown capture times and missing copies explicitly.
+- Check freshness, coverage and comparable periods. Distinguish publication, indexing, capture and retrieval. An as-of date is a cutoff, not a capture timestamp. Report unknown capture times and missing copies. For historical comparisons, preserve the original results and highlights where permitted.
 - Check translated filters for added or lost criteria. Mark estimates. Use requested public professional fields only. Avoid private contacts and sensitive personal data.
 - Stop when further retrieval is unlikely to change the answer. Credit completed contributions only. Explain material gaps, conflicts and unusual sources. Never infer authentication from tool availability or missing billing data. Report charges per operation in the original currency. Missing cost means unknown, even if another call was free. For audits or async work use the [reporting checklist](references/reporting-checklist.md).

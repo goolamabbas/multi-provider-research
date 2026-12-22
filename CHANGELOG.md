@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.8 — 23 December 2026
+
+- When you need to know what a page said on a past date, consider Perplexity’s saved copies or Exa Snapshot. Use Exa Snapshot through an authorised API request or an MCP tool that exposes `snapshotAsOf`.
+- Distinguish the date you asked about from the date a provider saved the page. Report missing copies and unknown capture times.
+- If Exa has no saved copy of a Markdown page, try its verified HTML equivalent at the same cutoff when permitted.
+
 ## 0.14.7 — 22 December 2026
 
 - For MCP setup, we recommend signing in or using an API key. One provider is enough, and its free allowance may cover your needs.
