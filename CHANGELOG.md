@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.6 — 22 December 2026
+
+- Consider Parallel’s specialist searches for flights, hotel stays, shopping and nearby places.
+- Check the currency and total for everyone travelling, the full cost and terms of a stay, and the exact product variant and pack size.
+- Check when the requested service is available. A restaurant may stop taking orders before it closes.
+
 ## 0.14.5 — 22 December 2026
 
 - Consider Perplexity Fast Search alongside Octen Web Search for quick lookups.

@@ -16,8 +16,11 @@ Inspect the live tools. Direct MCP (`https://mcp.parallel.ai/mcp`) can expose re
 
 ## Specialised datasets
 
-- Inspect `find_verticals` for live registries, Places, Shopping, Flights or Hotels. Check access, price, ID, input schema and output fields before `search_vertical`. Refine if schema is missing. Treat analytical responses as synthesis. Current company size alone cannot establish growth.
-- **`places.search`:** Weekly hours, `open_now`, rating tier, and distance (no review text—verify critical hours on the venue's site).
+- Use `find_verticals` before `search_vertical`. Check access, price, ID, inputs and output fields. Refine if schema is missing. Treat analysis as synthesis. Current company size cannot establish growth.
+- **Flights:** Compare the whole party’s itinerary total. Confirm currency if omitted. MCP may lack the API currency selector.
+- **Hotels:** The price cap is nightly before taxes and fees. Check stay total, occupancy, room type and cancellation terms.
+- **Shopping:** Match price and availability to the exact variant and pack size on the seller’s page.
+- **Places:** Use weekly hours, `open_now`, rating tier and distance. Look elsewhere for reviews. Confirm service times with the venue.
 
 ## Research, Batch, and Decisions
 
