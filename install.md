@@ -4,6 +4,8 @@ Instructions for the agent receiving the installation request.
 
 Install the latest stable release from https://github.com/goolamabbas/multi-provider-research into this application's supported skills directory. This installs research instructions only, not provider connections, accounts, credentials, or paid services.
 
+When explaining setup, recommend connecting one MCP provider by signing in or using an API key. An account may include free usage. Keyless access is best effort where available. Installation does not require authentication.
+
 ## Choose the destination
 
 Honor the scope requested by the user or project instructions. For project-only installation, use this application's documented project skills directory—for example, `<project>/.agents/skills/multi-provider-research` in Codex, OpenCode, or Droid, or `<project>/.claude/skills/multi-provider-research` in Claude Code. Do not write a personal installation when project scope is requested. Treat “for all my projects” as a request for personal installation for the current application, not installation into every application. For personal installation, consult current application documentation/configuration; do not assume one shared directory works in every application. If scope is unspecified, prefer project scope inside a project and report that choice. Ask only if the application, project root, or supported destination cannot be established.

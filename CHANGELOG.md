@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.7 — 22 December 2026
+
+- For MCP setup, we recommend signing in or using an API key. One provider is enough, and its free allowance may cover your needs.
+- The skill can still use keyless connections on a best-effort basis where providers offer them.
+- Report charges in their original currency. Treat missing costs as unknown and avoid guessing how a connection was authenticated.
+
 ## 0.14.6 — 22 December 2026
 
 - Consider Parallel’s specialist searches for flights, hotel stays, shopping and nearby places.

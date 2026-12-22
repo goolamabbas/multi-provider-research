@@ -2,12 +2,12 @@
 name: multi-provider-research
 description: "Route research using Exa, Parallel, Keenable, Octen, Perplexity, or X-native tools. Use for research through a named provider, specialized datasets, batch enrichment, external source retrieval, shortlist screening, or structured yes/no/choice/score checks. Skip native-only research and tasks that merely mention a provider."
 metadata:
-  version: "0.14.6"
+  version: "0.14.7"
 ---
 
 # Multi-provider research
 
-One connection suffices. Follow provider instructions and user restrictions. Respect native-only and X-native requests. “Only” or “exactly” excludes alternatives. Otherwise native tools are allowed. Never silently replace a required provider.
+Recommend one authenticated MCP connection (OAuth or API key) for setup. Use available keyless tools on a best-effort basis. Follow provider instructions and user restrictions. Respect native-only and X-native requests. “Only” or “exactly” excludes alternatives. Otherwise native tools are allowed. Never silently replace a required provider.
 
 ## Choose by evidence need
 
@@ -57,4 +57,4 @@ Check passages across the results already returned. If a promising page could se
 - Prefer originals. Count syndication once. Reject AI mirrors as primary evidence. Follow item links. Enforce host and path restrictions after redirects. Cite the final page or report no match. Check terms and exceptions. Verify the requested service at the intended time (e.g. last orders versus closing). Direct passage selection separately where useful. For empty JS pages try permitted Parallel/Keenable Fetch or Octen advanced extraction.
 - Check freshness, coverage and comparable periods. Distinguish publication, indexing, capture and retrieval. An as-of request sets a cutoff. Report unknown capture times and missing copies explicitly.
 - Check translated filters for added or lost criteria. Mark estimates. Use requested public professional fields only. Avoid private contacts and sensitive personal data.
-- Stop when further retrieval is unlikely to change the answer. Credit completed contributions only. Explain material gaps, conflicts and unusual sources. Tie each charge to the operation asked about. If its cost is missing, say it is unknown even when your own check was free. For audits or async work use the [reporting checklist](references/reporting-checklist.md).
+- Stop when further retrieval is unlikely to change the answer. Credit completed contributions only. Explain material gaps, conflicts and unusual sources. Never infer authentication from tool availability or missing billing data. Report charges per operation in the original currency. Missing cost means unknown, even if another call was free. For audits or async work use the [reporting checklist](references/reporting-checklist.md).
