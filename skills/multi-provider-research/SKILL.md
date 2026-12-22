@@ -2,7 +2,7 @@
 name: multi-provider-research
 description: "Route research using Exa, Parallel, Keenable, Octen, Perplexity, or X-native tools. Use for research through a named provider, specialized datasets, batch enrichment, external source retrieval, shortlist screening, or structured yes/no/choice/score checks. Skip native-only research and tasks that merely mention a provider."
 metadata:
-  version: "0.14.4"
+  version: "0.14.5"
 ---
 
 # Multi-provider research
@@ -20,13 +20,16 @@ Identify the missing fact. Inspect connected tools and read the relevant referen
 | Transcripts, filings, specialist datasets, filtered search or judgments | [Exa](references/exa.md). For tracked YoY headcount prefer company history over a current directory. |
 | Live registries, travel, technical excerpts, PDF/JS or batch enrichment | [Parallel](references/parallel.md) |
 | What a search could find then, long passages or PDF/JS | [Keenable](references/keenable.md) historical index |
-| Screens, slides, media, news, SEC, places or quick lookup | [Octen](references/octen.md) |
+| Quick lookups | [Octen](references/octen.md) Web Search or [Perplexity](references/perplexity.md) Fast Search |
+| Screens, slides, media, news, SEC or places | [Octen](references/octen.md) |
 | What a known page said then, ranked search or synthesis | [Perplexity](references/perplexity.md) saved copies |
 | Posts, threads, Articles, trends, counts or bookmarks | [Authenticated X](references/x-routing.md) |
 
 Group questions that share likely sources. Keep queries focused. Where supported, give the objective separately with relevant context from earlier turns. Strip private details from outbound fields.
 
-Read existing passages first. With limited reads, choose pages that cover the most important unanswered questions. One page may cover several. Check for gaps before spending another read on the same point.
+Among equally suitable authorised options, prefer the lowest known extra cost. Count confirmed allowances and likely follow-up reads.
+
+Check passages across the results already returned. If a promising page could settle the remaining question, read it before upgrading or switching providers. With limited reads, prioritise pages covering several gaps.
 
 ## Permissions
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.5 — 22 December 2026
+
+- Consider Perplexity Fast Search alongside Octen Web Search for quick lookups.
+- When options suit the task equally well, factor in confirmed allowances and likely follow-up reads.
+- Check the passages already returned and read promising pages before paying for a more expensive search or switching providers.
+
 ## 0.14.4 — 21 December 2026
 
 - Name required locations in Octen queries and check that results cover the right area. Use location settings as hints.
