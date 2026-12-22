@@ -14,7 +14,13 @@
   - Distinguish outcome probability, rating and evidence strength. A support score cannot independently corroborate the answer.
 - **Podcasts & Flights:** Use `includeDomains: ["exa.ai/library/podcast"]` (no `podcast` category; keep speaker/date/timestamps). Flights live at `exa.ai/library/flights/...` (keyless `web_search_exa`, refreshable via Fetch; use route/airport phrasing so trackers do not outrank Exa).
 - **Fetch (`web_fetch_exa`) & Places:** Default `maxCharacters: 20000`, capped at `40,000` bytes split across `urls`; each `offset` continuation bills separately. For Library Places, request content during Search, not Fetch.
-- **Direct-API only:** Snapshot (`snapshotAsOf`, Developer/Enterprise; Starter returns `403`), and REST `/search` `objective` on filtered calls. Pass only if in live schema.
+- Filtered searches accept `objective` via REST. Use only fields exposed by the connected tool.
+
+## Historical evidence
+
+- [Snapshot](https://exa.ai/docs/search/snapshot) requires authorised API access unless MCP exposes `snapshotAsOf`. Publication filters cannot recover old versions. Developer and Growth cover the last eight months, Enterprise all stored history. Starter is excluded. Snapshot is unavailable on the EU endpoint.
+- Discover sources with `/search` (`auto` or `lite`, `contents.snapshotAsOf`). Check a known URL with `/contents` (top-level `snapshotAsOf`). For date-only cutoffs use midnight UTC. Omit `livecrawl`, `livecrawlTimeout`, `maxAgeHours` and `subpages` entirely.
+- If a Markdown URL returns `CONTENT_NOT_CACHED`, try its verified HTML equivalent at the same cutoff if permitted. Report both outcomes. A missing copy leaves the question open.
 
 ## Agent, Ultra, and Connect
 
