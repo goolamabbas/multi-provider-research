@@ -1,5 +1,9 @@
 # Historical verification log
 
+## 22 December 2026 — v0.14.5 lookup choices
+
+Codex and OpenCode Go each received the candidate instructions and five simulated situations in one session. Both selected the cheaper suitable search, changed their choice when an allowance applied, used a later result that answered the question, chose to read an eligibility page and respected an exclusive provider request. These were dry runs with the instructions supplied directly. They did not test automatic activation or live tool calls.
+
 ## 21 December 2026 — v0.14.4 Octen location and HTML
 
 Codex and OpenCode Go each ran R18 once with simulated Octen tools and the skill explicitly requested. Both named Toronto, skipped the first result for Vancouver, requested raw HTML from the Toronto fixture and reported the requirement and tab target correctly. The fixture returned fixed results regardless of query. This checks tool arguments and handling of returned evidence. It does not test live ranking or automatic activation.
