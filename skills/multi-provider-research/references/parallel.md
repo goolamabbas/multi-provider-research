@@ -1,32 +1,28 @@
 # Parallel
 
-Skip `web_monitor_*` unless authorised.
-
-## Connection surface
-
-Inspect the live tools. Direct MCP (`https://mcp.parallel.ai/mcp`) can expose registries and Decisions missing from plugins. Keyless access includes search, fetch and fast image search. Sign-in (`?login`) enables research and additional paid options.
+Keyless access does not establish price.
 
 ## Search, Fetch, and Images
 
-- **`web_search`:** One `objective` + 1–3 keyword `search_queries` (3–6 words; do not repeat the question in both). `site:` on bare domains only, no quotes.
+- **`web_search`:** One `objective`. If supported, add 1–3 distinct `search_queries` (3–6 words). `site:` on bare domains only, no quotes.
 - **`web_fetch`:** Start with `fast` for pages and PDFs (up to 20 URLs). Leave unbounded `full_content` off. Follow a direct item link if available. Check warnings, `final_url` when present and item-specific terms.
 - If Fast misses public content behind a control, consider `mode: "advanced"` only when exposed and the higher charge is authorised. It never uses free daily calls. Describe the target in `objective`, e.g. “Annual Pro price behind the monthly/annual toggle.” Respect access restrictions. Reading permission does not cover transactions.
-- **Hard filters:** Put preferences in `objective`; hard domain/date rules need `x-parallel-mcp-config`, not `site:`. Avoid date filters that drop still-valid legal authority.
-- **`image_search`:** Short queries + visual `objective`; keep direct image URL and source page (keyless = `fast` only).
+- **Hard filters:** Use an existing enforceable source policy or another permitted tool. Neither `site:` nor `objective` enforces domain or date limits. Never change configuration to work around missing filters.
+- **`image_search`:** Give short queries and a visual objective. Choose `fast` explicitly when adequate. Signed-in calls can default to costlier `advanced`. Keep image and source page URLs.
 
 ## Specialised datasets
 
-- Use `find_verticals` before `search_vertical`. Check access, price, ID, inputs and output fields. Refine if schema is missing. Treat analysis as synthesis. Current company size cannot establish growth.
+- Use `find_verticals` before `search_vertical`. Check current ID, schema, price and fields. Treat analysis as synthesis. Use `companies.search` for leads when offered. Verify identity, dates, latest stage and size with issuers. Current size cannot establish growth.
 - **Flights:** Compare the whole party’s itinerary total. Confirm currency if omitted. MCP may lack the API currency selector.
-- **Hotels:** The price cap is nightly before taxes and fees. Check stay total, occupancy, room type and cancellation terms.
+- **Hotels:** The price cap is nightly before taxes and fees. Check occupancy, room, cancellation, breakfast charges and final stay total.
 - **Shopping:** Match price and availability to the exact variant and pack size on the seller’s page.
-- **Places:** Use weekly hours, `open_now`, rating tier and distance. Look elsewhere for reviews. Confirm service times with the venue.
+- **Places:** Distance cannot establish walking time. Check hours and `open_now`. Look elsewhere for reviews. Confirm service times with the venue.
 
-## Research, Batch, and Decisions
+## Delegated work
 
-- **`web_decisions`:** Early release. Follow its invocation restrictions. Use ordinary retrieval for factual yes/no checks and exact fields. Verify call-level citations per answer.
-- **`web_research`:** Same-call provider synthesis (auth required). Pass `previous_response_id` for follow-ups (not polling; unavailable under ZDR).
-- **Task / Deep Research / Task Group / FindAll:** Async via Task MCP, API, or CLI (`FindAll` = entity discovery; `Task Group` = row enrichment). Pilot small; stop without polling if a progress URL says so.
+- `web_decisions` is separate from search. Use only for authorised Parallel Decisions requests following the tool’s conditions. Retrieve facts with ordinary search.
+- **`web_research`:** Signed-in provider synthesis. Check completion and `effort_used`. Use `previous_response_id` for follow-ups, not polling (unavailable under ZDR).
+- **Task MCP:** If available and authorised, use FindAll for discovery and Task Group for row enrichment. Pilot small. Honour instructions to return a progress URL without polling.
 - **Data connectors:** Index Partners run automatically—never pass in `data_sources`. Verify citations for explicit `data_sources`.
 
 Docs: [Parallel MCP](https://docs.parallel.ai/integrations/mcp/quickstart) · [Extract modes](https://docs.parallel.ai/extract/modes) · [Data Connectors](https://docs.parallel.ai/resources/data-connectors) · [FindAll](https://docs.parallel.ai/findall-api/findall-quickstart) · [Pricing](https://docs.parallel.ai/getting-started/pricing)

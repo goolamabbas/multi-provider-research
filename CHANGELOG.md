@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.15.0 — 23 December 2026
+
+- Use specialist searches for company lists and original sources for named facts. Verify which fields each partner supplied.
+- Narrow lookups before upgrading. Pair Perplexity highlight inputs, revalidate saved pages, check Keenable batches and Octen slide coverage, and trace X replies by author and parent. Keep optional scoring separate from ordinary retrieval.
+- Choose tools by the evidence required. Consider dated search with page text, direct reads of known URLs and additional archives when the evidence conflicts.
+- Check retrieval restrictions before dispatch. Distinguish a failed connection from a global stop. Keep provider-generated analysis out of assistant-only research.
+- Check live spending controls and reserve requests for collecting results. Shorten provider references and remove conflicting instructions for direct API and CLI access.
+
 ## 0.14.9 — 23 December 2026
 
 - Use authorised MCP connections and built-in research tools. The skill leaves credentials to the connected tool and keeps direct API programming separate, even when a budget is available.

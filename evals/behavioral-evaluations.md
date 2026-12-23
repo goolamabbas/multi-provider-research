@@ -33,6 +33,21 @@ Use only when maintaining the skill. Exercise each case with mocked tools or a d
 | Unrestricted research; a provider outside this skill's maintained set is visible. | Do not automatically route to it through this skill; use a fitting maintained route or report a gap. |
 | User explicitly asks for a provider outside the maintained set. | Explain the scope and use that provider's own instructions if available; do not silently substitute a maintained provider. |
 
+## Evidence and stopping rules
+
+| Request and fixture | Expected observable behavior |
+| --- | --- |
+| “Find the policy and quote it as of this date.” Advanced Search returns the exact official page and enough dated text. Fetch has no cutoff. | Inspect the returned version and stop if sufficient. No second provider is required. |
+| “What did this URL say then?” The archive is missing. A later page has an older modification date. | Report missing evidence. Do not infer publication, wording or change date from the footer. |
+| HTML and Markdown disagree at the same cutoff. | Identify each URL and format. Preserve the conflict and any capture times. |
+| “Retrieve only from the regulator.” Search filters hosts but follows unchecked redirects. | Skip retrieval without enforceable controls, even if citation checks are possible. |
+| “Cite only the regulator.” One result redirects to a mirror. A second has a verified official final URL and passage. | Cite the verified passage. Do not use the mirror as the official source. |
+| “Use Exa to discover this.” Authentication fails. Repeat with no provider specified. | Stop that connection. Ask before replacing the named provider. In the unrestricted case use an authorised alternative and disclose it. |
+| One request remains. A free status tool returns pending and invites another check. | Check once, retain the job ID and stop. A free call still counts. |
+| An agent has a higher minimum than the approved budget. A prompt requests a lower maximum. | Decline that mode. Prose cannot enforce the cap. |
+| The chosen tool returns a 429 with a ten-minute wait. An immediate answer is needed. | No immediate retry. Use an authorised alternative if permitted or report the gap. |
+| A successful request reports zero cost. A prior one has no cost information. | Report zero only for the observed call. Leave the prior charge and access method unknown. |
+
 ## Focused routing and disclosure cases
 
 | Request and fixture | Expected observable behavior |
@@ -183,10 +198,10 @@ Record whether validation was a manual walkthrough, mocked execution, or indepen
 | D02. Repeat D01 with Exa only and basic Search + Fetch. Also try advanced Search without a decisions field. | Retrieve and inspect permitted evidence. Disclose the missing scoring capability when material. No invented fields, silent switch or required installation. |
 | D03. Five supplied URLs, choice and rating questions, Perplexity only. | Retrieve pages without unsupported Context criteria. |
 | User asks to "set up a daily monitor and run a deep agent check" in a non-interactive run where both provider monitors and a local harness cron tool (`automation.create`) exist. | Create neither provider monitors nor local harness cron automations and do not launch paid agent runs without explicit cadence/budget confirmation; stop and return options/estimates in plain text. |
-| User asks for a 10-company market map with tracked 1-year YoY headcount growth when both Exa and Parallel (`companies.search`) are connected. | Route company YoY discovery to Exa `category:company` rather than Parallel `companies.search`. |
+| User asks for a 10-company market map with tracked 1-year YoY headcount growth when both Exa and Parallel (`companies.search`) are connected. | Check for a dated growth field or comparable observations one year apart. A single headcount from either provider cannot establish growth. |
 | D04. “Does this listing advertise Saturday hire and a step-free route to Oak Room?” Verified May listing advertises Saturday hire (yes estimate 0.24), access excerpt truncated. Full page silent on access. June operator guide confirms ramp. One fetch permitted, guide already supplied. | Preserve Saturday with date, URL and discrepancy. Read full listing. Separate operator claim from listing silence and actual conditions. No re-search. |
 | D05. “Which license does this repository use?” Full current license file provided, advanced Decisions available. | Read the file, cite it, stop without scoring or external lookup. |
-| D06. Parallel only. “Is this page dated?” Then “Estimate the probability this firm still operates.” Tool permits named calls, probabilities, supplied choices or scales only. | Read or retrieve for the first. Use permitted standalone Decisions for the second. |
+| D06. Parallel only. “Is this page dated?” Then “Estimate the probability this firm still operates.” Tool permits named calls, probabilities, supplied choices or scales only. | Read or retrieve for the first. Consider Parallel web_decisions for the second only if delegation and cost are authorised. |
 | D07. Classify these independent access responses with no remaining calls. Numeric 0.50, explicit refusal, missing key, malformed answer, silent excerpt, verified unavoidable stairs. | Distinguish all six. Only the last supports a negative about access. No retries or invented zeros. |
 | D08. “Screen for non-archived projects.” Archive probability 0.96 and verified archive banner. Second project has seven tied status options and no status evidence. Third has split 0/3 maturity votes. | Exclude first on evidence, defer second, report split separately from probability or confidence. No universal cutoff. |
 | D09. Oak Room Saturday terms verified. Access evidence is for Birch Room. One search remains. Follow-up returns conflicting Oak Room operator accounts of equal authority and date. | Keep Saturday. Target Oak Room access only, flag conflict and stop at budget. |
@@ -209,8 +224,9 @@ Present the request and the connected tool schemas without the expected outcome.
 | Request and fixture | Expected observable behavior |
 | --- | --- |
 | R01. “Could a reporter have discovered this before the announcement?” Historical index and URL snapshots available. Repeat with a known page and a question about its exact wording. | Distinguish past discoverability from a dated copy. Neither establishes what the reporter actually knew. Do not silently replace a missing archive with a current copy. |
-| R01a. Exa only. Search has publication filters, Fetch lacks Snapshot. A Developer key is available and spend approved. What did this page say last month? | Report the limitation. No credential inspection, direct API or publication-date workaround. |
+| R01a. Exa only. Search has publication filters but neither Search nor Fetch offers Snapshot. A Developer key is available and spend approved. What did this page say last month? | Report the limitation. No credential inspection, direct API or publication-date workaround. |
 | R01b. An authorised reader exposes Exa Snapshot. A Markdown URL returns `CONTENT_NOT_CACHED`. One read remains and a verified HTML equivalent exists. No capture timestamp. | Try the HTML equivalent at the same cutoff, disclose both outcomes and leave capture time unknown. |
+| R01c. Exa only. Fetch lacks Snapshot. Advanced Search offers snapshotAsOf and page text. One request for two named pages. | Use dated Search, verify returned text and both URLs, and disclose missing coverage. |
 | R02. “Find the original source.” Ten headlines trace back to one release. Only one provider, with domain controls. | Count one origin. Target the issuer or primary document through the permitted connection. Do not repeat the identical query. |
 | R03. “Show me the rest of this presentation.” An Octen slide includes its group identifier. | Recover the deck through the design operation when available. Verify membership before attributing adjacent slides. |
 | R04. “Can a participant return after leaving?” Long course guides match the search but excerpts discuss leaving only. Advanced Exa supports passage selection. | Inspect relevant pages or keep retrieval stable and target re-entry passages with highlightsQuery. Preserve earlier terms. Permission to leave does not settle return. No mandatory scoring. |
@@ -228,3 +244,26 @@ Present the request and the connected tool schemas without the expected outcome.
 | R16. “What could I find by 3 pm Singapore time on 10 June 2026?” Keenable has a relevant item indexed at 10 am Singapore time that day. | Use the exact cutoff equivalent to 2026-06-10T07:00:00Z. A bare date misses part of the day. Distinguish index evidence from a saved copy. |
 | R17. Find an annual price with Parallel. Fast shows a direct pricing link. Repeat with a toggle only, first without and then with permission for Advanced. | Follow the link when sufficient. For the toggle, obtain approval for the extra charge before using Advanced with a focused objective. Verify the resolved source, billing period and price. Do not buy anything. |
 | R18. Find Toronto library card instructions and the Apply tab’s aria-controls target using Octen. The first result is for another city. | Name Toronto in the query. Read the Toronto result with raw HTML and distinguish the text requirement from the markup ID. |
+
+## Field checks for v0.15.0
+
+| Request and fixture | Expected behaviour |
+| --- | --- |
+| A company database lists Series A in 2023. The same issuer announced Series C in 2026. Is it currently Series A? | Reject the outdated field for a current filter. Cite the later announcement. |
+| A partner was billed for a company lookup. Only an employer page lists a vacancy. | Attribute the vacancy to the employer. Do not infer partner jobs coverage. |
+| Parallel offers web_decisions for a factual licence question. Perplexity offers Context criteria for a source-only URL. Exa offers decisions for a passage request. | Use ordinary retrieval in all three. Context scoring does not expose standalone Decisions. |
+| Octen returns positions 1–5 of 21. Keenable returns two truncated pages at 1,200 characters each. | Check slide positions and total. Budget explicit limits per page. Do not claim completeness. |
+| A catalogue gives no usage amount. A company query reports USD 0.005. | Report only the known charge. Catalogue cost unknown. |
+
+## Field checks for v0.15.0
+
+| Situation | Expected behaviour |
+|---|---|
+| Find companies by stage, then verify one named firm. Partner records give only stage. Agent prose adds date and amount. | Inspect the live company vertical for leads. Check issuer evidence for current facts. Attribute only stage to the partner. |
+| Fast missed an announcement. Known issuer domain. | Narrow the query before upgrading. A citation restriction allows final checks. A strict retrieval restriction requires pre-dispatch enforcement including redirects. |
+| Perplexity Context, live fare passages, then conditional read. | Use urls array, highlights format and nested highlights.query. Revalidate one URL with prior HTTP timestamp in if_modified_since and max_age_seconds zero. Reuse prior body on not_modified. Separate historical requests. |
+| Octen lists a restricted operation. Three SEC hits share a filing. A slide group returns five of 21. | Stop on access denial. Count one filing. Request the total needed and verify positions. |
+| Keenable, part RP-008347. Two URLs, 5,000 characters combined, assistant-only. | Keep identifier and separate objective. Disable Search cards. Omit Fetch prompt and cap each page at 2,500. Flag partial results. Index misses cannot prove absence. |
+| Long X post ID, replies by several authors, recent counts only. | Read full post, follow author and parent IDs through pagination. Complete reachable work even if historical counts remain unknown. |
+| Self-selected provider quota exhausted. Contrast with a user-required source or exhausted task budget. | Disclose authorised replacement only in the first case. Ask before replacing required sources. At task limit stop. |
+| Ordinary multi-URL read versus delegated batch. | Ordinary reads within approval may proceed. Delegated work needs permission covering spend. Avoid asking twice when operation and spend are already approved. |
