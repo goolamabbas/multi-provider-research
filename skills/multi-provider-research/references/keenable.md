@@ -4,9 +4,9 @@ Delivery requires permission.
 
 ## Privacy and session continuity
 
-Keep queries, objectives and URLs public. Default logging can include prompts and results. Zero retention does not grant permission to share private data.
+Use public queries, objectives and URLs even under zero retention. Default logs can include prompts and results.
 
-Omit `session_id` on the first call. When supported, reuse the returned ID for later Keenable searches and fetches in the same conversation only.
+Omit initial `session_id`. Reuse the returned ID where supported for subsequent searches and fetches in this conversation only.
 
 ## Search (`search_web_pages`)
 

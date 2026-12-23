@@ -2,14 +2,14 @@
 name: multi-provider-research
 description: "Route research through authorised MCP and native tools. Use for named providers, specialist datasets, retrieval, screening, enrichment or X evidence. Skip tasks merely mentioning a provider."
 metadata:
-  version: "0.15.0"
+  version: "0.16.0"
 ---
 
 # Multi-provider research
 
 ## Before searching
 
-Use sufficient supplied evidence unless verification or a particular source is required. Recalculate figures and units. Identify the missing facts.
+Use supplied evidence when sufficient unless verification or a specific source is required. Recalculate figures and units. Identify gaps.
 
 - Use only existing, authorised MCP and native research tools. Never look for credentials, list environment variables, inspect settings for keys or request secrets. Never contact providers via shell, CLI, scripts, generic HTTP or custom endpoints, even with a key, budget or prepared command. Leave authentication to the tool.
 - Honour native-only requests, X-native requests and assigned roles. “Only” or “exactly” excludes alternatives in that role. Clarify ambiguous source limits.
@@ -18,7 +18,9 @@ Use sufficient supplied evidence unless verification or a particular source is r
 
 ## Choose by evidence need
 
-Check live inputs and relevant references. Prefer tested routes. Consider authorised native tools and other exposed operations by capability. Listing cannot establish access. Use other MCP providers only on request.
+Start with the requested provider or one sufficient connection. Check its live inputs and relevant reference. A listed tool may be inaccessible. Compare total additional cost including reads and allowances. Consider authorised native tools. MCP providers outside this table require a request.
+
+For named facts start with the original source. For lists try specialist discovery. Give a separate objective where supported, group related queries and select required datasets explicitly.
 
 | Need | Options to check |
 |---|---|
@@ -33,22 +35,20 @@ Check live inputs and relevant references. Prefer tested routes. Consider author
 | Screens, slides, images, news or local results | Octen, Parallel Images or Places |
 | Posts, threads, Articles, profiles, counts or bookmarks | [Authenticated X](references/x-routing.md) |
 
-Choose one sufficient route by total additional cost including reads and allowances. For lists try specialist discovery. For a named fact start with the original source. Try a known domain filter before upgrading. Group related queries. Supply a separate objective where supported. Select required datasets explicitly.
-
-One dated search may cover several pages. Check Search and Fetch separately. Inspect passages before fetching more. Add another provider only for missing evidence, material uncertainty, conflicts or requested comparisons.
+Inspect the passages first. If something important is missing, consider a focused read, domain filter or another suitable tool on the same connection before upgrading or switching. One provider can reach independent sources. Add another only for a material gap, conflict, uncertainty or requested comparison.
 
 ## Permissions and failure
 
-- **Request limits include free calls.** Reserve each call or parallel group before dispatch, allowing for completion. Count every attempt, including local rejections, authentication failures and polls, unless explicitly exempted. With one request, stop after the first attempt even if the tool asks you to correct and resubmit. Report failed attempts and pending work at the limit. A denied upgrade blocks that upgrade.
-- Run authorised ordinary lookups. Check upgrade, subquery, continuation and scoring costs against allowances, credits and spending limits. If extra spend is uncertain or unapproved, use an adequate permitted alternative or explain the benefit, alternatives and cost and ask first.
+- **Task limits apply across tools and providers unless scoped otherwise.** With ordered steps, spend a lone call on the first. Reserve calls including parallel work and completion. Count every attempt, even free calls, rejections, authentication failures and polls, unless explicitly exempted. At the limit make no further covered calls, even after a correctable error. Report failures and pending work.
+- Run authorised ordinary lookups. Respect denied upgrades. Check upgrades, subqueries, continuations and scoring against allowances, credits and budgets. For uncertain or unapproved spend use an adequate permitted alternative or ask first, explaining benefit, alternatives and cost.
 - Paid agents, delegated research and delegated batch jobs require approval of the operation and spend. Monitoring or scheduling requires confirmed cadence and cost. Posts, replies, credit purchases and configuration changes require specific permission. A general budget alone grants none of these.
-- Validate inputs before dispatch. On transport failure, report the interruption. Resume jobs by ID. Never blindly resubmit paid work or writes. Stop the affected operation on quota exhaustion. For temporary throttling, retry at most once after the required wait. If waiting is impractical, switch only when permitted or report the gap. If access is denied for one feature, stop only that operation. Continue other authorised work on the same connection. On connection-wide authentication failure, stop that connection. Never retry credentials or expose secrets.
-- Report failures. Ask before replacing a user-requested provider. Mere mentions do not bind. For self-selected routes disclose any authorised switch. Continue independent permitted work.
+- Validate inputs. Report transport interruptions. Resume by ID. Never blindly repeat paid work or writes. Stop only the denied feature. Stop all operations sharing an exhausted quota. For temporary throttling retry once at most after the required wait. If waiting is impractical, switch only when permitted or report the gap. Stop the entire connection on connection-wide authentication failure. Never retry credentials or expose secrets.
+- Ask before replacing a requested provider. Mere mentions do not bind. Report failures and switches. Continue independent authorised work within limits.
 
 ## Synthesis and evidence
 
-- Prefer assistant synthesis. Delegate only when useful and authorised. For assistant-only synthesis exclude generated summaries, answers, scores, cards and analyses, including defaults. Use source-only options or explain the limitation.
-- Read exact facts directly. Use scoring for triage only when provider synthesis is permitted. Check subject, date, URL and passage for each criterion. Preserve contrary evidence. A score cannot corroborate itself. Silence, refusal, malformed results and estimates like 0.50 are not disqualifications. Verify every must-have before shortlisting. Separate promising unknowns.
-- Prefer originals, follow item links, count syndication once and reject AI mirrors as primary sources. Check terms, exceptions, service times and translated filters. Mark estimates. Use requested public professional fields only. Avoid private contacts and sensitive personal data.
-- Distinguish publication, indexing, capture and retrieval. A cutoff is not a capture time. A later footer cannot establish original publication, earlier wording or change dates. Never replace a missing archive with a live page. Keep conflicting copies separate by provider, URL, format, cutoff and known capture time. Preserve original results and highlights where permitted.
-- Stop when evidence suffices. Name successful tools. Never present plans as results. Attribute each claim to its evidence. Attribute individual fields only with direct evidence. Otherwise report combined output. Fees and generated prose cannot establish attribution. Flag material gaps, conflicts, substitutions and unusual costs. Never infer authentication or free use from missing charges. Report available charges per operation in the original currency. For audits or async work use the [reporting checklist](references/reporting-checklist.md).
+- Combine evidence yourself by default. Delegate only when authorised and useful for multi-step investigation. Verify the result. For assistant-only synthesis exclude generated summaries, answers, scores, cards and analyses, including defaults. Use source-only options or explain the limitation.
+- Read exact facts directly. Use permitted scoring only for triage. Check each criterion against subject, date, URL and passage. Preserve contrary evidence. Scores cannot corroborate themselves. Silence, refusals, malformed results and uncertain scores cannot disqualify. Verify every requirement before shortlisting. Separate promising unknowns.
+- Prefer originals, follow item links, count syndication once and reject AI mirrors as primary sources. Distinguish captions and metadata from content actually inspected. Check terms, exceptions, service times and translated filters. Check practical obstacles. Keep unstated preferences optional. Compare alternatives using actual options. Recheck the proposed answer against every constraint. Mark estimates. Use requested public professional fields only. Avoid private contacts and sensitive personal data.
+- Distinguish publication, indexing, capture and retrieval. A cutoff cannot date capture. Later footers cannot establish publication, wording or change dates. Never substitute live pages for missing archives. Separate conflicting copies by provider, URL, format, cutoff and known capture time. Preserve evidence where permitted.
+- Stop with sufficient evidence. Never present plans as results. Name successful tools and support claims with inspected evidence. Require direct evidence for field attribution, otherwise report combined output. Matching values, fees and generated prose cannot identify a supplier. Flag material gaps, conflicts, substitutions and unusual costs. Never infer authentication or free use from missing charges. Report available charges per operation in the original currency. For audits or async work use the [reporting checklist](references/reporting-checklist.md).
