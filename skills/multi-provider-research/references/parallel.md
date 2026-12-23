@@ -4,7 +4,7 @@ Keyless access does not establish price.
 
 ## Search, Fetch, and Images
 
-- **`web_search`:** One `objective`. If supported, add 1–3 distinct `search_queries` (3–6 words). `site:` on bare domains only, no quotes.
+- **`web_search`:** One `objective`. Where supported supply 1–3 distinct `search_queries` (3–6 words). `site:` on bare domains only, no quotes.
 - **`web_fetch`:** Start with `fast` for pages and PDFs (up to 20 URLs). Leave unbounded `full_content` off. Follow a direct item link if available. Check warnings, `final_url` when present and item-specific terms.
 - If Fast misses public content behind a control, consider `mode: "advanced"` only when exposed and the higher charge is authorised. It never uses free daily calls. Describe the target in `objective`, e.g. “Annual Pro price behind the monthly/annual toggle.” Respect access restrictions. Reading permission does not cover transactions.
 - **Hard filters:** Use an existing enforceable source policy or another permitted tool. Neither `site:` nor `objective` enforces domain or date limits. Never change configuration to work around missing filters.

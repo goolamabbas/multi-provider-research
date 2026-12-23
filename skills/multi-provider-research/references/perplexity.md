@@ -18,6 +18,6 @@
 
 ## Provider-side synthesis (`Ask`, `Reason`, `Research`)
 
-- Pick at most one preset per sub-question when permitted: **Ask** (`fast`), **Reason** (`medium`), or **Research** (`high`). Verify primary sources for material claims and name the tool/preset without guessing hidden models.
+- Pick at most one preset per sub-question when permitted: **Ask** (`fast`) for quick answers, **Reason** (`medium`) for interacting constraints, **Research** (`high`) for broader investigation. Verify primary sources for material claims and name the tool/preset without guessing hidden models.
 
 Docs: [Perplexity MCP](https://docs.perplexity.ai/docs/getting-started/integrations/mcp-server) · [Fast Search](https://docs.perplexity.ai/docs/search/fast-search) · [Context](https://docs.perplexity.ai/docs/context/quickstart) · [Pricing](https://docs.perplexity.ai/docs/getting-started/pricing)

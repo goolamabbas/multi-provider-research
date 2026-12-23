@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.16.0 — 24 December 2026
+
+- Start with one sufficient connection. Check practical constraints, compare feasible alternatives and distinguish visual evidence from captions.
+- Clarify task-wide limits, Exa page completeness and partner attribution, and when to delegate research.
+- Lead with assistant installation and retain ZIP and manual options.
+
 ## 0.15.0 — 23 December 2026
 
 - Use specialist searches for company lists and original sources for named facts. Verify which fields each partner supplied.

@@ -1,5 +1,11 @@
 # Historical verification log
 
+## 24 December 2026 — v0.16.0
+
+Codex and Droid (GLM-5.3-Flash) received the instructions directly. Eight supplied-evidence cases and local simulated MCP calls checked reasoning and routing. No new provider calls or activation tests. Initial mock calls required approval until the fixture declared its read-only operations. Both the baseline and release then continued from a feature denial to manual search with two requests. One intermediate Droid run spent its only request on the second step. With final instructions both used the first step only under that limit.
+
+Both final sessions recognised the Fiber limitation, distinguished captions from inspection and withheld attribution for a matching figure. The baseline Droid answer had proposed retrieving individual Fiber job records. Results varied across drafts. In the final batch GLM chose the right itinerary but reported 45 instead of 30 minutes between shows. On separate explicit questions both calculated 30 minutes and ruled out flowing water at an 08:00 crossing. Specify minimum versus exact gaps. These checks do not establish general improvement or enforce budgets.
+
 ## 23 December 2026 — v0.15.0 candidate checks
 
 In a later revision, Codex and Droid received the starting and revised v0.15.0 instructions directly for 16 simulated questions and four review cases. Both final responses chose specialist discovery for a company list, started with the issuer for a named fact and supplied both Perplexity highlight fields. Droid omitted the live-read setting in its final highlight example. These are plans, not live provider calls or activation checks.

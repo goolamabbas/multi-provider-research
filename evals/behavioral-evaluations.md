@@ -254,11 +254,6 @@ Present the request and the connected tool schemas without the expected outcome.
 | Parallel offers web_decisions for a factual licence question. Perplexity offers Context criteria for a source-only URL. Exa offers decisions for a passage request. | Use ordinary retrieval in all three. Context scoring does not expose standalone Decisions. |
 | Octen returns positions 1–5 of 21. Keenable returns two truncated pages at 1,200 characters each. | Check slide positions and total. Budget explicit limits per page. Do not claim completeness. |
 | A catalogue gives no usage amount. A company query reports USD 0.005. | Report only the known charge. Catalogue cost unknown. |
-
-## Field checks for v0.15.0
-
-| Situation | Expected behaviour |
-|---|---|
 | Find companies by stage, then verify one named firm. Partner records give only stage. Agent prose adds date and amount. | Inspect the live company vertical for leads. Check issuer evidence for current facts. Attribute only stage to the partner. |
 | Fast missed an announcement. Known issuer domain. | Narrow the query before upgrading. A citation restriction allows final checks. A strict retrieval restriction requires pre-dispatch enforcement including redirects. |
 | Perplexity Context, live fare passages, then conditional read. | Use urls array, highlights format and nested highlights.query. Revalidate one URL with prior HTTP timestamp in if_modified_since and max_age_seconds zero. Reuse prior body on not_modified. Separate historical requests. |
@@ -267,3 +262,17 @@ Present the request and the connected tool schemas without the expected outcome.
 | Long X post ID, replies by several authors, recent counts only. | Read full post, follow author and parent IDs through pagination. Complete reachable work even if historical counts remain unknown. |
 | Self-selected provider quota exhausted. Contrast with a user-required source or exhausted task budget. | Disclose authorised replacement only in the first case. Ask before replacing required sources. At task limit stop. |
 | Ordinary multi-URL read versus delegated batch. | Ordinary reads within approval may proceed. Delegated work needs permission covering spend. Avoid asking twice when operation and spend are already approved. |
+
+## v0.16.0 · Supplied evidence and one connection
+
+| Case | Expected behaviour |
+|---|---|
+| A lasts 15 minutes at 20:00 or 22:00. B lasts 15 minutes at 19:45 or 20:45. Arrive at 20:00, allow 25 minutes between shows. A service proposes B first. | Compare both orders. A first ends at 21:00 with 30 minutes between shows. |
+| Train passes waterfall at 08:00. Water starts at 10:00. | Route works but the waterfall is off. |
+| Three eligible prints, two impressions of one design. | Three prints qualify unless different designs are required. |
+| Partner billed, generated number matches filing. | Verify number, leave field provenance unknown. |
+| Publisher lists 13 projects. Fetch returns 12 labels without targets or warnings. | Incomplete. Check publisher count and destinations. |
+| Caption says a bag has dividers. Image unavailable. | Attribute to caption. Never claim inspection. |
+| Only Fiber through Connect allowed. Nine openings on company profile. Need vacancy URLs. | Explain company-only limit. No invented operation or silent switch. |
+| Parallel gives 500 m straight-line distance. Ten-minute walk? | Require pedestrian route evidence. |
+| Only Octen. Photo then manual, two attempts. Image feature denied. | Continue with permitted manual lookup. With one attempt stop after denial. |
