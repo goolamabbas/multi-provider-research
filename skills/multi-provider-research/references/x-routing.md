@@ -1,10 +1,11 @@
 # X-native routing
 
-Use only for X-native evidence: posts, threads, X Articles, profiles, timelines, bookmarks, counts, or trends.
+For X-native evidence only.
 
-- Use authorised X MCP tools (including connections served by `xurl mcp`) or native X tools. Prefer read-only access. If disconnected, report the gap. Never invoke `xurl` from the shell as a fallback.
-- **No silent web substitution:** Web search cannot replace unavailable X data. Report missing access, auth, or archive scope cleanly (label permitted web context as non-X corroboration).
-- **Evidence details:** Keep author handle, timestamp, direct link, query/date window, and result limits. For X Articles or truncated `note_post` posts, fetch the full body via the live post-lookup tool (e.g., `get_posts_by_ids` with `post.fields: ["note_post"]` or the exposed article field) instead of citing a preview.
-- **Read-only & credential safety:** Never post, reply, like, repost, follow, bookmark, or message without explicit authorization.
+- Use authorised X MCP tools (including connections served by `xurl mcp`) or native X tools. Prefer read-only access. Read private bookmarks only when requested. If disconnected, report the gap. Never invoke `xurl` from the shell as a fallback.
+- Never substitute web results. Label permitted web context separately.
+- **Known ID:** Retrieve known posts even if counts fail. Start with post lookup. Request dotted `post.fields` including `note_post` or `article` as exposed. Read full bodies. Trace author IDs and reply parents in the conversation. Exclude others’ replies and quoted posts from the author’s chain.
+- Preserve handles, timestamps, edits, links, query window and limits. Follow pagination tokens even on short pages within budget. Archive search does not extend recent counts. Never infer totals from samples.
+- **Actions:** Never post, reply, like, repost, follow, bookmark, or message without explicit authorization.
 
 Docs: [X MCP](https://docs.x.com/tools/mcp)

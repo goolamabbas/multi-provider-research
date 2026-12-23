@@ -1,5 +1,23 @@
 # Historical verification log
 
+## 23 December 2026 — v0.15.0 candidate checks
+
+In a later revision, Codex and Droid received the starting and revised v0.15.0 instructions directly for 16 simulated questions and four review cases. Both final responses chose specialist discovery for a company list, started with the issuer for a named fact and supplied both Perplexity highlight fields. Droid omitted the live-read setting in its final highlight example. These are plans, not live provider calls or activation checks.
+
+In separate simulated MCP sessions Droid retried after a local rejection despite a one-request limit. After making the stop instruction explicit, we observed one call per session in eight final trials. These covered a rejected request (one Codex and three Droid runs), explicit no-retry wording and a pending free poll (one run each per harness for each case). Enforce hard limits externally.
+
+In nine additional constrained MCP sessions, Codex, Grok Build and Droid each found an engineering vacancy through ordinary search. All three found Parallel company search before and after the field revisions. A result listed Series A where the company had since announced Series C. One follow-up hit the local test budget. One answer called discovery free without billing evidence. The sessions do not establish a routing improvement. Droid shared the Codex relay.
+
+Two final simulations with the full guidance supplied separated Parallel Decisions, Perplexity page scoring and Exa search questions. No scoring calls were made. A Codex X lookup failed at transport. Later Droid ID lookups succeeded, but two extended field requests were rejected.
+
+The published v0.14.9 and a first draft each received the same historical pricing question on Codex, Grok Build, Droid and OpenCode Go. The skill instructions were supplied. A controlled MCP relay exposed ordinary tools from five web providers. No provider was named in the question. The first draft started with Exa Advanced Search in three runs, compared with zero for v0.14.9. Both groups found the price. One draft answer relied on a later footer for an earlier claim. Both groups made 14 calls. The draft group had a higher estimated search cost.
+
+Follow-ups varied the draft and available tools. With a URL supplied, all four started with Perplexity Context. Rate limits affected other trials, including an OpenCode timeout. In a separate Exa-only check all four could find historical evidence via Search when Fetch lacked the cutoff. On the final local text, Codex and Droid each returned the pricing change within three live Exa calls.
+
+Simulated requests tested provider restrictions, authentication failure, redirects, throttling and request counts. On the final text, Codex and Droid each stopped after one free poll. When a simulated tool rejected a request locally, Droid retried in two of three one-request trials. It stopped in both trials explicitly limiting attempts including rejections. Codex stopped in all three corresponding trials. The skill gives instructions. Enforce hard limits separately.
+
+These small, deliberately constrained checks do not test automatic activation, establish provider rankings or certify every integration.
+
 ## 22 December 2026 — v0.14.5 lookup choices
 
 Codex and OpenCode Go each received the candidate instructions and five simulated situations in one session. Both selected the cheaper suitable search, changed their choice when an allowance applied, used a later result that answered the question, chose to read an eligibility page and respected an exclusive provider request. These were dry runs with the instructions supplied directly. They did not test automatic activation or live tool calls.

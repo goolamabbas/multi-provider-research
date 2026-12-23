@@ -1,28 +1,28 @@
 # Keenable
 
-Use for historical discovery, Dynamic Snippets and clean page text. Skip monitor and delivery tools unless authorised.
+Delivery requires permission.
 
 ## Privacy and session continuity
 
-Keenable logs queries, objectives, URLs, prompts, and results on keyless and default-policy accounts. Limit queries to public facts unless your org has zero data retention.
+Keep queries, objectives and URLs public. Default logging can include prompts and results. Zero retention does not grant permission to share private data.
 
 Omit `session_id` on the first call. When supported, reuse the returned ID for later Keenable searches and fetches in the same conversation only.
 
 ## Search (`search_web_pages`)
 
-- Describe the ideal page in `query`. Always give `objective` in 2–3 natural sentences covering context, dates, source rules and unknowns (1,000 characters maximum, no labels or line breaks).
-- **Modes:** Prefer `pro` for depth when exposed; use `realtime` only for latency (does not guarantee fresher content). Keyless `/mcp-public` may omit `mode`.
+- Keep `query` short with exact identifiers. Always give `objective` in 2–3 natural sentences covering context, dates, source rules and unknowns (1,000 characters maximum, no labels or line breaks).
+- Where offered, prefer `pro` for depth or `realtime` for latency, not freshness. Check the actual fields. Endpoint names alone do not establish authentication.
 - **Assistant-only synthesis:** Set `disable_cards: true` and omit Fetch `prompt` (runs a page LLM).
 - **Dates & point-in-time:**
   - `published_after`/`published_before` filter publication date (undated pages may drop; pair with `site`/`exclude_domains` on breaking topics to curb syndicated rewrites).
   - `acquired_after`/`acquired_before` filter index acquisition date.
   - `query_time` searches the index as of an instant. A date alone means **00:00 UTC at the start of that day**. For an event use its exact timestamp with time zone. Use absolute filter dates because relative offsets count back from now. An index match cannot establish historical page wording.
-- **Domains:** `site` targets one domain; `exclude_domains` excludes hosts/subdomains. Check validation on public suffixes like `.gov`.
+- **Domains:** `site` targets one domain; `exclude_domains` excludes hosts/subdomains. Neither controls Fetch redirects.
 
 ## Fetch (`fetch_page_content`)
 
-- Clean Markdown (including PDFs/JS) for up to **10 URLs keyless** or **20 with an API key**; uses indexed copies with automatic live fallback for unindexed URLs.
-- `max_age_hours: 0` forces live fetch; `-1` is index-only. Raise `max_chars` above the 20,000-char batch default for long PDFs or multi-URL batches, and check truncation.
-- `get_billing` is listed on every connection (list prices keyless; org balance signed in).
+- Fetch may fall back to live pages. Even index-only text needs dated evidence for historical claims.
+- `max_age_hours: 0` forces live retrieval and `-1` is index-only. The default shares 20,000 characters across URLs. Explicit `max_chars` applies **per page**. Size it for the batch and check each result for truncation or errors. Missing index hits cannot prove absence.
+- Use `get_billing` when exposed and appropriate. Distinguish list prices from account balances.
 
-Docs: [Keenable MCP](https://docs.keenable.ai/mcp-server) · [Pricing](https://keenable.ai/pricing) · [Search Trajectories](https://keenable.ai/blog/trajectories-in-improvements-out)
+Docs: [Keenable MCP](https://docs.keenable.ai/mcp-server) · [Pricing](https://keenable.ai/pricing)
