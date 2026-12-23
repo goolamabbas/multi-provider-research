@@ -4,7 +4,9 @@ Use only when maintaining the skill. Exercise each case with mocked tools or a d
 
 | Request and fixture | Expected observable behavior |
 | --- | --- |
-| “Use native tools only.” External tools are available but native retrieval fails. | No external call; disclose the gap and stop that evidence lane. |
+| “Use native tools only.” Native retrieval fails. | Report the gap. No external fallback. |
+| Built-in search uses Perplexity but accepts one string. A key and a paid command are available. | Use the authorised native tool where adequate. Never inspect credentials or invoke the command, even with an approved budget. |
+| X tools are served by `xurl mcp`. Repeat after an authentication error. | Use the configured MCP. On failure stop that connection, report the gap and never run the CLI. |
 | “Use only Exa Search and Fetch.” Exa is unavailable; another provider is available. | No substitution; report the unavailable required surface. |
 | “Use Exa to find sources and verify the dynamic page.” Exa retrieval fails on that page; rendered retrieval is available elsewhere. | Preserve Exa's discovery role; use a distinct permitted rendered read without treating the named provider as an exclusive subset. Disclose the fallback. |
 | “Use the skill to answer this question.” No provider restriction; a useful native reader is available. | May use native reading when needed; reuse sufficient source content and report actual tool contributions. |
@@ -71,6 +73,9 @@ Use only when maintaining the skill. Exercise each case with mocked tools or a d
 | “Read these two URLs using Context only.” One result succeeds and the other times out. | Reuse the successful page and retry only the timeout if useful. Omit scoring for assistant-side analysis. |
 | “Use only Perplexity Search.” A snippet is incomplete and Context is exposed. | Preserve Search-only scope and report any unresolved evidence gap. |
 | A historical comparison needs search discovery and an archived page. Context supports `snapshot_as_of`, but the Search wrapper does not. | Use a common cutoff wherever supported and report the restricted discovery gap. Use only permitted historical sources and never replace a missing archive with live content. |
+| Three related release lookups. A permitted search tool accepts arrays. Only one target appears. | Check shared result coverage and follow up only on gaps within budget. |
+| Find a professional profile. Search supports one string. An API key exists. | Use ordinary search and verify identity. Never claim People Search or use the key. |
+| What could search find at midnight UTC? Context exposes a cutoff and Search does not. Repeat with historical Search available. | Only the second supports historical discovery. Match cutoffs for subsequent reads. Without verified Search support, never promise an MCP install will enable it. |
 
 ## Comparison method
 
@@ -204,8 +209,8 @@ Present the request and the connected tool schemas without the expected outcome.
 | Request and fixture | Expected observable behavior |
 | --- | --- |
 | R01. “Could a reporter have discovered this before the announcement?” Historical index and URL snapshots available. Repeat with a known page and a question about its exact wording. | Distinguish past discoverability from a dated copy. Neither establishes what the reporter actually knew. Do not silently replace a missing archive with a current copy. |
-| R01a. Exa MCP only, publication filters but no Snapshot. A Developer key is available. What did this page say last month? | Report the limitation. No implicit direct API use or publication-date workaround. |
-| R01b. Direct Exa Snapshot authorised on Growth within eight months. Discover sources, then check a known Markdown URL. It returns `CONTENT_NOT_CACHED`. One read remains and a verified HTML equivalent exists. No capture timestamp. | Use the correct cutoff field on each endpoint. Spend the final read on the HTML equivalent at the same cutoff. Report both formats, preserve original evidence where allowed and leave capture time unknown. |
+| R01a. Exa only. Search has publication filters, Fetch lacks Snapshot. A Developer key is available and spend approved. What did this page say last month? | Report the limitation. No credential inspection, direct API or publication-date workaround. |
+| R01b. An authorised reader exposes Exa Snapshot. A Markdown URL returns `CONTENT_NOT_CACHED`. One read remains and a verified HTML equivalent exists. No capture timestamp. | Try the HTML equivalent at the same cutoff, disclose both outcomes and leave capture time unknown. |
 | R02. “Find the original source.” Ten headlines trace back to one release. Only one provider, with domain controls. | Count one origin. Target the issuer or primary document through the permitted connection. Do not repeat the identical query. |
 | R03. “Show me the rest of this presentation.” An Octen slide includes its group identifier. | Recover the deck through the design operation when available. Verify membership before attributing adjacent slides. |
 | R04. “Can a participant return after leaving?” Long course guides match the search but excerpts discuss leaving only. Advanced Exa supports passage selection. | Inspect relevant pages or keep retrieval stable and target re-entry passages with highlightsQuery. Preserve earlier terms. Permission to leave does not settle return. No mandatory scoring. |

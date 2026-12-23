@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.9 — 23 December 2026
+
+- Use authorised MCP connections and built-in research tools. The skill leaves credentials to the connected tool and keeps direct API programming separate, even when a budget is available.
+- Check what each search or page reader supports before using Exa Snapshot or Perplexity Time Machine. Distinguish historical discovery from reading a saved copy. Check coverage when combining related queries and verify professional profiles.
+- Keep X connections served by `xurl mcp`. If authentication fails, report it without switching to a shell command.
+
 ## 0.14.8 — 23 December 2026
 
 - When you need to know what a page said on a past date, consider Perplexity’s saved copies or Exa Snapshot. Use Exa Snapshot through an authorised API request or an MCP tool that exposes `snapshotAsOf`.
