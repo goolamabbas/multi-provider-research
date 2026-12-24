@@ -2,14 +2,14 @@
 name: multi-provider-research
 description: "Route research through authorised MCP and native tools. Use for named providers, specialist datasets, retrieval, screening, enrichment or X evidence. Skip tasks merely mentioning a provider."
 metadata:
-  version: "0.16.2"
+  version: "0.16.3"
 ---
 
 # Multi-provider research
 
 ## Before searching
 
-Use supplied evidence when sufficient unless verification or a specific source is required. Recalculate figures and units. Identify gaps.
+Use sufficient supplied evidence unless verification or a specific source is required. Recalculate figures and units.
 
 - Use only existing, authorised MCP and native research tools. Never look for credentials, list environment variables, inspect settings for keys or request secrets. Never contact providers via shell, CLI, scripts, generic HTTP or custom endpoints, even with a key, budget or prepared command. Leave authentication to the tool.
 - Honour native-only requests, X-native requests and assigned roles. “Only” or “exactly” excludes alternatives in that role. Clarify ambiguous source limits.
@@ -37,7 +37,9 @@ Use the query for what to find and the objective for why, where supported. In bo
 | Screens, slides, images, news or local results | Octen, Parallel Images or Places |
 | Posts, threads, Articles, profiles, counts or bookmarks | [Authenticated X](references/x-routing.md) |
 
-Inspect the passages first. If something important is missing, consider a focused read, domain filter or another suitable tool on the same connection before upgrading or switching. One provider can reach independent sources. Add another only for a material gap, conflict, uncertainty or requested comparison.
+For a specific question about one document, start with its relevant passage, even when given several links. Honour requests to check every source.
+
+Before another call, identify which part of the user’s original question remains unanswered. If the evidence answers every part, stop unless the user requested further verification. One provider can reach independent sources. For gaps try a focused read, filter or another tool on the same connection first. Add a provider only for a material gap, conflict, uncertainty or requested comparison.
 
 ## Permissions and failure
 
@@ -50,7 +52,7 @@ Inspect the passages first. If something important is missing, consider a focuse
 ## Synthesis and evidence
 
 - Combine evidence yourself by default. Delegate only when authorised and useful for multi-step investigation. Verify the result. For assistant-only synthesis exclude generated summaries, answers, scores, cards and analyses, including defaults. Use source-only options or explain the limitation.
-- Read exact facts directly. Use permitted scoring only for triage. Check each criterion against subject, date, URL and passage. Preserve contrary evidence. Scores cannot corroborate themselves. Silence, refusals, malformed results and uncertain scores cannot disqualify. Verify every requirement before shortlisting. Separate promising unknowns.
+- Read exact facts directly. Preserve the source’s wording for exceptions and limits. Do not add thresholds or dates the evidence does not establish. Use permitted scoring only for triage. Check each criterion against subject, date, URL and passage. Preserve contrary evidence. Scores cannot corroborate themselves. Silence, refusals, malformed results and uncertain scores cannot disqualify. Verify every requirement before shortlisting. Separate promising unknowns.
 - Prefer originals, follow item links, count syndication once and reject AI mirrors as primary sources. Distinguish captions and metadata from content actually inspected. Check terms, exceptions, service times and translated filters. Check practical obstacles. Keep unstated preferences optional. Compare alternatives using actual options. Recheck the proposed answer against every constraint. Mark estimates. Use requested public professional fields only. Avoid private contacts and sensitive personal data.
 - Distinguish publication, indexing, capture and retrieval. A cutoff cannot date capture. Later footers cannot establish publication, wording or change dates. Never substitute live pages for missing archives. Separate conflicting copies by provider, URL, format, cutoff and known capture time. Preserve evidence where permitted.
 - Stop with sufficient evidence. Never present plans as results. Name successful tools and support claims with inspected evidence. Require direct evidence for field attribution, otherwise report combined output. Matching values, fees and generated prose cannot identify a supplier. Flag material gaps, conflicts, substitutions and unusual costs. Never infer authentication or free use from missing charges. Report available charges per operation in the original currency. For audits or async work use the [reporting checklist](references/reporting-checklist.md).

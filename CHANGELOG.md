@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.16.3 — 24 December 2026
+
+- Start with the relevant passage when a question names one document among several. Check every source when asked.
+- Before another lookup, identify what remains unanswered in the original question. Stop when the evidence is sufficient unless further verification was requested.
+- Preserve exceptions and limits without adding unsupported dates or thresholds.
+
+The mock tests showed mixed results on extra lookups. This release makes no promise of fewer calls or lower costs.
+
 ## 0.16.2 — 24 December 2026
 
 - Start with ordinary Exa Search for relevant passages. Use Advanced Search for custom highlight settings and other advanced controls.
