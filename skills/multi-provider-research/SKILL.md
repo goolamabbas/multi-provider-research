@@ -2,7 +2,7 @@
 name: multi-provider-research
 description: "Route research through authorised MCP and native tools. Use for named providers, specialist datasets, retrieval, screening, enrichment or X evidence. Skip tasks merely mentioning a provider."
 metadata:
-  version: "0.16.0"
+  version: "0.16.1"
 ---
 
 # Multi-provider research
@@ -20,7 +20,9 @@ Use supplied evidence when sufficient unless verification or a specific source i
 
 Start with the requested provider or one sufficient connection. Check its live inputs and relevant reference. A listed tool may be inaccessible. Compare total additional cost including reads and allowances. Consider authorised native tools. MCP providers outside this table require a request.
 
-For named facts start with the original source. For lists try specialist discovery. Give a separate objective where supported, group related queries and select required datasets explicitly.
+For named facts start with the original source. For lists try specialist discovery. Group related queries. Select required datasets explicitly.
+
+Use the query for what to find and the objective for why, where supported. In both, name desired evidence (“independent owner reviews”). Omit unwanted source types entirely, even in exclusions. Enforce restrictions separately and verify eligibility.
 
 | Need | Options to check |
 |---|---|
@@ -41,8 +43,8 @@ Inspect the passages first. If something important is missing, consider a focuse
 
 - **Task limits apply across tools and providers unless scoped otherwise.** With ordered steps, spend a lone call on the first. Reserve calls including parallel work and completion. Count every attempt, even free calls, rejections, authentication failures and polls, unless explicitly exempted. At the limit make no further covered calls, even after a correctable error. Report failures and pending work.
 - Run authorised ordinary lookups. Respect denied upgrades. Check upgrades, subqueries, continuations and scoring against allowances, credits and budgets. For uncertain or unapproved spend use an adequate permitted alternative or ask first, explaining benefit, alternatives and cost.
-- Paid agents, delegated research and delegated batch jobs require approval of the operation and spend. Monitoring or scheduling requires confirmed cadence and cost. Posts, replies, credit purchases and configuration changes require specific permission. A general budget alone grants none of these.
-- Validate inputs. Report transport interruptions. Resume by ID. Never blindly repeat paid work or writes. Stop only the denied feature. Stop all operations sharing an exhausted quota. For temporary throttling retry once at most after the required wait. If waiting is impractical, switch only when permitted or report the gap. Stop the entire connection on connection-wide authentication failure. Never retry credentials or expose secrets.
+- Paid agents, delegated research and delegated batch jobs require approval of the operation and spend. Permission to search within a delegated run covers only that run. Separate lookups need their own authorisation. Monitoring or scheduling requires confirmed cadence and cost. Posts, replies, credit purchases and configuration changes require specific permission. A general budget alone grants none of these.
+- Before dispatch, check every field against the chosen tool. A rejected request uses an attempt. Report transport interruptions. Resume by ID. Never blindly repeat paid work or writes. Stop only the denied feature. Stop all operations sharing an exhausted quota. For temporary throttling retry once at most after the required wait. If waiting is impractical, switch only when permitted or report the gap. Stop the entire connection on connection-wide authentication failure. Never retry credentials or expose secrets.
 - Ask before replacing a requested provider. Mere mentions do not bind. Report failures and switches. Continue independent authorised work within limits.
 
 ## Synthesis and evidence
