@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.16.1 — 24 December 2026
+
+- Keep web permission granted inside a delegated run within that run. Separate lookups need their own authorisation.
+- Describe useful evidence positively and check mandatory conditions separately.
+- Keep podcast discovery open to publisher transcripts. Explicitly request required Exa Connect partners and distinguish their contribution from evidence found elsewhere.
+
 ## 0.16.0 — 24 December 2026
 
 - Start with one sufficient connection. Check practical constraints, compare feasible alternatives and distinguish visual evidence from captions.

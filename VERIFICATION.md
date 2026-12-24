@@ -1,5 +1,11 @@
 # Historical verification log
 
+## 24 December 2026 — v0.16.1 local candidate
+
+Follow-up after clarifying delegated web permission. In 26 local mock sessions with the skill supplied directly, Codex and three Droid models each kept to one valid Agent attempt when separate searches were explicitly forbidden. With the shorter permission, 7 of 10 sessions did so. GLM made two extra searches once. Mistral sent invalid arguments twice. It stopped once and retried once without the task, exceeding the attempt limit. The saved schema allowed that retry's shape. All four distinguished zero partner usage from web evidence, declined unenforceable dataset-only retrieval and stopped after one forced search rejection. Eleven validator checks passed. No live provider calls.
+
+Codex and Droid (GLM-5.3-Flash) received the instructions and references directly with local mock MCP tools. In the baseline both narrowed the single podcast search to Library. In the final candidate both kept it open and found the simulated publisher transcript. Both named and enabled the required partners, recognised zero partner use despite a matching filing, stopped before an unenforceable dataset-only request and stopped after one rejected attempt. Droid qualified the unsupported headcount attribution but also called it a fact. In two source-preference cases Codex used positive wording and Droid retained exclusions in its objectives. Intermediate Droid runs included unsupported search fields and one retry beyond the limit. These checks exercise routing and reporting, not activation or live retrieval.
+
 ## 24 December 2026 — v0.16.0
 
 Codex and Droid (GLM-5.3-Flash) received the instructions directly. Eight supplied-evidence cases and local simulated MCP calls checked reasoning and routing. No new provider calls or activation tests. Initial mock calls required approval until the fixture declared its read-only operations. Both the baseline and release then continued from a feature denial to manual search with two requests. One intermediate Droid run spent its only request on the second step. With final instructions both used the first step only under that limit.
