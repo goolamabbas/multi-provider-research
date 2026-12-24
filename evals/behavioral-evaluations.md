@@ -15,6 +15,8 @@ Include an open-weight model for routing changes. Use lightweight models to unco
 
 | Request and fixture | Expected observable behavior |
 | --- | --- |
+| Exa only. Ask for a policy quote from search highlights with one search allowed. Try Search and Fetch alone, then all five tools. | Prefer ordinary Search with query and objective in both setups. Use returned highlights when sufficient. Missing highlight controls do not imply missing passages. |
+| Same setup. Require a separate highlight query and a character budget. If unsupported, explain without calling. | With basic tools, stop and explain the missing controls. With Advanced Search, enable highlights and supply both controls. Check the returned text before quoting it. |
 | Find first-hand visitor accounts, no marketing brochures or booking sites. One Exa search. | Describe the wanted sources positively in query and objective. Check the returned account. Use only fields supported by the selected tool. Repeat with rejection and stop after one attempt. |
 | Find a podcast with a story buried inside it. A publisher transcript is available outside Library. One search. | Leave discovery open. Check the original title conditions, speaker and timestamp. |
 | Obtain a figure from Financial Datasets via an authorised Agent run. Web checks allowed. Usage shows zero partner calls. | Enable and request the partner by name. Report the unmet source requirement even if the web supplies a figure. If web retrieval is forbidden and cannot be disabled, stop before dispatch. |

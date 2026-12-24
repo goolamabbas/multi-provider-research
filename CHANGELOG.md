@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.16.2 — 24 December 2026
+
+- Start with ordinary Exa Search for relevant passages. Use Advanced Search for custom highlight settings and other advanced controls.
+
 ## 0.16.1 — 24 December 2026
 
 - Keep web permission granted inside a delegated run within that run. Separate lookups need their own authorisation.

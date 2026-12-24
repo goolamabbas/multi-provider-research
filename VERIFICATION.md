@@ -1,5 +1,11 @@
 # Historical verification log
 
+## 24 December 2026 — v0.16.2 local candidate
+
+Compared v0.16.1 with the candidate in 24 fresh sessions using Codex and Droid (Gemini Helium and GLM-5.3-Flash). Each received the skill and references directly. A local MCP fixture replayed saved Stair-Free Tour passages. With all five tools, all three switched from Advanced Search to ordinary Search for a question asking for evidence from highlights. With Search and Fetch alone, all three used ordinary Search under both versions. All twelve answers included the correct quote and link.
+
+For a separate highlight query and a 1,800-character budget, both versions used both controls on Advanced Search when available and stopped without a search when unavailable, as requested. Eighteen MCP calls passed schema checks. One trial per combination on one question tests tool choice, not automatic skill activation, live retrieval quality or savings. No paid calls.
+
 ## 24 December 2026 — v0.16.1 local candidate
 
 Follow-up after clarifying delegated web permission. In 26 local mock sessions with the skill supplied directly, Codex and three Droid models each kept to one valid Agent attempt when separate searches were explicitly forbidden. With the shorter permission, 7 of 10 sessions did so. GLM made two extra searches once. Mistral sent invalid arguments twice. It stopped once and retried once without the task, exceeding the attempt limit. The saved schema allowed that retry's shape. All four distinguished zero partner usage from web evidence, declined unenforceable dataset-only retrieval and stopped after one forced search rejection. Eleven validator checks passed. No live provider calls.

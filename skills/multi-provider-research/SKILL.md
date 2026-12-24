@@ -2,7 +2,7 @@
 name: multi-provider-research
 description: "Route research through authorised MCP and native tools. Use for named providers, specialist datasets, retrieval, screening, enrichment or X evidence. Skip tasks merely mentioning a provider."
 metadata:
-  version: "0.16.1"
+  version: "0.16.2"
 ---
 
 # Multi-provider research
