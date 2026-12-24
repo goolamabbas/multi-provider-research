@@ -2,13 +2,13 @@
 
 ## Search, Decisions, and Fetch
 
-- Describe the primary page you need. `web_search_exa` takes only `query`, `objective` and `numResults`. For highlights, filters, Snapshot or Decisions check `web_search_advanced_exa`.
-- On Advanced Search set `enableHighlights`. Use `highlightsQuery` when the passage you need differs from the search terms. Check context.
+- Start with `web_search_exa` for relevant passages. It already returns highlights. Describe the desired page in `query` and the goal in `objective`. Optionally set `numResults`.
+- Use `web_search_advanced_exa` for custom highlights, filters, Snapshot or Decisions. For custom highlights set `enableHighlights`, then `highlightsQuery` for a separate focus or `highlightsMaxCharacters` for length. Check context.
 - Exa may relax `site:` or quotes (`RESTRICTIONS_RELAXED`). Domain filters narrow results but cannot guarantee redirect safety. Verify hosts, paths and quotations.
 - Use `startPublishedDate`/`endPublishedDate` for strict windows only (undated pages may drop). Put softer date preferences in the query. `maxAgeHours` controls freshness. Check costs before combining text and highlights. `enableSummary` adds per-result LLM calls. Check actual length against `highlightsMaxCharacters`. Trimming may change scores.
 - Without advanced `decisions`, use permitted retrieval.
-- Default to `auto`. Consider `lite` for suitable cached results. It rejects `maxAgeHours`.
-- **Exa Library:** Target cards with `includeDomains: ["exa.ai"]`. Look for people (`category:people`), earnings, products, social, transit and local data. Verify growth metrics at both dates. Prefer live registries for recruiting counts.
+- On Advanced Search default to `auto`. Consider `lite` for suitable cached results. It rejects `maxAgeHours`.
+- **Exa Library:** On Advanced Search target cards with `includeDomains: ["exa.ai"]`. Look for people (`category:people`), earnings, products, social, transit and local data. Verify growth metrics at both dates. Prefer live registries for recruiting counts.
 - For authorised `decisions`, group questions sharing evidence and verify citations and counterevidence.
 - **Podcasts:** Keep episode discovery open across publishers. Restrict to Exa Library only for targeted searches. Consider Particle for buried passages when authorised. Check speaker and timestamp against publisher transcripts or audio.
 - **Flights:** Use route and airport names. Verify cached fares with the seller.
