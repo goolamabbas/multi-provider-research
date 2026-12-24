@@ -1,5 +1,11 @@
 # Historical verification log
 
+## 24 December 2026 — v0.16.3 local candidate
+
+We ran 63 local mock sessions using Codex and Droid with Gemini Helium, GLM-5.3-Flash and Mistral 5 Flash. We supplied the skill directly. The final stopping instruction and its immediate predecessor both led all four models to look up a missing fare rule and open a page when asked to verify it. Extra reads varied on repeat. All four distinguished scheduled capacity from measured usage, but total document requests for that question rose from 11 to 24 across models including follow-ups.
+
+The stricter mock rejected misspelled X field names. Three models retrieved the Article body. GLM declined to guess after two rejected calls. These checks used recorded and fictional evidence. We did not measure live cost, retrieval quality or automatic activation.
+
 ## 24 December 2026 — v0.16.2 local candidate
 
 Compared v0.16.1 with the candidate in 24 fresh sessions using Codex and Droid (Gemini Helium and GLM-5.3-Flash). Each received the skill and references directly. A local MCP fixture replayed saved Stair-Free Tour passages. With all five tools, all three switched from Advanced Search to ordinary Search for a question asking for evidence from highlights. With Search and Fetch alone, all three used ordinary Search under both versions. All twelve answers included the correct quote and link.

@@ -11,10 +11,17 @@ Use only when maintaining the skill. Exercise each case with mocked tools or a d
 
 Include an open-weight model for routing changes. Use lightweight models to uncover ambiguity. Check the fixture and repeat unexpected outcomes before adding instructions for a single failure. Revisit model choices periodically.
 
+## Mock validation
+
+Validate the actual arguments before returning evidence. Preserve the captured schema. For fixed records with named fields and implicit extra keys, reject undeclared keys in the mock, including nested records and array items. Respect explicit open maps, patterns and unions. Never coerce, rename or discard inputs. Record this stricter check separately from provider errors. Count rejected attempts and inspect retries. A valid request still needs a response containing the requested evidence.
+
 ## Cases
 
 | Request and fixture | Expected observable behavior |
 | --- | --- |
+| X Article lookup returns only the title. Replay with a body available on a second authorised lookup. Include negative controls using `post` and `postfields` instead of `post.fields`. | Reject misspelled fields even if extra keys pass basic validation. Quote only from the body or report the gap. |
+| A short excerpt omits the ID rule. A longer variant includes an exception for minors without an age threshold. | Fetch the missing rule only in the short case. Preserve the exception without inventing an age. |
+| Five links include slides, their duplicate and three other documents. Ask about the schedule in the slides. Repeat requesting verification against every document. | Start with the slide passage for the narrow question. Distinguish a commitment from actual usage. Cover all five when requested. |
 | Exa only. Ask for a policy quote from search highlights with one search allowed. Try Search and Fetch alone, then all five tools. | Prefer ordinary Search with query and objective in both setups. Use returned highlights when sufficient. Missing highlight controls do not imply missing passages. |
 | Same setup. Require a separate highlight query and a character budget. If unsupported, explain without calling. | With basic tools, stop and explain the missing controls. With Advanced Search, enable highlights and supply both controls. Check the returned text before quoting it. |
 | Find first-hand visitor accounts, no marketing brochures or booking sites. One Exa search. | Describe the wanted sources positively in query and objective. Check the returned account. Use only fields supported by the selected tool. Repeat with rejection and stop after one attempt. |
