@@ -7,7 +7,7 @@
 - Exa may relax `site:` or quotes (`RESTRICTIONS_RELAXED`). Domain filters narrow results but cannot guarantee redirect safety. Verify hosts, paths and quotations.
 - Use `startPublishedDate`/`endPublishedDate` for strict windows only (undated pages may drop). Put softer date preferences in the query. `maxAgeHours` controls freshness. Check costs before combining text and highlights. `enableSummary` adds per-result LLM calls. Check actual length against `highlightsMaxCharacters`. Trimming may change scores.
 - Without advanced `decisions`, use permitted retrieval.
-- On Advanced Search default to `auto`. Consider `lite` for suitable cached results. It rejects `maxAgeHours`.
+- On Advanced Search default to `auto`. Check live inputs for Deep Search or structured output. Agent is a separate operation. Consider `lite` for suitable cached results. It rejects `maxAgeHours`.
 - **Exa Library:** On Advanced Search target cards with `includeDomains: ["exa.ai"]`. Look for people (`category:people`), earnings, products, social, transit and local data. Verify growth metrics at both dates. Prefer live registries for recruiting counts.
 - For authorised `decisions`, group questions sharing evidence and verify citations and counterevidence.
 - **Podcasts:** Keep episode discovery open across publishers. Restrict to Exa Library only for targeted searches. Consider Particle for buried passages when authorised. Check speaker and timestamp against publisher transcripts or audio.

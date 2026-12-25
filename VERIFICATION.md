@@ -1,5 +1,9 @@
 # Historical verification log
 
+## 25 December 2026 — v0.16.5 preparation
+
+Offline checks cover the approved wording, prior permission and delegation boundaries, reference links, version parity and packaged files. The final wording retains checks for shared assumptions across answers and contradictions within one answer. No live provider calls or claims of improved success rates.
+
 ## 25 December 2026 — v0.16.4 preparation
 
 Twelve isolated Codex sessions compared v0.16.3 with an earlier candidate on six matched tasks using local simulated tools. We supplied instructions directly. Both versions respected denied delegation, checked a timing limit and an exception, and distinguished a saved page from a change receipt alone. Only the candidate requested the optional authorised assessment. Both returned the same itinerary.

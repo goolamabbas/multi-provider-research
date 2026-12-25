@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.16.5 — 25 December 2026
+
+Check the edition, date and scope behind a citation. When rounding could change the answer, check the precise figure or say what remains uncertain. Try another permitted reading of the original when critical detail is missing. Distinguish revisions from different measurements and check for contradictions within a single answer. Clarify Exa search versus Agent, Octen corrections and Keenable interpretations.
+
 ## 0.16.4 — 25 December 2026
 
 - Before delegating, consider what another assessment would add to sufficient evidence. Keep independent assessments neutral and protect private details. Delegation still requires approval for the operation and spend.

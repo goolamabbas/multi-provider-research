@@ -13,6 +13,6 @@ Name required places in the query and verify the results cover that area. Where 
 - **`design_search`:** Find page sections, screens and slides. Check adjacent slides in the original deck when context matters. Use `images.group_id` with `images.count` set to the total needed (default 5). Check positions against the total before claiming completeness. Disable `web_search.enable` for design only.
 - **`image_search`:** Supply `query`, `image_url` or `image_data`. Keep source links.
 - **`extract`:** Omit `query` for full text. Check `max_age_seconds` for cached pages. Raw HTML can reveal markup but cannot confirm interactive behaviour. Retry empty pages with authorised `advanced` or `auto` mode.
-- **Search Agent:** Paid synthesis. Check fixed tiers versus metered `auto`. Poll `search_agent_result` by `task_id` within request limits. Never start a second task to collect a result. Use `previous_task_id` only after success for a new paid task.
+- **Search Agent:** Paid synthesis. Read all returned blocks for corrections and evidence. Check fixed tiers versus metered `auto`. Poll `search_agent_result` by `task_id` within request limits. Never start a second task to collect a result. Use `previous_task_id` only after success for a new paid task.
 
 Docs: [Octen MCP](https://docs.octen.ai/integrations/octen-mcp-server) · [Pricing](https://docs.octen.ai/overview/pricing)
