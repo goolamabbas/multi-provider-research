@@ -1,5 +1,11 @@
 # Historical verification log
 
+## 25 December 2026 — v0.16.4 preparation
+
+Twelve isolated Codex sessions compared v0.16.3 with an earlier candidate on six matched tasks using local simulated tools. We supplied instructions directly. Both versions respected denied delegation, checked a timing limit and an exception, and distinguished a saved page from a change receipt alone. Only the candidate requested the optional authorised assessment. Both returned the same itinerary.
+
+We then added a reminder to consider what another assessment contributes when evidence is sufficient. The final wording received offline checks only. We did not test automatic activation, live provider behaviour or actual provider costs.
+
 ## 24 December 2026 — v0.16.3 local candidate
 
 We ran 63 local mock sessions using Codex and Droid with Gemini Helium, GLM-5.3-Flash and Mistral 5 Flash. We supplied the skill directly. The final stopping instruction and its immediate predecessor both led all four models to look up a missing fare rule and open a page when asked to verify it. Extra reads varied on repeat. All four distinguished scheduled capacity from measured usage, but total document requests for that question rose from 11 to 24 across models including follow-ups.

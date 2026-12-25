@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.16.4 — 25 December 2026
+
+- Before delegating, consider what another assessment would add to sufficient evidence. Keep independent assessments neutral and protect private details. Delegation still requires approval for the operation and spend.
+- Check who a rule covers, recalculate decisive limits and look for shared assumptions. Widen a targeted read when an exception could change the answer.
+- Reuse an unchanged Perplexity page only when the saved content answers the question. Coordinate Ask, Reason and Research against their shared rate limits.
+
 ## 0.16.3 — 24 December 2026
 
 - Start with the relevant passage when a question names one document among several. Check every source when asked.
