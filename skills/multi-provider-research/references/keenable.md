@@ -12,7 +12,7 @@ Omit initial `session_id`. Reuse the returned ID where supported for subsequent 
 
 - Keep `query` short with exact identifiers. Always give `objective` in 2–3 natural sentences covering context, dates, source rules and unknowns (1,000 characters maximum, no labels or line breaks).
 - Where offered, prefer `pro` for depth or `realtime` for latency, not freshness. Check the actual fields. Endpoint names alone do not establish authentication.
-- **Assistant-only synthesis:** Set `disable_cards: true` and omit Fetch `prompt` (runs a page LLM).
+- **Assistant-only synthesis:** Set `disable_cards: true` and omit Fetch `prompt` (runs a page LLM). Verify prompted interpretations against the underlying text, especially table rows.
 - **Dates & point-in-time:**
   - `published_after`/`published_before` filter publication date (undated pages may drop; pair with `site`/`exclude_domains` on breaking topics to curb syndicated rewrites).
   - `acquired_after`/`acquired_before` filter index acquisition date.
